@@ -3,6 +3,7 @@ using UnityEngine;
 public class ControlNave : MonoBehaviour
 {
     [SerializeField] private float velocidad = 6f;
+    [SerializeField] private float velocidadAvanceCamara = 2f;
     [SerializeField] private GameObject proyectilNormalPrefab;
     [SerializeField] private GameObject proyectilExplosivoPrefab;
     [SerializeField] private Transform puntoDisparo;
@@ -11,7 +12,6 @@ public class ControlNave : MonoBehaviour
     private float tiempoUltimoDisparo = 0f;
     [SerializeField] private float energiaActual = 0f;
     [SerializeField] private float energiaMaxima = 100f;
-    [SerializeField] private float cargaPorDisparoNormal = 10f;
 
     void Update()
     {
@@ -29,15 +29,17 @@ public class ControlNave : MonoBehaviour
         if (Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow)) moverX = -1f;
         if (Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow)) moverX = 1f;
 
-        Vector2 movimiento = new Vector2(moverX, moverY).normalized * velocidad * Time.deltaTime;
-        transform.Translate(movimiento);
+        Vector2 desplazamientoJugador = new Vector2(moverX, moverY).normalized * velocidad * Time.deltaTime;
+        Vector2 arrastreCamara = Vector2.right * velocidadAvanceCamara * Time.deltaTime;
+
+        transform.Translate(desplazamientoJugador + arrastreCamara);
     }
 
     void GestionarDisparo()
     {
         if (Time.time >= tiempoUltimoDisparo + cadenciaDisparo)
         {
-            if (Input.GetKeyDown(KeyCode.Space) || Input.GetKey(KeyCode.Space))
+            if (Input.GetKey(KeyCode.Space))
             {
                 DispararNormal();
                 tiempoUltimoDisparo = Time.time;
@@ -60,9 +62,6 @@ public class ControlNave : MonoBehaviour
             {
                 rb.linearVelocity = new Vector2(velocidadProyectil, 0f);
             }
-
-            energiaActual += cargaPorDisparoNormal;
-            energiaActual = Mathf.Clamp(energiaActual, 0f, energiaMaxima);
         }
     }
 
@@ -79,5 +78,11 @@ public class ControlNave : MonoBehaviour
 
             energiaActual = 0f;
         }
+    }
+
+    public void SumarEnergia(float cantidad)
+    {
+        energiaActual += cantidad;
+        energiaActual = Mathf.Clamp(energiaActual, 0f, energiaMaxima);
     }
 }
