@@ -2,16 +2,22 @@ using UnityEngine;
 
 public class ControlNave : MonoBehaviour
 {
+    [Header("Movimiento")]
     [SerializeField] private float velocidad = 6f;
     [SerializeField] private float velocidadAvanceCamara = 2f;
+
+    [Header("Disparos")]
     [SerializeField] private GameObject proyectilNormalPrefab;
     [SerializeField] private GameObject proyectilExplosivoPrefab;
     [SerializeField] private Transform puntoDisparo;
     [SerializeField] private float velocidadProyectil = 12f;
     [SerializeField] private float cadenciaDisparo = 0.2f;
-    private float tiempoUltimoDisparo = 0f;
+
+    [Header("Energía")]
     [SerializeField] private float energiaActual = 0f;
     [SerializeField] private float energiaMaxima = 100f;
+
+    private float tiempoUltimoDisparo = 0f;
 
     void Update()
     {
@@ -37,52 +43,35 @@ public class ControlNave : MonoBehaviour
 
     void GestionarDisparo()
     {
-        if (Time.time >= tiempoUltimoDisparo + cadenciaDisparo)
+        if (Time.time < tiempoUltimoDisparo + cadenciaDisparo) return;
+
+        if (Input.GetKey(KeyCode.Space))
         {
-            if (Input.GetKey(KeyCode.Space))
-            {
-                DispararNormal();
-                tiempoUltimoDisparo = Time.time;
-            }
-            else if (Input.GetKeyDown(KeyCode.F) && energiaActual >= energiaMaxima)
-            {
-                DispararExplosivo();
-                tiempoUltimoDisparo = Time.time;
-            }
+            Disparar(proyectilNormalPrefab, velocidadProyectil);
+            tiempoUltimoDisparo = Time.time;
         }
-    }
-
-    void DispararNormal()
-    {
-        if (proyectilNormalPrefab != null && puntoDisparo != null)
+        else if (Input.GetKeyDown(KeyCode.F) && energiaActual >= energiaMaxima)
         {
-            GameObject proyectil = Instantiate(proyectilNormalPrefab, puntoDisparo.position, puntoDisparo.rotation);
-            Rigidbody2D rb = proyectil.GetComponent<Rigidbody2D>();
-            if (rb != null)
-            {
-                rb.linearVelocity = new Vector2(velocidadProyectil, 0f);
-            }
-        }
-    }
-
-    void DispararExplosivo()
-    {
-        if (proyectilExplosivoPrefab != null && puntoDisparo != null)
-        {
-            GameObject proyectil = Instantiate(proyectilExplosivoPrefab, puntoDisparo.position, puntoDisparo.rotation);
-            Rigidbody2D rb = proyectil.GetComponent<Rigidbody2D>();
-            if (rb != null)
-            {
-                rb.linearVelocity = new Vector2(velocidadProyectil * 1.2f, 0f);
-            }
-
+            Disparar(proyectilExplosivoPrefab, velocidadProyectil * 1.2f);
             energiaActual = 0f;
+            tiempoUltimoDisparo = Time.time;
+        }
+    }
+
+    void Disparar(GameObject prefabBala, float velBala)
+    {
+        if (prefabBala == null || puntoDisparo == null) return;
+
+        GameObject proyectil = Instantiate(prefabBala, puntoDisparo.position, puntoDisparo.rotation);
+        Rigidbody2D rb = proyectil.GetComponent<Rigidbody2D>();
+        if (rb != null)
+        {
+            rb.linearVelocity = new Vector2(velBala, 0f);
         }
     }
 
     public void SumarEnergia(float cantidad)
     {
-        energiaActual += cantidad;
-        energiaActual = Mathf.Clamp(energiaActual, 0f, energiaMaxima);
+        energiaActual = Mathf.Clamp(energiaActual + cantidad, 0f, energiaMaxima);
     }
 }

@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 491eab29adc577f4d97f2a36a8e9d91f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2516319356217079272
+    second: "BolasCa\xF1on_0"
+  - first:
+      213: -6116124355593369040
+    second: "BolasCa\xF1on_1"
+  - first:
+      213: 5830878328316007775
+    second: "BolasCa\xF1on_2"
+  - first:
+      213: 634782148528201052
+    second: "BolasCa\xF1on_3"
+  - first:
+      213: 1065076813399044502
+    second: "BolasCa\xF1on_4"
+  - first:
+      213: 5163345257513884976
+    second: "BolasCa\xF1on_5"
+  - first:
+      213: 2342549056996588072
+    second: "BolasCa\xF1on_6"
+  - first:
+      213: 3112329963691959295
+    second: "BolasCa\xF1on_7"
+  - first:
+      213: 590691949589186502
+    second: "BolasCa\xF1on_8"
+  - first:
+      213: 7766012010672825313
+    second: "BolasCa\xF1on_9"
+  - first:
+      213: -1222144745297321168
+    second: "BolasCa\xF1on_10"
+  - first:
+      213: 5278213559558684607
+    second: "BolasCa\xF1on_11"
+  - first:
+      213: -2572323792367607313
+    second: "BolasCa\xF1on_12"
+  - first:
+      213: 730506724011672933
+    second: "BolasCa\xF1on_13"
+  - first:
+      213: 6719104264386878320
+    second: "BolasCa\xF1on_14"
+  - first:
+      213: -5456444826577611267
+    second: "BolasCa\xF1on_15"
+  - first:
+      213: -526881538365911759
+    second: "BolasCa\xF1on_16"
+  - first:
+      213: 1959823852748140723
+    second: "BolasCa\xF1on_17"
+  - first:
+      213: -2333062867514741256
+    second: "BolasCa\xF1on_18"
+  - first:
+      213: 902043151154712969
+    second: "BolasCa\xF1on_19"
+  - first:
+      213: 1430811759709732538
+    second: "BolasCa\xF1on_20"
+  - first:
+      213: 4361924447417351210
+    second: "BolasCa\xF1on_21"
+  - first:
+      213: 5017816881080374096
+    second: "BolasCa\xF1on_22"
+  - first:
+      213: -1423475467347150349
+    second: "BolasCa\xF1on_23"
+  - first:
+      213: -210936430917587345
+    second: "BolasCa\xF1on_24"
+  - first:
+      213: -478712573259313833
+    second: "BolasCa\xF1on_25"
+  - first:
+      213: -3533375053830301993
+    second: "BolasCa\xF1on_26"
+  - first:
+      213: 6549247037487038255
+    second: "BolasCa\xF1on_27"
+  - first:
+      213: 2841081444638401896
+    second: "BolasCa\xF1on_28"
+  - first:
+      213: 3982646708448493776
+    second: "BolasCa\xF1on_29"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_0"
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 112
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e532c85f13cbe220800000000000000
+      internalID: 2516319356217079272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_1"
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 112
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a0ebe9d492f1ba0800000000000000
+      internalID: -6116124355593369040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_2"
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 112
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f559ccf32f07be050800000000000000
+      internalID: 5830878328316007775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_3"
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 112
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d58c830033fc800800000000000000
+      internalID: 634782148528201052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_4"
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 112
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691b72108b9e7ce00800000000000000
+      internalID: 1065076813399044502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_5"
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 112
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d10d6b723e7a740800000000000000
+      internalID: 5163345257513884976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_6"
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 112
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a353bb4f7628020800000000000000
+      internalID: 2342549056996588072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_7"
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 112
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3e9a5bc97313b20800000000000000
+      internalID: 3112329963691959295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_8"
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 112
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c742f2d23f823800800000000000000
+      internalID: 590691949589186502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_9"
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 112
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3229117ca66cb60800000000000000
+      internalID: 7766012010672825313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_10"
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 112
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033617054d11a0fe0800000000000000
+      internalID: -1222144745297321168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_11"
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 112
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf352a644bff3940800000000000000
+      internalID: 5278213559558684607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_12"
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 112
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1a4acb3254d4cd0800000000000000
+      internalID: -2572323792367607313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_13"
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 112
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56500cebef7432a00800000000000000
+      internalID: 730506724011672933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_14"
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 112
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b9797aabd0f3d50800000000000000
+      internalID: 6719104264386878320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_15"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 145
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5d257f650d644b0800000000000000
+      internalID: -5456444826577611267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_16"
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 35
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d0dfa480420b8f0800000000000000
+      internalID: -526881538365911759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_17"
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 35
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0f3651961b23b10800000000000000
+      internalID: 1959823852748140723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_18"
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 35
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd212fdeab4f9fd0800000000000000
+      internalID: -2333062867514741256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_19"
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 35
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98196ac7773b48c00800000000000000
+      internalID: 902043151154712969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_20"
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 35
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe33f5f6b34bd310800000000000000
+      internalID: 1430811759709732538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_21"
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 35
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c3769ac2ba88c30800000000000000
+      internalID: 4361924447417351210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_22"
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 35
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05311c82eddd2a540800000000000000
+      internalID: 5017816881080374096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_23"
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 35
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f93a46ba9cce3ce0800000000000000
+      internalID: -1423475467347150349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_24"
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 35
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ee7f40f6a921df0800000000000000
+      internalID: -210936430917587345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_25"
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 35
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d8d5173754b59f0800000000000000
+      internalID: -478712573259313833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_26"
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 35
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6d732fb1ee6fec0800000000000000
+      internalID: -3533375053830301993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_27"
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 35
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2fb1bf2b7993ea50800000000000000
+      internalID: 6549247037487038255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_28"
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 35
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86520ad658c8d6720800000000000000
+      internalID: 2841081444638401896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "BolasCa\xF1on_29"
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 35
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d083f29414354730800000000000000
+      internalID: 3982646708448493776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "BolasCa\xF1on_0": 2516319356217079272
+      "BolasCa\xF1on_1": -6116124355593369040
+      "BolasCa\xF1on_10": -1222144745297321168
+      "BolasCa\xF1on_11": 5278213559558684607
+      "BolasCa\xF1on_12": -2572323792367607313
+      "BolasCa\xF1on_13": 730506724011672933
+      "BolasCa\xF1on_14": 6719104264386878320
+      "BolasCa\xF1on_15": -5456444826577611267
+      "BolasCa\xF1on_16": -526881538365911759
+      "BolasCa\xF1on_17": 1959823852748140723
+      "BolasCa\xF1on_18": -2333062867514741256
+      "BolasCa\xF1on_19": 902043151154712969
+      "BolasCa\xF1on_2": 5830878328316007775
+      "BolasCa\xF1on_20": 1430811759709732538
+      "BolasCa\xF1on_21": 4361924447417351210
+      "BolasCa\xF1on_22": 5017816881080374096
+      "BolasCa\xF1on_23": -1423475467347150349
+      "BolasCa\xF1on_24": -210936430917587345
+      "BolasCa\xF1on_25": -478712573259313833
+      "BolasCa\xF1on_26": -3533375053830301993
+      "BolasCa\xF1on_27": 6549247037487038255
+      "BolasCa\xF1on_28": 2841081444638401896
+      "BolasCa\xF1on_29": 3982646708448493776
+      "BolasCa\xF1on_3": 634782148528201052
+      "BolasCa\xF1on_4": 1065076813399044502
+      "BolasCa\xF1on_5": 5163345257513884976
+      "BolasCa\xF1on_6": 2342549056996588072
+      "BolasCa\xF1on_7": 3112329963691959295
+      "BolasCa\xF1on_8": 590691949589186502
+      "BolasCa\xF1on_9": 7766012010672825313
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

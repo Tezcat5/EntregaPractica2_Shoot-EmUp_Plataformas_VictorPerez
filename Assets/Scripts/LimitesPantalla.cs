@@ -9,12 +9,11 @@ public class LimitesPantalla : MonoBehaviour
     void Start()
     {
         camaraPrincipal = Camera.main;
-        SpriteRenderer spriteRenderer = GetComponent<SpriteRenderer>();
-
-        if (spriteRenderer != null)
+        SpriteRenderer sr = GetComponent<SpriteRenderer>();
+        if (sr != null)
         {
-            mitadAnchoSprite = spriteRenderer.bounds.extents.x;
-            mitadAltoSprite = spriteRenderer.bounds.extents.y;
+            mitadAnchoSprite = sr.bounds.extents.x;
+            mitadAltoSprite = sr.bounds.extents.y;
         }
     }
 
@@ -22,17 +21,12 @@ public class LimitesPantalla : MonoBehaviour
     {
         if (camaraPrincipal == null) return;
 
-        Vector3 esquinaInferiorIzquierda = camaraPrincipal.ViewportToWorldPoint(new Vector3(0f, 0f, 0f));
-        Vector3 esquinaSuperiorDerecha = camaraPrincipal.ViewportToWorldPoint(new Vector3(1f, 1f, 0f));
+        Vector3 min = camaraPrincipal.ViewportToWorldPoint(new Vector3(0f, 0f, 0f));
+        Vector3 max = camaraPrincipal.ViewportToWorldPoint(new Vector3(1f, 1f, 0f));
 
-        float minX = esquinaInferiorIzquierda.x + mitadAnchoSprite;
-        float maxX = esquinaSuperiorDerecha.x - mitadAnchoSprite;
-        float minY = esquinaInferiorIzquierda.y + mitadAltoSprite;
-        float maxY = esquinaSuperiorDerecha.y - mitadAltoSprite;
-
-        Vector3 posicion = transform.position;
-        posicion.x = Mathf.Clamp(posicion.x, minX, maxX);
-        posicion.y = Mathf.Clamp(posicion.y, minY, maxY);
-        transform.position = posicion;
+        Vector3 pos = transform.position;
+        pos.x = Mathf.Clamp(pos.x, min.x + mitadAnchoSprite, max.x - mitadAnchoSprite);
+        pos.y = Mathf.Clamp(pos.y, min.y + mitadAltoSprite, max.y - mitadAltoSprite);
+        transform.position = pos;
     }
 }

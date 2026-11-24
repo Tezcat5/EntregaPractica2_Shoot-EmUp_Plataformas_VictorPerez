@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class ProyectilEnemigo : MonoBehaviour
 {
-    [SerializeField] private int danio = 1;
     [SerializeField] private float tiempoVida = 5f;
 
     void Start()
@@ -12,8 +11,7 @@ public class ProyectilEnemigo : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D otro)
     {
-        ControlNave jugador = otro.GetComponent<ControlNave>();
-        if (jugador != null)
+        if (otro.GetComponentInParent<ControlNave>() != null)
         {
             Destroy(gameObject);
         }
