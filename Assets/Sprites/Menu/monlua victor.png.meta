@@ -1,0 +1,652 @@
+fileFormatVersion: 2
+guid: d6ea51c150d9e964c86e7b778de991f3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3843461121114819185
+    second: monlua victor_0
+  - first:
+      213: 6988751012508432531
+    second: monlua victor_1
+  - first:
+      213: 6809598591739563141
+    second: monlua victor_2
+  - first:
+      213: 2523377538721891853
+    second: monlua victor_3
+  - first:
+      213: 5681726342041107303
+    second: monlua victor_4
+  - first:
+      213: -318625355796213551
+    second: monlua victor_5
+  - first:
+      213: -1617715057526624072
+    second: monlua victor_6
+  - first:
+      213: 6418280676045151464
+    second: monlua victor_7
+  - first:
+      213: -7727828946378718010
+    second: monlua victor_8
+  - first:
+      213: 5835835870628709204
+    second: monlua victor_9
+  - first:
+      213: 8805757541232617256
+    second: monlua victor_10
+  - first:
+      213: 7848588993229057513
+    second: monlua victor_11
+  - first:
+      213: -3918420526960783689
+    second: monlua victor_12
+  - first:
+      213: -2909103350039625288
+    second: monlua victor_13
+  - first:
+      213: -7367102825536666089
+    second: monlua victor_14
+  - first:
+      213: 2646219116456666762
+    second: monlua victor_15
+  - first:
+      213: -5655965054189469197
+    second: monlua victor_16
+  - first:
+      213: -5785414232163833295
+    second: monlua victor_17
+  - first:
+      213: 6044244831584715203
+    second: monlua victor_18
+  - first:
+      213: 412588273118666714
+    second: monlua victor_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: monlua victor_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 267
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f853def497849aac0800000000000000
+      internalID: -3843461121114819185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_1
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 2
+        width: 77
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398773494080df060800000000000000
+      internalID: 6988751012508432531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_2
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 1
+        width: 186
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c03a327dd808e50800000000000000
+      internalID: 6809598591739563141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_3
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 1
+        width: 269
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06c7b58086d40320800000000000000
+      internalID: 2523377538721891853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_4
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 202
+        width: 107
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76bf658410c89de40800000000000000
+      internalID: 5681726342041107303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_5
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 2
+        width: 166
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d095535de3049bf0800000000000000
+      internalID: -318625355796213551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_6
+      rect:
+        serializedVersion: 2
+        x: 2801
+        y: 2
+        width: 199
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b03358e9b8bc89e0800000000000000
+      internalID: -1617715057526624072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_7
+      rect:
+        serializedVersion: 2
+        x: 3114
+        y: 202
+        width: 107
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecdc64f440521950800000000000000
+      internalID: 6418280676045151464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_8
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 2
+        width: 217
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c48d1e548c31c490800000000000000
+      internalID: -7727828946378718010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_9
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 2
+        width: 231
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4538e440ecd0df050800000000000000
+      internalID: 5835835870628709204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_10
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 1
+        width: 222
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827236f24d5543a70800000000000000
+      internalID: 8805757541232617256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_11
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 0
+        width: 231
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed65711b1acbec60800000000000000
+      internalID: 7848588993229057513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_12
+      rect:
+        serializedVersion: 2
+        x: 1795
+        y: 1
+        width: 88
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be47e99a49fe99c0800000000000000
+      internalID: -3918420526960783689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_13
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 1
+        width: 205
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b14dfd8ae9c0a7d0800000000000000
+      internalID: -2909103350039625288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_14
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2
+        width: 216
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7164c14430bc2c990800000000000000
+      internalID: -7367102825536666089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_15
+      rect:
+        serializedVersion: 2
+        x: 2532
+        y: 2
+        width: 195
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a866f32244249b420800000000000000
+      internalID: 2646219116456666762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_16
+      rect:
+        serializedVersion: 2
+        x: 3011
+        y: 1
+        width: 205
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f18303ffb9f181b0800000000000000
+      internalID: -5655965054189469197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_17
+      rect:
+        serializedVersion: 2
+        x: 3227
+        y: 2
+        width: 195
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13aa265886416bfa0800000000000000
+      internalID: -5785414232163833295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_18
+      rect:
+        serializedVersion: 2
+        x: 3431
+        y: 1
+        width: 205
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1091a86a871e350800000000000000
+      internalID: 6044244831584715203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monlua victor_19
+      rect:
+        serializedVersion: 2
+        x: 3647
+        y: 2
+        width: 177
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adfdab139dec9b500800000000000000
+      internalID: 412588273118666714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      monlua victor_0: -3843461121114819185
+      monlua victor_1: 6988751012508432531
+      monlua victor_10: 8805757541232617256
+      monlua victor_11: 7848588993229057513
+      monlua victor_12: -3918420526960783689
+      monlua victor_13: -2909103350039625288
+      monlua victor_14: -7367102825536666089
+      monlua victor_15: 2646219116456666762
+      monlua victor_16: -5655965054189469197
+      monlua victor_17: -5785414232163833295
+      monlua victor_18: 6044244831584715203
+      monlua victor_19: 412588273118666714
+      monlua victor_2: 6809598591739563141
+      monlua victor_3: 2523377538721891853
+      monlua victor_4: 5681726342041107303
+      monlua victor_5: -318625355796213551
+      monlua victor_6: -1617715057526624072
+      monlua victor_7: 6418280676045151464
+      monlua victor_8: -7727828946378718010
+      monlua victor_9: 5835835870628709204
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

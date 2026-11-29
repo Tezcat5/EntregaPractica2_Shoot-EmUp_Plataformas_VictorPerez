@@ -1,0 +1,1354 @@
+fileFormatVersion: 2
+guid: eb1842b3478e3a7448b97097f9c24736
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5085330394320435103
+    second: makelele_secciones_transparente (1)_0
+  - first:
+      213: -7934476911435356051
+    second: makelele_secciones_transparente (1)_1
+  - first:
+      213: 8402465734864290600
+    second: makelele_secciones_transparente (1)_2
+  - first:
+      213: 9198357957459786128
+    second: makelele_secciones_transparente (1)_3
+  - first:
+      213: -611703965780827697
+    second: makelele_secciones_transparente (1)_4
+  - first:
+      213: 4302299311403510497
+    second: makelele_secciones_transparente (1)_5
+  - first:
+      213: -6865752963031757266
+    second: makelele_secciones_transparente (1)_6
+  - first:
+      213: 4917700219448550644
+    second: makelele_secciones_transparente (1)_7
+  - first:
+      213: 4356129062743659233
+    second: makelele_secciones_transparente (1)_8
+  - first:
+      213: -3576658475225212741
+    second: makelele_secciones_transparente (1)_9
+  - first:
+      213: -1723483832669160213
+    second: makelele_secciones_transparente (1)_10
+  - first:
+      213: 1883099873641217872
+    second: makelele_secciones_transparente (1)_11
+  - first:
+      213: -5092188851139791526
+    second: makelele_secciones_transparente (1)_12
+  - first:
+      213: 5896928006625743069
+    second: makelele_secciones_transparente (1)_13
+  - first:
+      213: 330701400244048162
+    second: makelele_secciones_transparente (1)_14
+  - first:
+      213: 9097806662513397992
+    second: makelele_secciones_transparente (1)_15
+  - first:
+      213: 7458944381824417793
+    second: makelele_secciones_transparente (1)_16
+  - first:
+      213: 6639582226521764159
+    second: makelele_secciones_transparente (1)_17
+  - first:
+      213: -2783867538835848684
+    second: makelele_secciones_transparente (1)_18
+  - first:
+      213: -8154253851558724866
+    second: makelele_secciones_transparente (1)_19
+  - first:
+      213: -7851116320801153813
+    second: makelele_secciones_transparente (1)_20
+  - first:
+      213: -5946580226095583986
+    second: makelele_secciones_transparente (1)_21
+  - first:
+      213: -234707851927509473
+    second: makelele_secciones_transparente (1)_22
+  - first:
+      213: 5473127919382028488
+    second: makelele_secciones_transparente (1)_23
+  - first:
+      213: -1833204475798515204
+    second: makelele_secciones_transparente (1)_24
+  - first:
+      213: 5574885790079894869
+    second: makelele_secciones_transparente (1)_25
+  - first:
+      213: -3307653872854610695
+    second: makelele_secciones_transparente (1)_26
+  - first:
+      213: 4119980786385820351
+    second: makelele_secciones_transparente (1)_27
+  - first:
+      213: -1950763069344699883
+    second: makelele_secciones_transparente (1)_28
+  - first:
+      213: -7728190069818733903
+    second: makelele_secciones_transparente (1)_29
+  - first:
+      213: -3440355913074598336
+    second: makelele_secciones_transparente (1)_30
+  - first:
+      213: -8196635251952568101
+    second: makelele_secciones_transparente (1)_31
+  - first:
+      213: 7583463630938409029
+    second: makelele_secciones_transparente (1)_32
+  - first:
+      213: -7481531889474402921
+    second: makelele_secciones_transparente (1)_33
+  - first:
+      213: 986898566184850398
+    second: makelele_secciones_transparente (1)_34
+  - first:
+      213: 6074446828158201747
+    second: makelele_secciones_transparente (1)_35
+  - first:
+      213: -9214588078934310944
+    second: makelele_secciones_transparente (1)_36
+  - first:
+      213: -4746172865377452327
+    second: makelele_secciones_transparente (1)_37
+  - first:
+      213: -8893131866861680834
+    second: makelele_secciones_transparente (1)_38
+  - first:
+      213: 691040599268472681
+    second: makelele_secciones_transparente (1)_39
+  - first:
+      213: 3808750795177836577
+    second: makelele_secciones_transparente (1)_40
+  - first:
+      213: -906899620126286883
+    second: makelele_secciones_transparente (1)_41
+  - first:
+      213: 3788652308341105301
+    second: makelele_secciones_transparente (1)_42
+  - first:
+      213: -5996800616830333438
+    second: makelele_secciones_transparente (1)_43
+  - first:
+      213: -27510067066376978
+    second: makelele_secciones_transparente (1)_44
+  - first:
+      213: 5524616128181332543
+    second: makelele_secciones_transparente (1)_45
+  - first:
+      213: -2106827689630450420
+    second: makelele_secciones_transparente (1)_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 906
+        width: 119
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 168880913f64d69b0800000000000000
+      internalID: -5085330394320435103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_1
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 906
+        width: 117
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d686b57a94313e190800000000000000
+      internalID: -7934476911435356051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_2
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 906
+        width: 122
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8234af3511e8b9470800000000000000
+      internalID: 8402465734864290600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_3
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 906
+        width: 117
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099374bc3d127af70800000000000000
+      internalID: 9198357957459786128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_4
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 906
+        width: 121
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1afebeb7ac287f0800000000000000
+      internalID: -611703965780827697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_5
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 906
+        width: 119
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea2d9ddd66d4bb30800000000000000
+      internalID: 4302299311403510497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_6
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 906
+        width: 117
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e08e27e02f7b0a0800000000000000
+      internalID: -6865752963031757266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_7
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 906
+        width: 117
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f467146b4e2f3440800000000000000
+      internalID: 4917700219448550644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_8
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 622
+        width: 117
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e257948d44147c30800000000000000
+      internalID: 4356129062743659233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_9
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 622
+        width: 119
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb89f4511182d5ec0800000000000000
+      internalID: -3576658475225212741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_10
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 623
+        width: 131
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec30a9e594f418e0800000000000000
+      internalID: -1723483832669160213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_11
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 661
+        width: 117
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05fb7f4ab5d122a10800000000000000
+      internalID: 1883099873641217872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_12
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 691
+        width: 118
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55bb9e2839e459b0800000000000000
+      internalID: -5092188851139791526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_13
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 703
+        width: 122
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0dafc57c816d150800000000000000
+      internalID: 5896928006625743069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_14
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 663
+        width: 118
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2215540eb23e69400800000000000000
+      internalID: 330701400244048162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_15
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 623
+        width: 125
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e01b4215f6e14e70800000000000000
+      internalID: 9097806662513397992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_16
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 491
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1004a06656e738760800000000000000
+      internalID: 7458944381824417793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_17
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 502
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31b3d46bd8842c50800000000000000
+      internalID: 6639582226521764159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_18
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 498
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412c2f51937bd59d0800000000000000
+      internalID: -2783867538835848684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_19
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 498
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa3b79335546de80800000000000000
+      internalID: -8154253851558724866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_20
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 500
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec1060ad4b3b0390800000000000000
+      internalID: -7851116320801153813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_21
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 496
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0de53b6ac0897da0800000000000000
+      internalID: -5946580226095583986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_22
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 502
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16add3c3762ebcf0800000000000000
+      internalID: -234707851927509473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_23
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 491
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0e90548d474fb40800000000000000
+      internalID: 5473127919382028488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_24
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 488
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf19f53fd362f86e0800000000000000
+      internalID: -1833204475798515204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_25
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 503
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555c51dc619fd5d40800000000000000
+      internalID: 5574885790079894869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_26
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 490
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc4e8cc35ad812d0800000000000000
+      internalID: -3307653872854610695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_27
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 485
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba16f552bc1d2930800000000000000
+      internalID: 4119980786385820351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_28
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 484
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a22c2f25f7de4e0800000000000000
+      internalID: -1950763069344699883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_29
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 483
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bac0c3c314ffb490800000000000000
+      internalID: -7728190069818733903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_30
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 486
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e164c56866140d0800000000000000
+      internalID: -3440355913074598336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 364
+        width: 115
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd83ced7aa3bf3e80800000000000000
+      internalID: -8196635251952568101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_32
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 339
+        width: 128
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5488d215effdd3960800000000000000
+      internalID: 7583463630938409029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_33
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 336
+        width: 121
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7950f18a2624c2890800000000000000
+      internalID: -7481531889474402921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_34
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 340
+        width: 118
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed35ac2640b22bd00800000000000000
+      internalID: 986898566184850398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_35
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 336
+        width: 124
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f2e57d435cc4450800000000000000
+      internalID: 6074446828158201747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_36
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 341
+        width: 116
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef329396f43f1080800000000000000
+      internalID: -9214588078934310944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_37
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 337
+        width: 120
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de349cdce4322eb0800000000000000
+      internalID: -4746172865377452327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_38
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 338
+        width: 120
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37c0075faf359480800000000000000
+      internalID: -8893131866861680834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_39
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 54
+        width: 118
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96735c483c1179900800000000000000
+      internalID: 691040599268472681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_40
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 54
+        width: 117
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120cf882ba66bd430800000000000000
+      internalID: 3808750795177836577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_41
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 55
+        width: 121
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb9f67b99b0a63f0800000000000000
+      internalID: -906899620126286883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_42
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 53
+        width: 122
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 592a228833ff39430800000000000000
+      internalID: 3788652308341105301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_43
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 55
+        width: 127
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e0cf48c9517cca0800000000000000
+      internalID: -5996800616830333438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_44
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 55
+        width: 117
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eece2c06db34e9ff0800000000000000
+      internalID: -27510067066376978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_45
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 55
+        width: 122
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a64a019116bac40800000000000000
+      internalID: 5524616128181332543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: makelele_secciones_transparente (1)_46
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 54
+        width: 120
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0dbe94f06b03c2e0800000000000000
+      internalID: -2106827689630450420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      makelele_secciones_transparente (1)_0: -5085330394320435103
+      makelele_secciones_transparente (1)_1: -7934476911435356051
+      makelele_secciones_transparente (1)_10: -1723483832669160213
+      makelele_secciones_transparente (1)_11: 1883099873641217872
+      makelele_secciones_transparente (1)_12: -5092188851139791526
+      makelele_secciones_transparente (1)_13: 5896928006625743069
+      makelele_secciones_transparente (1)_14: 330701400244048162
+      makelele_secciones_transparente (1)_15: 9097806662513397992
+      makelele_secciones_transparente (1)_16: 7458944381824417793
+      makelele_secciones_transparente (1)_17: 6639582226521764159
+      makelele_secciones_transparente (1)_18: -2783867538835848684
+      makelele_secciones_transparente (1)_19: -8154253851558724866
+      makelele_secciones_transparente (1)_2: 8402465734864290600
+      makelele_secciones_transparente (1)_20: -7851116320801153813
+      makelele_secciones_transparente (1)_21: -5946580226095583986
+      makelele_secciones_transparente (1)_22: -234707851927509473
+      makelele_secciones_transparente (1)_23: 5473127919382028488
+      makelele_secciones_transparente (1)_24: -1833204475798515204
+      makelele_secciones_transparente (1)_25: 5574885790079894869
+      makelele_secciones_transparente (1)_26: -3307653872854610695
+      makelele_secciones_transparente (1)_27: 4119980786385820351
+      makelele_secciones_transparente (1)_28: -1950763069344699883
+      makelele_secciones_transparente (1)_29: -7728190069818733903
+      makelele_secciones_transparente (1)_3: 9198357957459786128
+      makelele_secciones_transparente (1)_30: -3440355913074598336
+      makelele_secciones_transparente (1)_31: -8196635251952568101
+      makelele_secciones_transparente (1)_32: 7583463630938409029
+      makelele_secciones_transparente (1)_33: -7481531889474402921
+      makelele_secciones_transparente (1)_34: 986898566184850398
+      makelele_secciones_transparente (1)_35: 6074446828158201747
+      makelele_secciones_transparente (1)_36: -9214588078934310944
+      makelele_secciones_transparente (1)_37: -4746172865377452327
+      makelele_secciones_transparente (1)_38: -8893131866861680834
+      makelele_secciones_transparente (1)_39: 691040599268472681
+      makelele_secciones_transparente (1)_4: -611703965780827697
+      makelele_secciones_transparente (1)_40: 3808750795177836577
+      makelele_secciones_transparente (1)_41: -906899620126286883
+      makelele_secciones_transparente (1)_42: 3788652308341105301
+      makelele_secciones_transparente (1)_43: -5996800616830333438
+      makelele_secciones_transparente (1)_44: -27510067066376978
+      makelele_secciones_transparente (1)_45: 5524616128181332543
+      makelele_secciones_transparente (1)_46: -2106827689630450420
+      makelele_secciones_transparente (1)_5: 4302299311403510497
+      makelele_secciones_transparente (1)_6: -6865752963031757266
+      makelele_secciones_transparente (1)_7: 4917700219448550644
+      makelele_secciones_transparente (1)_8: 4356129062743659233
+      makelele_secciones_transparente (1)_9: -3576658475225212741
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
