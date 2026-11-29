@@ -4,8 +4,10 @@ public class MovimientoCamaraInfinito : MonoBehaviour
 {
     [SerializeField] private float velocidadScroll = 2f;
 
+    public float VelocidadScroll => velocidadScroll;
+
     void Update()
     {
-        transform.Translate(Vector3.right * velocidadScroll * Time.deltaTime);
+        transform.position += Vector3.right * velocidadScroll * Time.deltaTime;
     }
 }

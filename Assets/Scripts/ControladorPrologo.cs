@@ -30,6 +30,15 @@ public class ControladorPrologo : MonoBehaviour
     public GameObject botonSi;
     public GameObject botonNo;
 
+    [Header("Cuenta atrás final y movimiento")]
+    public GameObject pantallaCuentaAtras;
+    public RectTransform contenedorMovilCuentaAtras;
+    public TextMeshProUGUI textoCuentaAtras;
+    public float tiempoEntreNumeros = 0.75f;
+    public string textoFinalCuentaAtras = "¡YAA!";
+    public float distanciaFueraPantalla = 1400f;
+    public float duracionDesplazamiento = 0.45f;
+
     [Header("Frases y siguiente escena")]
     [TextArea(3, 5)]
     public string fraseInicialMakelele = "Como te iba contando, necesito tu ayuda para recuperarlo antes que los monos de la aldea lo averiguen y me echen la culpa. Podrias ayudarme?";
@@ -37,11 +46,11 @@ public class ControladorPrologo : MonoBehaviour
     [TextArea(2, 4)]
     public string fraseInsistenciaMakelele = "Porfi, porfi... no me dejes tirado ahora. Me ayudaras?";
 
-    [TextArea(2, 4)]
-    public string fraseAlAceptar = "Sabia que podia contar contigo! Vamos a por ellos!";
+    [TextArea(2, 5)]
+    public string fraseAlAceptar = "Sabia que podia contar contigo! Vamos a por ellos! Te dejare mi nave de cosechar para llegar a la isla de esos maleantes.";
 
     public string nombreEscenaSiguiente = "FasePlataformas";
-    public float esperaTrasAceptar = 1.5f;
+    public float esperaTrasAceptar = 1.2f;
 
     private string textoCompletoResumen;
     private Coroutine rutinaActual;
@@ -54,6 +63,7 @@ public class ControladorPrologo : MonoBehaviour
         if (fondoDialogo != null) fondoDialogo.SetActive(false);
         if (bocadillo != null) bocadillo.SetActive(false);
         if (textoDialogo != null) textoDialogo.text = "";
+        if (pantallaCuentaAtras != null) pantallaCuentaAtras.SetActive(false);
         OcultarBotonesRespuesta();
 
         if (textoResumen != null)
@@ -93,7 +103,7 @@ public class ControladorPrologo : MonoBehaviour
         ReproducirAnimacion(animatorMakelele, clipMakeleleLlorar);
 
         if (rutinaActual != null) StopCoroutine(rutinaActual);
-        rutinaActual = StartCoroutine(SecuenciaDialogo(fraseInicialMakelele));
+        rutinaActual = StartCoroutine(SecuenciaDialogo(fraseInicialMakelele, volverDkAIdleAlFinal: false, clipGestoDk: null));
     }
 
     public void AlPulsarSi()
@@ -118,7 +128,7 @@ public class ControladorPrologo : MonoBehaviour
         ReproducirAnimacion(animatorMakelele, clipMakeleleLlorar);
 
         if (rutinaActual != null) StopCoroutine(rutinaActual);
-        rutinaActual = StartCoroutine(SecuenciaDialogo(fraseInsistenciaMakelele));
+        rutinaActual = StartCoroutine(SecuenciaDialogo(fraseInsistenciaMakelele, volverDkAIdleAlFinal: true, clipGestoDk: clipDkNo));
     }
 
     private void ReproducirAnimacion(Animator anim, string nombreClip)
@@ -129,7 +139,22 @@ public class ControladorPrologo : MonoBehaviour
         }
     }
 
-    private IEnumerator SecuenciaDialogo(string frase)
+    private float ObtenerDuracionClip(Animator anim, string nombreClip)
+    {
+        if (anim == null || anim.runtimeAnimatorController == null || string.IsNullOrEmpty(nombreClip))
+            return 0f;
+
+        foreach (AnimationClip clip in anim.runtimeAnimatorController.animationClips)
+        {
+            if (clip != null && clip.name == nombreClip)
+            {
+                return clip.length;
+            }
+        }
+        return 0f;
+    }
+
+    private IEnumerator SecuenciaDialogo(string frase, bool volverDkAIdleAlFinal, string clipGestoDk)
     {
         if (!bocadillo.activeSelf)
         {
@@ -142,19 +167,98 @@ public class ControladorPrologo : MonoBehaviour
             yield return StartCoroutine(EscribirTexto(textoDialogo, frase));
         }
 
+        if (volverDkAIdleAlFinal)
+        {
+            float duracionGesto = ObtenerDuracionClip(animatorDonkey, clipGestoDk);
+            if (duracionGesto > 0f)
+            {
+                yield return new WaitForSeconds(duracionGesto);
+            }
+            ReproducirAnimacion(animatorDonkey, clipDkIdle);
+        }
+
+        ReproducirAnimacion(animatorMakelele, clipMakeleleLlorar);
         MostrarBotonesRespuesta();
     }
 
     private IEnumerator SecuenciaAceptar()
     {
         if (bocadillo != null) bocadillo.SetActive(true);
+
+        float duracionSi = ObtenerDuracionClip(animatorDonkey, clipDkSi);
+        float esperaPrevia = Mathf.Max(esperaTrasAceptar, duracionSi);
+
         if (textoDialogo != null)
         {
             yield return StartCoroutine(EscribirTexto(textoDialogo, fraseAlAceptar));
         }
 
-        yield return new WaitForSeconds(esperaTrasAceptar);
+        if (esperaPrevia > 0f)
+        {
+            yield return new WaitForSeconds(esperaPrevia);
+        }
+
+        if (pantallaCuentaAtras != null)
+        {
+            pantallaCuentaAtras.SetActive(true);
+
+            if (contenedorMovilCuentaAtras != null)
+            {
+                Vector2 posInicial = contenedorMovilCuentaAtras.anchoredPosition;
+                posInicial.x = -distanciaFueraPantalla;
+                contenedorMovilCuentaAtras.anchoredPosition = posInicial;
+
+                if (textoCuentaAtras != null) textoCuentaAtras.text = "";
+
+                yield return StartCoroutine(MoverHorizontal(contenedorMovilCuentaAtras, -distanciaFueraPantalla, 0f, duracionDesplazamiento));
+            }
+
+            if (textoCuentaAtras != null)
+            {
+                string[] pasos = { "3", "2", "1", textoFinalCuentaAtras };
+                foreach (string paso in pasos)
+                {
+                    textoCuentaAtras.text = paso;
+                    yield return new WaitForSeconds(tiempoEntreNumeros);
+                }
+            }
+
+            if (contenedorMovilCuentaAtras != null)
+            {
+                yield return StartCoroutine(MoverHorizontal(contenedorMovilCuentaAtras, 0f, distanciaFueraPantalla, duracionDesplazamiento));
+            }
+
+            pantallaCuentaAtras.SetActive(false);
+        }
+
         SceneManager.LoadScene(nombreEscenaSiguiente);
+    }
+
+    private IEnumerator MoverHorizontal(RectTransform rect, float origenX, float destinoX, float duracion)
+    {
+        if (duracion <= 0f)
+        {
+            Vector2 posDirecta = rect.anchoredPosition;
+            posDirecta.x = destinoX;
+            rect.anchoredPosition = posDirecta;
+            yield break;
+        }
+
+        float tiempo = 0f;
+        while (tiempo < duracion)
+        {
+            tiempo += Time.deltaTime;
+            float t = Mathf.Clamp01(tiempo / duracion);
+            float suave = Mathf.SmoothStep(0f, 1f, t);
+            Vector2 pos = rect.anchoredPosition;
+            pos.x = Mathf.Lerp(origenX, destinoX, suave);
+            rect.anchoredPosition = pos;
+            yield return null;
+        }
+
+        Vector2 posFinal = rect.anchoredPosition;
+        posFinal.x = destinoX;
+        rect.anchoredPosition = posFinal;
     }
 
     private IEnumerator EscribirTexto(TextMeshProUGUI destino, string frase, System.Action alTerminar = null)

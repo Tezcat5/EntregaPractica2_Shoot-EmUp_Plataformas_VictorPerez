@@ -2,31 +2,51 @@ using UnityEngine;
 
 public class ProyectilJugador : MonoBehaviour
 {
-    [SerializeField] private int danio = 1;
-    [SerializeField] private float cargaEnergiaAlImpactar = 20f;
-    [SerializeField] private float tiempoVida = 4f;
+    [SerializeField] private float velocidad = 16f;
+    [SerializeField] private float tiempoVida = 3f;
+    [SerializeField] private int dano = 1;
+    [SerializeField] private bool atraviesaEnemigos = false;
+    [SerializeField] private float cargaEspecialAlMatar = 25f;
 
-    private ControlNave nave;
+    private DisparoJugador disparoOrigen;
+
+    public int Dano => dano;
+
+    public void Configurar(float nuevaVelocidad, int nuevoDano, bool perfora, DisparoJugador origen, float cargaAlMatar)
+    {
+        velocidad = nuevaVelocidad;
+        dano = nuevoDano;
+        atraviesaEnemigos = perfora;
+        disparoOrigen = origen;
+        cargaEspecialAlMatar = cargaAlMatar;
+    }
 
     void Start()
     {
-        nave = FindFirstObjectByType<ControlNave>();
         Destroy(gameObject, tiempoVida);
     }
 
-    void OnTriggerEnter2D(Collider2D otro)
+    void Update()
     {
-        EnemigoDisparo enemigo = otro.GetComponentInParent<EnemigoDisparo>();
-        if (enemigo != null)
-        {
-            enemigo.RecibirDanio(danio);
+        transform.position += Vector3.right * velocidad * Time.deltaTime;
+    }
 
-            if (nave != null)
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Enemigo"))
+        {
+            // Cuando añadamos vida a los enemigos, restaremos `dano` y sumaremos carga al morir
+            if (disparoOrigen != null && cargaEspecialAlMatar > 0f)
             {
-                nave.SumarEnergia(cargaEnergiaAlImpactar);
+                disparoOrigen.SumarCargaEspecial(cargaEspecialAlMatar);
             }
 
-            Destroy(gameObject);
+            Destroy(other.gameObject);
+
+            if (!atraviesaEnemigos)
+            {
+                Destroy(gameObject);
+            }
         }
     }
 }
