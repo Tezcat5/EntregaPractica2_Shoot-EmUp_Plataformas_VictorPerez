@@ -1,0 +1,4656 @@
+fileFormatVersion: 2
+guid: 21c5eac71b992cf498a5fc710aaf43a5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1384868539012628182
+    second: donkey-kong-2_0
+  - first:
+      213: -6710676662242007795
+    second: donkey-kong-2_1
+  - first:
+      213: 1740855954461235682
+    second: donkey-kong-2_2
+  - first:
+      213: 340200637084574631
+    second: donkey-kong-2_3
+  - first:
+      213: -1891288978439930725
+    second: donkey-kong-2_4
+  - first:
+      213: 5801365197304170647
+    second: donkey-kong-2_5
+  - first:
+      213: -9060681485008525607
+    second: donkey-kong-2_6
+  - first:
+      213: -3997327710158051311
+    second: donkey-kong-2_7
+  - first:
+      213: -4821401973239580368
+    second: donkey-kong-2_8
+  - first:
+      213: -2103050628760588361
+    second: donkey-kong-2_9
+  - first:
+      213: 3275900133554430177
+    second: donkey-kong-2_10
+  - first:
+      213: -8993409178175905042
+    second: donkey-kong-2_11
+  - first:
+      213: -155561428979599853
+    second: donkey-kong-2_12
+  - first:
+      213: 2715892458076133947
+    second: donkey-kong-2_13
+  - first:
+      213: -6601029543076825891
+    second: donkey-kong-2_14
+  - first:
+      213: 1274584440559669115
+    second: donkey-kong-2_15
+  - first:
+      213: -6091624454476216226
+    second: donkey-kong-2_16
+  - first:
+      213: -2278308109655619018
+    second: donkey-kong-2_17
+  - first:
+      213: 6682681572689622897
+    second: donkey-kong-2_18
+  - first:
+      213: 7126989542471865594
+    second: donkey-kong-2_19
+  - first:
+      213: -7275138989551566703
+    second: donkey-kong-2_20
+  - first:
+      213: 4219718537816530958
+    second: donkey-kong-2_21
+  - first:
+      213: 5494068064659465845
+    second: donkey-kong-2_22
+  - first:
+      213: -2144571261665814684
+    second: donkey-kong-2_23
+  - first:
+      213: -7807922816645440735
+    second: donkey-kong-2_24
+  - first:
+      213: 376767837958015672
+    second: donkey-kong-2_25
+  - first:
+      213: 7206591181084749071
+    second: donkey-kong-2_26
+  - first:
+      213: 1206483490452566734
+    second: donkey-kong-2_27
+  - first:
+      213: 8792123056125967166
+    second: donkey-kong-2_28
+  - first:
+      213: 4719615066808548891
+    second: donkey-kong-2_29
+  - first:
+      213: 1671863093604700633
+    second: donkey-kong-2_30
+  - first:
+      213: -7059488750079180613
+    second: donkey-kong-2_31
+  - first:
+      213: -7900992750688264200
+    second: donkey-kong-2_32
+  - first:
+      213: 6474736198914400478
+    second: donkey-kong-2_33
+  - first:
+      213: -8044715062338106663
+    second: donkey-kong-2_34
+  - first:
+      213: -3300790797733436742
+    second: donkey-kong-2_35
+  - first:
+      213: 1139695325694345731
+    second: donkey-kong-2_36
+  - first:
+      213: -7548441138612546493
+    second: donkey-kong-2_37
+  - first:
+      213: -3728379022283665316
+    second: donkey-kong-2_38
+  - first:
+      213: -6702698927900524901
+    second: donkey-kong-2_39
+  - first:
+      213: 4371229016960075789
+    second: donkey-kong-2_40
+  - first:
+      213: 4715914522381616945
+    second: donkey-kong-2_41
+  - first:
+      213: -2203545796236619706
+    second: donkey-kong-2_42
+  - first:
+      213: 677332041485976279
+    second: donkey-kong-2_43
+  - first:
+      213: -1499614914740091395
+    second: donkey-kong-2_44
+  - first:
+      213: 6683992215037024608
+    second: donkey-kong-2_45
+  - first:
+      213: 7305542536379869060
+    second: donkey-kong-2_46
+  - first:
+      213: 574532918596660998
+    second: donkey-kong-2_47
+  - first:
+      213: -6082774736819533017
+    second: donkey-kong-2_48
+  - first:
+      213: -4728405482440560649
+    second: donkey-kong-2_49
+  - first:
+      213: 3566033415934379091
+    second: donkey-kong-2_50
+  - first:
+      213: 8407572461379452200
+    second: donkey-kong-2_51
+  - first:
+      213: -6475596495494489087
+    second: donkey-kong-2_52
+  - first:
+      213: -4679764792170638418
+    second: donkey-kong-2_53
+  - first:
+      213: 2965876516211805604
+    second: donkey-kong-2_54
+  - first:
+      213: -209430243336942992
+    second: donkey-kong-2_55
+  - first:
+      213: -6011652471730704924
+    second: donkey-kong-2_56
+  - first:
+      213: 157728745210042417
+    second: donkey-kong-2_57
+  - first:
+      213: 123721623113959827
+    second: donkey-kong-2_58
+  - first:
+      213: -330827186347036078
+    second: donkey-kong-2_59
+  - first:
+      213: -1548969444019990950
+    second: donkey-kong-2_60
+  - first:
+      213: 1565041587805930873
+    second: donkey-kong-2_61
+  - first:
+      213: -6263348306877561349
+    second: donkey-kong-2_62
+  - first:
+      213: -4923707664278404851
+    second: donkey-kong-2_63
+  - first:
+      213: 5861043914616906008
+    second: donkey-kong-2_64
+  - first:
+      213: 6125640189141659950
+    second: donkey-kong-2_65
+  - first:
+      213: -6276338408557874458
+    second: donkey-kong-2_66
+  - first:
+      213: 8605673825399122843
+    second: donkey-kong-2_67
+  - first:
+      213: 8081936259010553009
+    second: donkey-kong-2_68
+  - first:
+      213: 743136188574534139
+    second: donkey-kong-2_69
+  - first:
+      213: -8732191283837732906
+    second: donkey-kong-2_70
+  - first:
+      213: 7676226111812767733
+    second: donkey-kong-2_71
+  - first:
+      213: -8836234466536434325
+    second: donkey-kong-2_72
+  - first:
+      213: 1787860054327802884
+    second: donkey-kong-2_73
+  - first:
+      213: -2643202691782195127
+    second: donkey-kong-2_74
+  - first:
+      213: -8030647800806924785
+    second: donkey-kong-2_75
+  - first:
+      213: -6375194720779970102
+    second: donkey-kong-2_76
+  - first:
+      213: 3645737848760842977
+    second: donkey-kong-2_77
+  - first:
+      213: -2147676298656767314
+    second: donkey-kong-2_78
+  - first:
+      213: -1323384126200740823
+    second: donkey-kong-2_79
+  - first:
+      213: -3892821873565041383
+    second: donkey-kong-2_80
+  - first:
+      213: 6603029296954667933
+    second: donkey-kong-2_81
+  - first:
+      213: 6595545103863595731
+    second: donkey-kong-2_82
+  - first:
+      213: 5145816718401315465
+    second: donkey-kong-2_83
+  - first:
+      213: -3050391815217854484
+    second: donkey-kong-2_84
+  - first:
+      213: 5824145284831269043
+    second: donkey-kong-2_85
+  - first:
+      213: -4167306206937881566
+    second: donkey-kong-2_86
+  - first:
+      213: -4945724342463330399
+    second: donkey-kong-2_87
+  - first:
+      213: -606406799773692420
+    second: donkey-kong-2_88
+  - first:
+      213: 2464279937450184002
+    second: donkey-kong-2_89
+  - first:
+      213: -8959010211542780578
+    second: donkey-kong-2_90
+  - first:
+      213: 6952757733191429985
+    second: donkey-kong-2_91
+  - first:
+      213: 5809828150379336400
+    second: donkey-kong-2_92
+  - first:
+      213: 4279183990143188558
+    second: donkey-kong-2_93
+  - first:
+      213: -843372586128631568
+    second: donkey-kong-2_94
+  - first:
+      213: 5706881885742285135
+    second: donkey-kong-2_95
+  - first:
+      213: 7330577337512143025
+    second: donkey-kong-2_96
+  - first:
+      213: -4536259340970965209
+    second: donkey-kong-2_97
+  - first:
+      213: -4832064186922137804
+    second: donkey-kong-2_98
+  - first:
+      213: -878784665114009324
+    second: donkey-kong-2_99
+  - first:
+      213: 5646913640848141514
+    second: donkey-kong-2_100
+  - first:
+      213: -3491219652861019314
+    second: donkey-kong-2_101
+  - first:
+      213: 4585929289218597771
+    second: donkey-kong-2_102
+  - first:
+      213: -2194636455134153089
+    second: donkey-kong-2_103
+  - first:
+      213: 8319752302143051839
+    second: donkey-kong-2_104
+  - first:
+      213: 3060781663873800939
+    second: donkey-kong-2_105
+  - first:
+      213: -4490749475019972759
+    second: donkey-kong-2_106
+  - first:
+      213: 3200728129189775080
+    second: donkey-kong-2_107
+  - first:
+      213: 2661107320717838369
+    second: donkey-kong-2_108
+  - first:
+      213: 5196309156214932240
+    second: donkey-kong-2_109
+  - first:
+      213: -966794210020459317
+    second: donkey-kong-2_110
+  - first:
+      213: 6301261174856254904
+    second: donkey-kong-2_111
+  - first:
+      213: -2475346670674880483
+    second: donkey-kong-2_112
+  - first:
+      213: 1065446785993136529
+    second: donkey-kong-2_113
+  - first:
+      213: -7539126762422261911
+    second: donkey-kong-2_114
+  - first:
+      213: 7521544329169918400
+    second: donkey-kong-2_115
+  - first:
+      213: 3249770030931699438
+    second: donkey-kong-2_116
+  - first:
+      213: 1300908959504325721
+    second: donkey-kong-2_117
+  - first:
+      213: -7422999290280817192
+    second: donkey-kong-2_118
+  - first:
+      213: 7135118929516006765
+    second: donkey-kong-2_119
+  - first:
+      213: -3645744846579555780
+    second: donkey-kong-2_120
+  - first:
+      213: 2410232380855328585
+    second: donkey-kong-2_121
+  - first:
+      213: -5620049162367272851
+    second: donkey-kong-2_122
+  - first:
+      213: -2036460181065936413
+    second: donkey-kong-2_123
+  - first:
+      213: -2428509498673615209
+    second: donkey-kong-2_124
+  - first:
+      213: 1027399412108095297
+    second: donkey-kong-2_125
+  - first:
+      213: -1903641630658849246
+    second: donkey-kong-2_126
+  - first:
+      213: 3164380135801676324
+    second: donkey-kong-2_127
+  - first:
+      213: 8476302845511118072
+    second: donkey-kong-2_128
+  - first:
+      213: -4874293079363970773
+    second: donkey-kong-2_129
+  - first:
+      213: 417362672497330678
+    second: donkey-kong-2_130
+  - first:
+      213: 5314570513475756245
+    second: donkey-kong-2_131
+  - first:
+      213: -5257517173505117221
+    second: donkey-kong-2_132
+  - first:
+      213: -6920104482355183487
+    second: donkey-kong-2_133
+  - first:
+      213: -1765997917266013040
+    second: donkey-kong-2_134
+  - first:
+      213: 5186881256372876126
+    second: donkey-kong-2_135
+  - first:
+      213: -2133631275851944689
+    second: donkey-kong-2_136
+  - first:
+      213: 1912819426352099954
+    second: donkey-kong-2_137
+  - first:
+      213: -7629971901198864282
+    second: donkey-kong-2_138
+  - first:
+      213: 3708686582420018691
+    second: donkey-kong-2_139
+  - first:
+      213: -866374963676695066
+    second: donkey-kong-2_140
+  - first:
+      213: 5343588276489972838
+    second: donkey-kong-2_141
+  - first:
+      213: -8495291738761864954
+    second: donkey-kong-2_142
+  - first:
+      213: -8246653353111053906
+    second: donkey-kong-2_143
+  - first:
+      213: 1254969859625881656
+    second: donkey-kong-2_144
+  - first:
+      213: 7638857576600890000
+    second: donkey-kong-2_145
+  - first:
+      213: 4158110836753626661
+    second: donkey-kong-2_146
+  - first:
+      213: -1761138859500053223
+    second: donkey-kong-2_147
+  - first:
+      213: -6298609721868092073
+    second: donkey-kong-2_148
+  - first:
+      213: 3798644831480656161
+    second: donkey-kong-2_149
+  - first:
+      213: 3418499532478162410
+    second: donkey-kong-2_150
+  - first:
+      213: 12325141183167040
+    second: donkey-kong-2_151
+  - first:
+      213: -2191054047320026963
+    second: donkey-kong-2_152
+  - first:
+      213: -4969174084616827833
+    second: donkey-kong-2_153
+  - first:
+      213: 4476775849018555315
+    second: donkey-kong-2_154
+  - first:
+      213: -2268574098069324548
+    second: donkey-kong-2_155
+  - first:
+      213: -2930675469929025951
+    second: donkey-kong-2_156
+  - first:
+      213: 997520876019842123
+    second: donkey-kong-2_157
+  - first:
+      213: 201515112901466425
+    second: donkey-kong-2_158
+  - first:
+      213: 1376034301871418001
+    second: donkey-kong-2_159
+  - first:
+      213: -4901705330763201837
+    second: donkey-kong-2_160
+  - first:
+      213: -8013108326473594782
+    second: donkey-kong-2_161
+  - first:
+      213: 8048211944347498170
+    second: donkey-kong-2_162
+  - first:
+      213: -7327131703830779649
+    second: donkey-kong-2_163
+  - first:
+      213: 274173329664275587
+    second: donkey-kong-2_164
+  - first:
+      213: 5276390882750085926
+    second: donkey-kong-2_165
+  - first:
+      213: 697926754822189144
+    second: donkey-kong-2_166
+  - first:
+      213: 4856457678475893880
+    second: donkey-kong-2_167
+  - first:
+      213: 6885840955089951917
+    second: donkey-kong-2_168
+  - first:
+      213: -7451584443684502495
+    second: donkey-kong-2_169
+  - first:
+      213: 6900069596536293064
+    second: donkey-kong-2_170
+  - first:
+      213: -2217973813298472997
+    second: donkey-kong-2_171
+  - first:
+      213: 4860055476035458783
+    second: donkey-kong-2_172
+  - first:
+      213: -4254094911567933343
+    second: donkey-kong-2_173
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: donkey-kong-2_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 641
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21c98fa665f7cce0800000000000000
+      internalID: -1384868539012628182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_1
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 641
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05af806123eed2a0800000000000000
+      internalID: -6710676662242007795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_2
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 609
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e919c26443c82810800000000000000
+      internalID: 1740855954461235682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_3
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 641
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3a9cd4da2a8b400800000000000000
+      internalID: 340200637084574631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_4
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 641
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cf970d1bac0c5e0800000000000000
+      internalID: -1891288978439930725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_5
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 641
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79801a5f8e6928050800000000000000
+      internalID: 5801365197304170647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_6
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 641
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6ab17e13ef14280800000000000000
+      internalID: -9060681485008525607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_7
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 641
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118243950a3a688c0800000000000000
+      internalID: -3997327710158051311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_8
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 641
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039ffa14370f61db0800000000000000
+      internalID: -4821401973239580368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_9
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 641
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf2018789670d2e0800000000000000
+      internalID: -2103050628760588361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_10
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 641
+        width: 36
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0aa24a0d5567d20800000000000000
+      internalID: 3275900133554430177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_11
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 609
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee26617600ef03380800000000000000
+      internalID: -8993409178175905042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_12
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 641
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3163bec54b557ddf0800000000000000
+      internalID: -155561428979599853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_13
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 641
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a5acb1dc9c0b520800000000000000
+      internalID: 2715892458076133947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_14
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 609
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4fb05ba9e6464a0800000000000000
+      internalID: -6601029543076825891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_15
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 609
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f8ccfabcb30b110800000000000000
+      internalID: 1274584440559669115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_16
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 609
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58ccdd55d3367ba0800000000000000
+      internalID: -6091624454476216226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_17
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 609
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ac51368d2d160e0800000000000000
+      internalID: -2278308109655619018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_18
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 609
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177b637eb77adbc50800000000000000
+      internalID: 6682681572689622897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_19
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 609
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af495fc7a3728e260800000000000000
+      internalID: 7126989542471865594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_20
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 569
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1904f2462a3890b90800000000000000
+      internalID: -7275138989551566703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_21
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 569
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e006fa237a37f8a30800000000000000
+      internalID: 4219718537816530958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_22
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 569
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57668d5cbc9de3c40800000000000000
+      internalID: 5494068064659465845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_23
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 569
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467d5e8ccc3fc32e0800000000000000
+      internalID: -2144571261665814684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_24
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 569
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b5e20019fa4a390800000000000000
+      internalID: -7807922816645440735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_25
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 569
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba87483a5c8a3500800000000000000
+      internalID: 376767837958015672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_26
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 569
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0de40e3f74f20460800000000000000
+      internalID: 7206591181084749071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_27
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 569
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec27cc3a75a4eb010800000000000000
+      internalID: 1206483490452566734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_28
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 569
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3bf8ed3655e30a70800000000000000
+      internalID: 8792123056125967166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_29
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 570
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 1, y: 0, z: 0, w: 1}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e74bdc5e07f7140800000000000000
+      internalID: 4719615066808548891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_30
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 569
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 1, y: 1, z: 1, w: 1}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1d46f20a6a33710800000000000000
+      internalID: 1671863093604700633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_31
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 570
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 1, y: 0, z: 0, w: 1}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb00aa37268a70e90800000000000000
+      internalID: -7059488750079180613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_32
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 531
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff1a4a54f80a5290800000000000000
+      internalID: -7900992750688264200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_33
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 501
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0e7aea442ead950800000000000000
+      internalID: 6474736198914400478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_34
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 531
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da4a16064e6b5090800000000000000
+      internalID: -8044715062338106663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_35
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 501
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2683ff14c3132d0800000000000000
+      internalID: -3300790797733436742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_36
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 531
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3024f204cd201df00800000000000000
+      internalID: 1139695325694345731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_37
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 531
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344dd0d17cc8e3790800000000000000
+      internalID: -7548441138612546493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_38
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 501
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5093c47803224cc0800000000000000
+      internalID: -3728379022283665316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_39
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 531
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ef81666da3bf2a0800000000000000
+      internalID: -6702698927900524901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_40
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 501
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0809c391a9b9ac30800000000000000
+      internalID: 4371229016960075789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_41
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 531
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13789a9a54b427140800000000000000
+      internalID: 4715914522381616945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_42
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 501
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640d201f5ce6b61e0800000000000000
+      internalID: -2203545796236619706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_43
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 501
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d203cf27ed566900800000000000000
+      internalID: 677332041485976279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_44
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 531
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df50a0b2e2c403be0800000000000000
+      internalID: -1499614914740091395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_45
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 531
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06912ca918f42cc50800000000000000
+      internalID: 6683992215037024608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_46
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 501
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487ad6cfa30826560800000000000000
+      internalID: 7305542536379869060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_47
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 531
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fe8bc35a629f700800000000000000
+      internalID: 574532918596660998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_48
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 501
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bc623da94a59ba0800000000000000
+      internalID: -6082774736819533017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_49
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 531
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffee111444516eb0800000000000000
+      internalID: -4728405482440560649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_50
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 501
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35401f58f781d7130800000000000000
+      internalID: 3566033415934379091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_51
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 501
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82df0efbb92bda470800000000000000
+      internalID: 8407572461379452200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_52
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 467
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c5949eb4f0226a0800000000000000
+      internalID: -6475596495494489087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_53
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 467
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea31a4a47b22e0fb0800000000000000
+      internalID: -4679764792170638418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_54
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 467
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad4a744af8e82920800000000000000
+      internalID: 2965876516211805604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_55
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 467
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a8da4ad44f71df0800000000000000
+      internalID: -209430243336942992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_56
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 434
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed64659de1529ca0800000000000000
+      internalID: -6011652471730704924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_57
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 434
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138dc15457d503200800000000000000
+      internalID: 157728745210042417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_58
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 434
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3990eb4292c87b100800000000000000
+      internalID: 123721623113959827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_59
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 434
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2523eb34d6aa86bf0800000000000000
+      internalID: -330827186347036078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_60
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 434
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e01495f74f08ae0800000000000000
+      internalID: -1548969444019990950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_61
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 434
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 975c2eb380528b510800000000000000
+      internalID: 1565041587805930873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_62
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 399
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5c40846ed1419a0800000000000000
+      internalID: -6263348306877561349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_63
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 399
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0141dc57f97babb0800000000000000
+      internalID: -4923707664278404851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_64
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 399
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811a4bf136c965150800000000000000
+      internalID: 5861043914616906008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_65
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 399
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2135a70c45a20550800000000000000
+      internalID: 6125640189141659950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_66
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 399
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e274cb8877f5e8a0800000000000000
+      internalID: -6276338408557874458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_67
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 399
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9baac7dfbe7d6770800000000000000
+      internalID: 8605673825399122843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_68
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 399
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b46ca7253ec82070800000000000000
+      internalID: 8081936259010553009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_69
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 399
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf909bb1d66205a00800000000000000
+      internalID: 743136188574534139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_70
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 399
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7f610ea4601d680800000000000000
+      internalID: -8732191283837732906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_71
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 399
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff8d227afe678a60800000000000000
+      internalID: 7676226111812767733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_72
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 399
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65580ea1936f5580800000000000000
+      internalID: -8836234466536434325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_73
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 399
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cb1563f31cfc810800000000000000
+      internalID: 1787860054327802884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_74
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 399
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94847f6f725715bd0800000000000000
+      internalID: -2643202691782195127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_75
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 399
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e91a49f586d8090800000000000000
+      internalID: -8030647800806924785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_76
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 372
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9d6fdbd22c687a0800000000000000
+      internalID: -6375194720779970102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_77
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 372
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea369be143489230800000000000000
+      internalID: 3645737848760842977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_78
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 372
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2a90609cbe132e0800000000000000
+      internalID: -2147676298656767314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_79
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 372
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9240a68162562ade0800000000000000
+      internalID: -1323384126200740823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_80
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 372
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91df84c812be9f9c0800000000000000
+      internalID: -3892821873565041383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_81
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 371
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93fa76492ca2ab50800000000000000
+      internalID: 6603029296954667933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_82
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 371
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d24bd7c355188b50800000000000000
+      internalID: 6595545103863595731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_83
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 371
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982a39baa0d996740800000000000000
+      internalID: 5145816718401315465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_84
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 371
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce74e244ec4daa5d0800000000000000
+      internalID: -3050391815217854484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_85
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 371
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b052a6674583d050800000000000000
+      internalID: 5824145284831269043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_86
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 326
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224ef298511ca26c0800000000000000
+      internalID: -4167306206937881566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_87
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 326
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a788720ae14d5bb0800000000000000
+      internalID: -4945724342463330399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_88
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 326
+        width: 28
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd8b1e7a3c9597f0800000000000000
+      internalID: -606406799773692420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_89
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 326
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d07dafb81e23220800000000000000
+      internalID: 2464279937450184002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_90
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 326
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5535e1fda33ba380800000000000000
+      internalID: -8959010211542780578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_91
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 326
+        width: 28
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16fa93032582d7060800000000000000
+      internalID: 6952757733191429985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_92
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 326
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2dc65cbe7a0a050800000000000000
+      internalID: 5809828150379336400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_93
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 326
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ef50dba27b26b30800000000000000
+      internalID: 4279183990143188558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_94
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 282
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8108ee91dbb44f0800000000000000
+      internalID: -843372586128631568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_95
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 282
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f41c7c6b6dae23f40800000000000000
+      internalID: 5706881885742285135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_96
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 282
+        width: 27
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8a0f8df317bb560800000000000000
+      internalID: 7330577337512143025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_97
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 282
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727c06cd928fb01c0800000000000000
+      internalID: -4536259340970965209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_98
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 282
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4378e9e293f01fcb0800000000000000
+      internalID: -4832064186922137804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_99
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 282
+        width: 27
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411a1d9c00eedc3f0800000000000000
+      internalID: -878784665114009324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_100
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 282
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accaf08a90edd5e40800000000000000
+      internalID: 5646913640848141514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_101
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 282
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b3b561932bc8fc0800000000000000
+      internalID: -3491219652861019314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_102
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 242
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b832fe8246e74af30800000000000000
+      internalID: 4585929289218597771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_103
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 242
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f763b9095c51b81e0800000000000000
+      internalID: -2194636455134153089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_104
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 242
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38997c83a2b57370800000000000000
+      internalID: 8319752302143051839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_105
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 242
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea1a32e4b41a7a20800000000000000
+      internalID: 3060781663873800939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_106
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 242
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f992e3527ada1c0800000000000000
+      internalID: -4490749475019972759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_107
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 210
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e605fa76454b6c20800000000000000
+      internalID: 3200728129189775080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_108
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 242
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128049052072ee420800000000000000
+      internalID: 2661107320717838369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_109
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 210
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0130d4775affc1840800000000000000
+      internalID: 5196309156214932240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_110
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 242
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc73dcc9c14592f0800000000000000
+      internalID: -966794210020459317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_111
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 242
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5844c27a3927750800000000000000
+      internalID: 6301261174856254904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_112
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 242
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d185a76615dc5add0800000000000000
+      internalID: -2475346670674880483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_113
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 242
+        width: 42
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199d336f43a39ce00800000000000000
+      internalID: 1065446785993136529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_114
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9672e215724af5790800000000000000
+      internalID: -7539126762422261911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_115
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 208
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9d68e67b4e16860800000000000000
+      internalID: 7521544329169918400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_116
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 208
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6e46700a0891d20800000000000000
+      internalID: 3249770030931699438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_117
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 208
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95cd0606ec1cd0210800000000000000
+      internalID: 1300908959504325721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_118
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 209
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ddc5d669753cf890800000000000000
+      internalID: -7422999290280817192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_119
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 210
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d87f7ecd8050360800000000000000
+      internalID: 7135118929516006765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_120
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 210
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c322ae5c066b76dc0800000000000000
+      internalID: -3645744846579555780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_121
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 210
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f9607949dd27120800000000000000
+      internalID: 2410232380855328585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_122
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 210
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68fdd820139102b0800000000000000
+      internalID: -5620049162367272851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_123
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 209
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e15654414a0db3e0800000000000000
+      internalID: -2036460181065936413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_124
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 208
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ea5ed4a733c4ed0800000000000000
+      internalID: -2428509498673615209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_125
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 208
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fe529625e024e00800000000000000
+      internalID: 1027399412108095297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_126
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 208
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2261fe8d508e495e0800000000000000
+      internalID: -1903641630658849246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_127
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 208
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422e2c8c7f22aeb20800000000000000
+      internalID: 3164380135801676324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_128
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 176
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fca2535780e1a570800000000000000
+      internalID: 8476302845511118072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_129
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 176
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b299d59f4480b5cb0800000000000000
+      internalID: -4874293079363970773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_130
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 176
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f906bca325cac500800000000000000
+      internalID: 417362672497330678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_131
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 175
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0ec7569b521c940800000000000000
+      internalID: 5314570513475756245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_132
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 174
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd336b87cfb8907b0800000000000000
+      internalID: -5257517173505117221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_133
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 174
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18081a833a9d6ff90800000000000000
+      internalID: -6920104482355183487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_134
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 174
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094974b304aed77e0800000000000000
+      internalID: -1765997917266013040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_135
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 174
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53bc3a75018bf740800000000000000
+      internalID: 5186881256372876126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_136
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 174
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d6e29b8a1d362e0800000000000000
+      internalID: -2133631275851944689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_137
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 174
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272fe2b3223bb8a10800000000000000
+      internalID: 1912819426352099954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_138
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 174
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66074de2bf4ec1690800000000000000
+      internalID: -7629971901198864282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_139
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 174
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30617681cc6e77330800000000000000
+      internalID: 3708686582420018691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_140
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 175
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e532cf8f840af3f0800000000000000
+      internalID: -866374963676695066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_141
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 176
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c6026d93d382a40800000000000000
+      internalID: 5343588276489972838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_142
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 176
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609d9cf6c29aa1a80800000000000000
+      internalID: -8495291738761864954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_143
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 176
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea9180ec7700e8d80800000000000000
+      internalID: -8246653353111053906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_144
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 143
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83092de207c8a6110800000000000000
+      internalID: 1254969859625881656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_145
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 143
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ae8175e7ca20a60800000000000000
+      internalID: 7638857576600890000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_146
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 143
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526f66186c394b930800000000000000
+      internalID: 4158110836753626661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_147
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 143
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ddc57c98d2f87e0800000000000000
+      internalID: -1761138859500053223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_148
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 143
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75dfa3554d7d698a0800000000000000
+      internalID: -6298609721868092073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_149
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 143
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1213740295f77b430800000000000000
+      internalID: 3798644831480656161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_150
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 143
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5233a7633f07f20800000000000000
+      internalID: 3418499532478162410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_151
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 143
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a770e86a9cb2000800000000000000
+      internalID: 12325141183167040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_152
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 143
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da0dec1e3ffc791e0800000000000000
+      internalID: -2191054047320026963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_153
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 143
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c46537f72f90bb0800000000000000
+      internalID: -4969174084616827833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_154
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 109
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb7ccb6ae3b02e30800000000000000
+      internalID: 4476775849018555315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_155
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 109
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfcfce190e76480e0800000000000000
+      internalID: -2268574098069324548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_156
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 81
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16eedeeff262457d0800000000000000
+      internalID: -2930675469929025951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_157
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 81
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4cf23f93f7e7dd00800000000000000
+      internalID: 997520876019842123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_158
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 81
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9395d517decebc200800000000000000
+      internalID: 201515112901466425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_159
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 81
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a6cc138e7a81310800000000000000
+      internalID: 1376034301871418001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_160
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 51
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d28836d8f4a9fbb0800000000000000
+      internalID: -4901705330763201837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_161
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 23
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26801ddae68bbc090800000000000000
+      internalID: -8013108326473594782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_162
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 51
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab673e34f1ef0bf60800000000000000
+      internalID: 8048211944347498170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_163
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 51
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8e9a2498cc05a90800000000000000
+      internalID: -7327131703830779649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_164
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 51
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3847681d03f0ec300800000000000000
+      internalID: 274173329664275587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_165
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 51
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62bbd666d81893940800000000000000
+      internalID: 5276390882750085926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_166
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 51
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850fa6c8fa88fa900800000000000000
+      internalID: 697926754822189144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_167
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 23
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c1648278a956340800000000000000
+      internalID: 4856457678475893880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_168
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 23
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac19fbaddb6f8f50800000000000000
+      internalID: 6885840955089951917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_169
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 0
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124cb5cbd67a69890800000000000000
+      internalID: -7451584443684502495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_170
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 23
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6c40b6db8f1cf50800000000000000
+      internalID: 6900069596536293064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_171
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 23
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7d931719c2831e0800000000000000
+      internalID: -2217973813298472997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_172
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 0
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd619cda4b2627340800000000000000
+      internalID: 4860055476035458783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: donkey-kong-2_173
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 23
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1605233973b66f4c0800000000000000
+      internalID: -4254094911567933343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4d7662bd01a3b584881b976ed83c819c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      donkey-kong-2_0: -1384868539012628182
+      donkey-kong-2_1: -6710676662242007795
+      donkey-kong-2_10: 3275900133554430177
+      donkey-kong-2_100: 5646913640848141514
+      donkey-kong-2_101: -3491219652861019314
+      donkey-kong-2_102: 4585929289218597771
+      donkey-kong-2_103: -2194636455134153089
+      donkey-kong-2_104: 8319752302143051839
+      donkey-kong-2_105: 3060781663873800939
+      donkey-kong-2_106: -4490749475019972759
+      donkey-kong-2_107: 3200728129189775080
+      donkey-kong-2_108: 2661107320717838369
+      donkey-kong-2_109: 5196309156214932240
+      donkey-kong-2_11: -8993409178175905042
+      donkey-kong-2_110: -966794210020459317
+      donkey-kong-2_111: 6301261174856254904
+      donkey-kong-2_112: -2475346670674880483
+      donkey-kong-2_113: 1065446785993136529
+      donkey-kong-2_114: -7539126762422261911
+      donkey-kong-2_115: 7521544329169918400
+      donkey-kong-2_116: 3249770030931699438
+      donkey-kong-2_117: 1300908959504325721
+      donkey-kong-2_118: -7422999290280817192
+      donkey-kong-2_119: 7135118929516006765
+      donkey-kong-2_12: -155561428979599853
+      donkey-kong-2_120: -3645744846579555780
+      donkey-kong-2_121: 2410232380855328585
+      donkey-kong-2_122: -5620049162367272851
+      donkey-kong-2_123: -2036460181065936413
+      donkey-kong-2_124: -2428509498673615209
+      donkey-kong-2_125: 1027399412108095297
+      donkey-kong-2_126: -1903641630658849246
+      donkey-kong-2_127: 3164380135801676324
+      donkey-kong-2_128: 8476302845511118072
+      donkey-kong-2_129: -4874293079363970773
+      donkey-kong-2_13: 2715892458076133947
+      donkey-kong-2_130: 417362672497330678
+      donkey-kong-2_131: 5314570513475756245
+      donkey-kong-2_132: -5257517173505117221
+      donkey-kong-2_133: -6920104482355183487
+      donkey-kong-2_134: -1765997917266013040
+      donkey-kong-2_135: 5186881256372876126
+      donkey-kong-2_136: -2133631275851944689
+      donkey-kong-2_137: 1912819426352099954
+      donkey-kong-2_138: -7629971901198864282
+      donkey-kong-2_139: 3708686582420018691
+      donkey-kong-2_14: -6601029543076825891
+      donkey-kong-2_140: -866374963676695066
+      donkey-kong-2_141: 5343588276489972838
+      donkey-kong-2_142: -8495291738761864954
+      donkey-kong-2_143: -8246653353111053906
+      donkey-kong-2_144: 1254969859625881656
+      donkey-kong-2_145: 7638857576600890000
+      donkey-kong-2_146: 4158110836753626661
+      donkey-kong-2_147: -1761138859500053223
+      donkey-kong-2_148: -6298609721868092073
+      donkey-kong-2_149: 3798644831480656161
+      donkey-kong-2_15: 1274584440559669115
+      donkey-kong-2_150: 3418499532478162410
+      donkey-kong-2_151: 12325141183167040
+      donkey-kong-2_152: -2191054047320026963
+      donkey-kong-2_153: -4969174084616827833
+      donkey-kong-2_154: 4476775849018555315
+      donkey-kong-2_155: -2268574098069324548
+      donkey-kong-2_156: -2930675469929025951
+      donkey-kong-2_157: 997520876019842123
+      donkey-kong-2_158: 201515112901466425
+      donkey-kong-2_159: 1376034301871418001
+      donkey-kong-2_16: -6091624454476216226
+      donkey-kong-2_160: -4901705330763201837
+      donkey-kong-2_161: -8013108326473594782
+      donkey-kong-2_162: 8048211944347498170
+      donkey-kong-2_163: -7327131703830779649
+      donkey-kong-2_164: 274173329664275587
+      donkey-kong-2_165: 5276390882750085926
+      donkey-kong-2_166: 697926754822189144
+      donkey-kong-2_167: 4856457678475893880
+      donkey-kong-2_168: 6885840955089951917
+      donkey-kong-2_169: -7451584443684502495
+      donkey-kong-2_17: -2278308109655619018
+      donkey-kong-2_170: 6900069596536293064
+      donkey-kong-2_171: -2217973813298472997
+      donkey-kong-2_172: 4860055476035458783
+      donkey-kong-2_173: -4254094911567933343
+      donkey-kong-2_18: 6682681572689622897
+      donkey-kong-2_19: 7126989542471865594
+      donkey-kong-2_2: 1740855954461235682
+      donkey-kong-2_20: -7275138989551566703
+      donkey-kong-2_21: 4219718537816530958
+      donkey-kong-2_22: 5494068064659465845
+      donkey-kong-2_23: -2144571261665814684
+      donkey-kong-2_24: -7807922816645440735
+      donkey-kong-2_25: 376767837958015672
+      donkey-kong-2_26: 7206591181084749071
+      donkey-kong-2_27: 1206483490452566734
+      donkey-kong-2_28: 8792123056125967166
+      donkey-kong-2_29: 4719615066808548891
+      donkey-kong-2_3: 340200637084574631
+      donkey-kong-2_30: 1671863093604700633
+      donkey-kong-2_31: -7059488750079180613
+      donkey-kong-2_32: -7900992750688264200
+      donkey-kong-2_33: 6474736198914400478
+      donkey-kong-2_34: -8044715062338106663
+      donkey-kong-2_35: -3300790797733436742
+      donkey-kong-2_36: 1139695325694345731
+      donkey-kong-2_37: -7548441138612546493
+      donkey-kong-2_38: -3728379022283665316
+      donkey-kong-2_39: -6702698927900524901
+      donkey-kong-2_4: -1891288978439930725
+      donkey-kong-2_40: 4371229016960075789
+      donkey-kong-2_41: 4715914522381616945
+      donkey-kong-2_42: -2203545796236619706
+      donkey-kong-2_43: 677332041485976279
+      donkey-kong-2_44: -1499614914740091395
+      donkey-kong-2_45: 6683992215037024608
+      donkey-kong-2_46: 7305542536379869060
+      donkey-kong-2_47: 574532918596660998
+      donkey-kong-2_48: -6082774736819533017
+      donkey-kong-2_49: -4728405482440560649
+      donkey-kong-2_5: 5801365197304170647
+      donkey-kong-2_50: 3566033415934379091
+      donkey-kong-2_51: 8407572461379452200
+      donkey-kong-2_52: -6475596495494489087
+      donkey-kong-2_53: -4679764792170638418
+      donkey-kong-2_54: 2965876516211805604
+      donkey-kong-2_55: -209430243336942992
+      donkey-kong-2_56: -6011652471730704924
+      donkey-kong-2_57: 157728745210042417
+      donkey-kong-2_58: 123721623113959827
+      donkey-kong-2_59: -330827186347036078
+      donkey-kong-2_6: -9060681485008525607
+      donkey-kong-2_60: -1548969444019990950
+      donkey-kong-2_61: 1565041587805930873
+      donkey-kong-2_62: -6263348306877561349
+      donkey-kong-2_63: -4923707664278404851
+      donkey-kong-2_64: 5861043914616906008
+      donkey-kong-2_65: 6125640189141659950
+      donkey-kong-2_66: -6276338408557874458
+      donkey-kong-2_67: 8605673825399122843
+      donkey-kong-2_68: 8081936259010553009
+      donkey-kong-2_69: 743136188574534139
+      donkey-kong-2_7: -3997327710158051311
+      donkey-kong-2_70: -8732191283837732906
+      donkey-kong-2_71: 7676226111812767733
+      donkey-kong-2_72: -8836234466536434325
+      donkey-kong-2_73: 1787860054327802884
+      donkey-kong-2_74: -2643202691782195127
+      donkey-kong-2_75: -8030647800806924785
+      donkey-kong-2_76: -6375194720779970102
+      donkey-kong-2_77: 3645737848760842977
+      donkey-kong-2_78: -2147676298656767314
+      donkey-kong-2_79: -1323384126200740823
+      donkey-kong-2_8: -4821401973239580368
+      donkey-kong-2_80: -3892821873565041383
+      donkey-kong-2_81: 6603029296954667933
+      donkey-kong-2_82: 6595545103863595731
+      donkey-kong-2_83: 5145816718401315465
+      donkey-kong-2_84: -3050391815217854484
+      donkey-kong-2_85: 5824145284831269043
+      donkey-kong-2_86: -4167306206937881566
+      donkey-kong-2_87: -4945724342463330399
+      donkey-kong-2_88: -606406799773692420
+      donkey-kong-2_89: 2464279937450184002
+      donkey-kong-2_9: -2103050628760588361
+      donkey-kong-2_90: -8959010211542780578
+      donkey-kong-2_91: 6952757733191429985
+      donkey-kong-2_92: 5809828150379336400
+      donkey-kong-2_93: 4279183990143188558
+      donkey-kong-2_94: -843372586128631568
+      donkey-kong-2_95: 5706881885742285135
+      donkey-kong-2_96: 7330577337512143025
+      donkey-kong-2_97: -4536259340970965209
+      donkey-kong-2_98: -4832064186922137804
+      donkey-kong-2_99: -878784665114009324
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

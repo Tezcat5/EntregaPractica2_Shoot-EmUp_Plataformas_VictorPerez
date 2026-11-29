@@ -6,11 +6,17 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/IntroVideo.unity
+    guid: b55fcd7e0d3542d49a602f989cd13145
+  - enabled: 1
     path: Assets/Scenes/MenuPrincipal.unity
     guid: ea8b75383d80b5c48b0c7573a42361d5
   - enabled: 1
     path: Assets/Scenes/MenuSeleccion.unity
     guid: 2361d5aeabcfa654d825e640a71ada41
+  - enabled: 1
+    path: Assets/Scenes/PrologoHistoria.unity
+    guid: aa72fc38b5507eb489d6308c5a6d8665
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: a0dd25b6f8ea9504fa1a11a3fb5497e5, type: 3}
