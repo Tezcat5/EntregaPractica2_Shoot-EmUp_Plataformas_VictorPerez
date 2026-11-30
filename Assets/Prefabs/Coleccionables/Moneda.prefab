@@ -131,7 +131,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c31f32c861d058e48ba53286af3e9dc0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Coleccionable
-  tipo: 0
+  tipo: 1
   cantidad: 1
 --- !u!61 &1074549339158498023
 BoxCollider2D:
