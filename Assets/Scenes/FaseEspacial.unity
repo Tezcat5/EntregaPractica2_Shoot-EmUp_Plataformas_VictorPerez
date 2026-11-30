@@ -156,6 +156,37 @@ Transform:
   - {fileID: 254238174}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &131584620
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 131584621}
+  m_Layer: 0
+  m_Name: PuntoDisparo
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &131584621
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 131584620}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -1, z: -0, w: 0}
+  m_LocalPosition: {x: -0.725, y: -0.85, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1238171204}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &254238173
 GameObject:
   m_ObjectHideFlags: 0
@@ -1037,6 +1068,7 @@ GameObject:
   - component: {fileID: 1238171207}
   - component: {fileID: 1238171206}
   - component: {fileID: 1238171208}
+  - component: {fileID: 1238171209}
   m_Layer: 0
   m_Name: Jugador
   m_TagString: Player
@@ -1116,7 +1148,8 @@ Transform:
   m_LocalPosition: {x: -6.53, y: -1.03069, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 131584621}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
 --- !u!60 &1238171206
@@ -1184,9 +1217,10 @@ PolygonCollider2D:
       - {x: -1.63903, y: -0.37907338}
       - {x: -1.5570827, y: -0.51935077}
       - {x: -1.2321215, y: -0.53003716}
-      - {x: -1.1307364, y: -0.75416005}
-      - {x: -0.79681635, y: -1.0561826}
-      - {x: -0.7833328, y: -1.1426136}
+      - {x: -1.1307364, y: -0.6605053}
+      - {x: -0.5935168, y: -0.6263133}
+      - {x: -0.46902418, y: -0.815356}
+      - {x: -0.42209196, y: -1.0288894}
       - {x: -0.47318876, y: -1.179722}
       - {x: 0.7391653, y: -1.1570832}
       - {x: 0.887795, y: -1.0204568}
@@ -1241,6 +1275,43 @@ MonoBehaviour:
   margenDerecha: 1.5
   margenArriba: 1.4
   margenAbajo: 1.1
+--- !u!114 &1238171209
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1238171202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e080bdfbe595d954f828b1a6080cd597, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DisparoJugador
+  puntoDisparo: {fileID: 131584621}
+  camaraPrincipal: {fileID: 519420031}
+  prefabDisparoLigero: {fileID: 2124804065935218855, guid: d133492818fe8bc41be74b5951e1c212, type: 3}
+  velocidadLigero: 32
+  cadenciaLigero: 0.2
+  danoLigero: 1
+  cargaPorImpactoLigero: 10
+  prefabDisparoPesado: {fileID: 7459522907796987702, guid: d440aca70c5245d4598e1108d9fca584, type: 3}
+  velocidadPesado: 26
+  cadenciaPesado: 0.65
+  tiempoMechaBomba: 2.5
+  danoPesado: 3
+  cargaPorImpactoBomba: 20
+  gravedadBomba: 0.8
+  radioAreaBomba: 2.2
+  capaEnemigos:
+    serializedVersion: 2
+    m_Bits: 0
+  prefabAtaqueEspecial: {fileID: 5493185714587526921, guid: 692163e3703ab524abb99a93f3ca0dc7, type: 3}
+  duracionReboteDiddy: 5
+  velocidadReboteDiddy: 26
+  volverALaNaveAlTerminar: 1
+  danoEspecial: 8
+  especialAtraviesaEnemigos: 1
+  cargaMaxima: 100
 --- !u!1 &1899653234
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,62 +1,112 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class DisparoJugador : MonoBehaviour
 {
-    [Header("Punto de salida")]
+    [Header("Referencias")]
     [SerializeField] private Transform puntoDisparo;
+    [SerializeField] private Camera camaraPrincipal;
 
-    [Header("Disparo 1: Rápido / Ligero")]
+    [Header("Disparo 1: Bolita de fuego (Recto - Espacio)")]
     [SerializeField] private GameObject prefabDisparoLigero;
     [SerializeField] private float velocidadLigero = 16f;
-    [SerializeField] private float cadenciaLigero = 0.20f;
+    [SerializeField] private float cadenciaLigero = 0.25f;
     [SerializeField] private int danoLigero = 1;
+    [SerializeField] private float cargaPorImpactoLigero = 10f;
 
-    [Header("Disparo 2: Pesado / Potente")]
+    [Header("Disparo 2: Bomba (Tecla Q - Mecha + Gravedad + Área)")]
     [SerializeField] private GameObject prefabDisparoPesado;
-    [SerializeField] private float velocidadPesado = 12f;
-    [SerializeField] private float cadenciaPesado = 0.65f;
+    [SerializeField] private float velocidadPesado = 9f;
+    [SerializeField] private float cadenciaPesado = 4f;
+    [SerializeField] private float tiempoMechaBomba = 2.5f;
     [SerializeField] private int danoPesado = 3;
+    [SerializeField] private float cargaPorImpactoBomba = 20f;
+    [SerializeField] private float gravedadBomba = 0.7f;
+    [SerializeField] private float radioAreaBomba = 2.2f;
+    [SerializeField] private LayerMask capaEnemigos;
 
-    [Header("Ataque Especial (estilo Cuphead)")]
+    [Header("Ataque Especial: Diddy Kong (Tecla E - Rebote 5s)")]
     [SerializeField] private GameObject prefabAtaqueEspecial;
-    [SerializeField] private float velocidadEspecial = 14f;
+    [SerializeField] private float duracionReboteDiddy = 5f;
+    [SerializeField] private float velocidadReboteDiddy = 22f;
+    [SerializeField] private bool volverALaNaveAlTerminar = true;
     [SerializeField] private int danoEspecial = 8;
     [SerializeField] private bool especialAtraviesaEnemigos = true;
     [SerializeField] private float cargaMaxima = 100f;
-    [SerializeField] private float recargaPasivaPorSegundo = 3f;
-    [SerializeField] private float cargaAlMatarEnemigo = 25f;
+
+    public event Action OnDisparoLigeroEjecutado;
+    public event Action OnBombaEjecutada;
+    public event Action OnEspecialEjecutado;
 
     public float CargaActual { get; private set; }
     public float CargaMaxima => cargaMaxima;
+    public float PorcentajeCargaEspecial => cargaMaxima > 0 ? CargaActual / cargaMaxima : 0f;
     public bool EspecialListo => CargaActual >= cargaMaxima;
+
+    public float TiempoRestanteBomba => Mathf.Max(0f, siguienteDisparoPesado - Time.time);
+    public float CadenciaBomba => cadenciaPesado;
+    public bool BombaLista => Time.time >= siguienteDisparoPesado;
+    public float PorcentajeCargaBomba => cadenciaPesado > 0f
+        ? Mathf.Clamp01(1f - (TiempoRestanteBomba / cadenciaPesado))
+        : 1f;
 
     private float siguienteDisparoLigero;
     private float siguienteDisparoPesado;
 
+    void Start()
+    {
+        if (camaraPrincipal == null)
+        {
+            camaraPrincipal = Camera.main;
+        }
+    }
+
     void Update()
     {
-        if (CargaActual < cargaMaxima && recargaPasivaPorSegundo > 0f)
-        {
-            CargaActual = Mathf.Min(cargaMaxima, CargaActual + recargaPasivaPorSegundo * Time.deltaTime);
-        }
-
+        // 1. Bolita de fuego (Espacio o Clic Izquierdo)
         if (PulsandoDisparoLigero() && Time.time >= siguienteDisparoLigero)
         {
             siguienteDisparoLigero = Time.time + cadenciaLigero;
-            LanzarDisparo(prefabDisparoLigero, velocidadLigero, danoLigero, false, cargaAlMatarEnemigo);
+            LanzarDisparo(
+                prefabDisparoLigero,
+                ProyectilJugador.TipoProyectil.Recto,
+                velocidadLigero,
+                danoLigero,
+                false,
+                cargaPorImpactoLigero
+            );
+            OnDisparoLigeroEjecutado?.Invoke();
         }
 
-        if (PulsandoDisparoPesado() && Time.time >= siguienteDisparoPesado)
+        // 2. Bomba (Tecla Q o Clic Derecho) - Solo si está lista
+        if (PulsandoDisparoPesado() && BombaLista)
         {
             siguienteDisparoPesado = Time.time + cadenciaPesado;
-            LanzarDisparo(prefabDisparoPesado, velocidadPesado, danoPesado, false, cargaAlMatarEnemigo);
+            LanzarDisparo(
+                prefabDisparoPesado,
+                ProyectilJugador.TipoProyectil.BombaArea,
+                velocidadPesado,
+                danoPesado,
+                false,
+                cargaPorImpactoBomba
+            );
+            OnBombaEjecutada?.Invoke();
         }
 
+        // 3. Diddy Kong Especial (Tecla E) - Solo si está cargado al 100%
         if (PulsandoAtaqueEspecial() && EspecialListo)
         {
             CargaActual = 0f;
-            LanzarDisparo(prefabAtaqueEspecial, velocidadEspecial, danoEspecial, especialAtraviesaEnemigos, 0f);
+            LanzarDisparo(
+                prefabAtaqueEspecial,
+                ProyectilJugador.TipoProyectil.DiddyRebotePantalla,
+                velocidadReboteDiddy,
+                danoEspecial,
+                especialAtraviesaEnemigos,
+                0f
+            );
+            OnEspecialEjecutado?.Invoke();
         }
     }
 
@@ -65,7 +115,13 @@ public class DisparoJugador : MonoBehaviour
         CargaActual = Mathf.Clamp(CargaActual + cantidad, 0f, cargaMaxima);
     }
 
-    private void LanzarDisparo(GameObject prefab, float vel, int dano, bool perfora, float cargaPorBaja)
+    private void LanzarDisparo(
+        GameObject prefab,
+        ProyectilJugador.TipoProyectil tipo,
+        float vel,
+        int dano,
+        bool perfora,
+        float cargaAlImpactar)
     {
         if (prefab == null) return;
 
@@ -75,7 +131,23 @@ public class DisparoJugador : MonoBehaviour
         ProyectilJugador proyectil = obj.GetComponent<ProyectilJugador>();
         if (proyectil != null)
         {
-            proyectil.Configurar(vel, dano, perfora, this, cargaPorBaja);
+            proyectil.Configurar(
+                tipo,
+                vel,
+                dano,
+                perfora,
+                this,
+                transform,
+                camaraPrincipal,
+                cargaAlImpactar,
+                tiempoMechaBomba,
+                gravedadBomba,
+                radioAreaBomba,
+                capaEnemigos,
+                duracionReboteDiddy,
+                velocidadReboteDiddy,
+                volverALaNaveAlTerminar
+            );
         }
     }
 
@@ -88,20 +160,14 @@ public class DisparoJugador : MonoBehaviour
 
     private bool PulsandoDisparoPesado()
     {
-        if (Keyboard.current != null && Keyboard.current.eKey.isPressed) return true;
-        if (Mouse.current != null && Mouse.current.rightButton.isPressed) return true;
-        return Input.GetKey(KeyCode.E) || Input.GetMouseButton(1);
+        if (Keyboard.current != null && Keyboard.current.qKey.wasPressedThisFrame) return true;
+        if (Mouse.current != null && Mouse.current.rightButton.wasPressedThisFrame) return true;
+        return Input.GetKeyDown(KeyCode.Q) || Input.GetMouseButtonDown(1);
     }
 
     private bool PulsandoAtaqueEspecial()
     {
-        if (Keyboard.current != null)
-        {
-            if (Keyboard.current.qKey.wasPressedThisFrame || Keyboard.current.fKey.wasPressedThisFrame)
-            {
-                return true;
-            }
-        }
-        return Input.GetKeyDown(KeyCode.Q) || Input.GetKeyDown(KeyCode.F);
+        if (Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame) return true;
+        return Input.GetKeyDown(KeyCode.E);
     }
 }
