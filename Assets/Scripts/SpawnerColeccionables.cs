@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class SpawnerColeccionables : MonoBehaviour
@@ -10,19 +11,27 @@ public class SpawnerColeccionables : MonoBehaviour
 
     [Header("Probabilidad de Plátano de 5 (0 a 1)")]
     [Range(0f, 1f)]
-    [SerializeField] private float probabilidadPlatano5 = 0.15f;
+    [SerializeField] private float probabilidadPlatano5 = 0.2f;
 
-    [Header("Límites de ESTA escena (ej. 25/25 plátanos y 3/2 monedas)")]
-    [SerializeField] private int maxPlatanosEnFase = 25;
-    [SerializeField] private int maxMonedasEnFase = 2;
+    [Header("Cantidad exacta en esta fase")]
+    [SerializeField] private int platanosObjetivoEnFase = 25;
+    [SerializeField] private int monedasObjetivoEnFase = 2;
 
-    [Header("Duración antes del Fénix (2 minutos = 120s)")]
+    [Header("Momentos fijos de las monedas (en segundos, ej: 35 y 65)")]
+    [SerializeField] private float[] segundosAparicionMonedas = new float[] { 35f, 65f };
+
+    [Header("Sincronización con la fase (1:30 = 90s)")]
+    [SerializeField] private TemporizadorFaseShootEmUp temporizadorFase;
+    [SerializeField] private float segundoLimiteAparicionColeccionables = 80f;
+    [SerializeField] private bool limpiarNoRecogidosAlTerminarFase = true;
+
+    [Header("Duración antes del Fénix (opcional en fases con jefe)")]
     [SerializeField] private float duracionAntesDelJefe = 120f;
     [SerializeField] private bool detenerAlAparecerJefe = true;
 
-    [Header("Control de aparición (nunca 2 a la vez)")]
-    [SerializeField] private float tiempoEntreApariciones = 4.2f;
-    [SerializeField] private bool esperarQueDesaparezcaElAnterior = true;
+    [Header("Reparto de plátanos en el tiempo")]
+    [SerializeField] private float tiempoEntreApariciones = 2.6f;
+    [SerializeField] private bool esperarQueDesaparezcaElAnterior = false;
 
     [Header("Posición relativa a la cámara")]
     [SerializeField] private Transform camara;
@@ -32,13 +41,16 @@ public class SpawnerColeccionables : MonoBehaviour
 
     public event Action OnTiempoJefeAlcanzado;
 
-    private int platanosGenerados;
+    private int valorPlatanosGenerados;
     private int monedasGeneradas;
+    private bool[] monedasProgramadasDisparadas;
     private float tiempoTranscurridoFase;
     private float timerAparicion;
     private bool eventoJefeLanzado;
     private bool spawnerDetenidoPorJefe;
+    private bool coleccionablesLimpiadosAlFinal;
     private GameObject coleccionableActualEnPantalla;
+    private readonly List<GameObject> coleccionablesActivos = new List<GameObject>();
 
     void Start()
     {
@@ -46,15 +58,45 @@ public class SpawnerColeccionables : MonoBehaviour
         {
             camara = Camera.main.transform;
         }
+
+        if (temporizadorFase == null)
+        {
+            temporizadorFase = FindFirstObjectByType<TemporizadorFaseShootEmUp>();
+        }
+
+        InicializarProgramacionMonedas();
+    }
+
+    private void InicializarProgramacionMonedas()
+    {
+        int cantidadProgramada = segundosAparicionMonedas != null ? segundosAparicionMonedas.Length : 0;
+        monedasProgramadasDisparadas = new bool[cantidadProgramada];
     }
 
     void Update()
     {
         if (camara == null) return;
 
-        tiempoTranscurridoFase += Time.deltaTime;
+        if (temporizadorFase != null && temporizadorFase.TiempoCompletado)
+        {
+            if (limpiarNoRecogidosAlTerminarFase && !coleccionablesLimpiadosAlFinal)
+            {
+                coleccionablesLimpiadosAlFinal = true;
+                LimpiarColeccionablesRestantes();
+            }
+            return;
+        }
 
-        // Al llegar a los 2 minutos (120s): avisa para sacar al Fénix y corta coleccionables
+        if (temporizadorFase != null)
+        {
+            if (!temporizadorFase.EstaActivo) return;
+            tiempoTranscurridoFase = temporizadorFase.TiempoTranscurrido;
+        }
+        else
+        {
+            tiempoTranscurridoFase += Time.deltaTime;
+        }
+
         if (!eventoJefeLanzado && tiempoTranscurridoFase >= duracionAntesDelJefe)
         {
             eventoJefeLanzado = true;
@@ -67,56 +109,103 @@ public class SpawnerColeccionables : MonoBehaviour
 
         if (spawnerDetenidoPorJefe) return;
 
-        if (platanosGenerados >= maxPlatanosEnFase && monedasGeneradas >= maxMonedasEnFase)
+        // 1) Comprobar si toca spawnear alguna moneda en su segundo fijo (ej: 35s y 65s)
+        ComprobarMonedasProgramadas();
+
+        int faltanPlatanos = Mathf.Max(0, platanosObjetivoEnFase - valorPlatanosGenerados);
+        int faltanMonedas = Mathf.Max(0, monedasObjetivoEnFase - monedasGeneradas);
+
+        if (faltanPlatanos <= 0 && faltanMonedas <= 0) return;
+        if (tiempoTranscurridoFase >= segundoLimiteAparicionColeccionables) return;
+        if (esperarQueDesaparezcaElAnterior && coleccionableActualEnPantalla != null) return;
+
+        // 2) Reparto de plátanos en el tiempo restante
+        if (faltanPlatanos > 0)
         {
-            return;
+            int platanosPendientesEstimados = Mathf.Max(1, Mathf.CeilToInt(faltanPlatanos / 2.0f));
+            float tiempoRestante = Mathf.Max(0.2f, segundoLimiteAparicionColeccionables - tiempoTranscurridoFase);
+            float intervaloRepartido = tiempoRestante / platanosPendientesEstimados;
+            float intervaloActual = Mathf.Clamp(Mathf.Min(tiempoEntreApariciones, intervaloRepartido), 0.6f, 4.5f);
+
+            timerAparicion += Time.deltaTime;
+            if (timerAparicion >= intervaloActual)
+            {
+                timerAparicion = 0f;
+                SpawnearPlatano(faltanPlatanos);
+            }
         }
-
-        if (esperarQueDesaparezcaElAnterior && coleccionableActualEnPantalla != null)
-        {
-            return;
-        }
-
-        timerAparicion += Time.deltaTime;
-        if (timerAparicion < tiempoEntreApariciones) return;
-        timerAparicion = 0f;
-
-        SpawnearSiguiente();
     }
 
-    // Puedes llamar a este método desde el script del Fénix cuando entre en escena
+    private void ComprobarMonedasProgramadas()
+    {
+        if (prefabMoneda == null || monedasGeneradas >= monedasObjetivoEnFase) return;
+        if (segundosAparicionMonedas == null || monedasProgramadasDisparadas == null) return;
+
+        for (int i = 0; i < segundosAparicionMonedas.Length; i++)
+        {
+            if (monedasProgramadasDisparadas[i]) continue;
+
+            if (tiempoTranscurridoFase >= segundosAparicionMonedas[i])
+            {
+                monedasProgramadasDisparadas[i] = true;
+                if (monedasGeneradas < monedasObjetivoEnFase)
+                {
+                    monedasGeneradas++;
+                    InstanciarEnPantalla(prefabMoneda);
+                }
+            }
+        }
+    }
+
+    private void SpawnearPlatano(int faltanPlatanos)
+    {
+        if (faltanPlatanos <= 0) return;
+
+        bool usarCinco = prefabPlatano5 != null &&
+                         faltanPlatanos >= 5 &&
+                         UnityEngine.Random.value < probabilidadPlatano5;
+
+        if (usarCinco)
+        {
+            valorPlatanosGenerados += 5;
+            InstanciarEnPantalla(prefabPlatano5);
+        }
+        else if (prefabPlatano != null)
+        {
+            valorPlatanosGenerados += 1;
+            InstanciarEnPantalla(prefabPlatano);
+        }
+    }
+
+    private void InstanciarEnPantalla(GameObject prefab)
+    {
+        if (prefab == null || camara == null) return;
+
+        float yAleatoria = UnityEngine.Random.Range(yMin, yMax);
+        Vector3 posicion = new Vector3(camara.position.x + offsetXSpawn, yAleatoria, 0f);
+        coleccionableActualEnPantalla = Instantiate(prefab, posicion, Quaternion.identity);
+
+        if (coleccionableActualEnPantalla != null)
+        {
+            coleccionablesActivos.Add(coleccionableActualEnPantalla);
+        }
+    }
+
     public void CortarPorAparicionDelJefe()
     {
         spawnerDetenidoPorJefe = true;
     }
 
-    private void SpawnearSiguiente()
+    public void LimpiarColeccionablesRestantes()
     {
-        int restantesPlatanos = maxPlatanosEnFase - platanosGenerados;
-        int restantesMonedas = maxMonedasEnFase - monedasGeneradas;
-        int totalRestantes = restantesPlatanos + restantesMonedas;
-        if (totalRestantes <= 0) return;
-
-        bool tocaMoneda = UnityEngine.Random.Range(0, totalRestantes) < restantesMonedas;
-
-        GameObject prefabElegido;
-        if (tocaMoneda && prefabMoneda != null)
+        for (int i = coleccionablesActivos.Count - 1; i >= 0; i--)
         {
-            prefabElegido = prefabMoneda;
-            monedasGeneradas++;
+            if (coleccionablesActivos[i] != null)
+            {
+                Destroy(coleccionablesActivos[i]);
+            }
         }
-        else
-        {
-            prefabElegido = (prefabPlatano5 != null && UnityEngine.Random.value < probabilidadPlatano5)
-                ? prefabPlatano5
-                : prefabPlatano;
-            platanosGenerados++;
-        }
-
-        if (prefabElegido == null) return;
-
-        float yAleatoria = UnityEngine.Random.Range(yMin, yMax);
-        Vector3 posicion = new Vector3(camara.position.x + offsetXSpawn, yAleatoria, 0f);
-        coleccionableActualEnPantalla = Instantiate(prefabElegido, posicion, Quaternion.identity);
+        coleccionablesActivos.Clear();
+        coleccionableActualEnPantalla = null;
     }
 }

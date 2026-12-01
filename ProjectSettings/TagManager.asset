@@ -6,6 +6,8 @@ TagManager:
   tags:
   - Fondo
   - Enemigo
+  - Coleccionable
+  - Vida
   layers:
   - Default
   - TransparentFX

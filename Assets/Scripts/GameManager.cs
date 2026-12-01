@@ -12,6 +12,8 @@ public class GameManager : MonoBehaviour
     public int PlatanosActuales { get; private set; }
     public int MonedasActuales { get; private set; }
 
+    private int platanosBaseFase;
+    private int monedasBaseFase;
     private HUDColeccionables hudActual;
 
     void Awake()
@@ -51,6 +53,38 @@ public class GameManager : MonoBehaviour
     public void SumarMoneda(int cantidad = 1)
     {
         MonedasActuales = Mathf.Clamp(MonedasActuales + cantidad, 0, maxMonedas);
+        RefrescarHUD();
+    }
+
+    /// <summary>
+    /// Consolida lo conseguido al superar una fase para que sea la base de la siguiente.
+    /// </summary>
+    public void ConfirmarYAvanzarAFaseSiguiente()
+    {
+        platanosBaseFase = PlatanosActuales;
+        monedasBaseFase = MonedasActuales;
+        RefrescarHUD();
+    }
+
+    /// <summary>
+    /// Vuelve a los coleccionables con los que empezó la fase actual (al pulsar Continuar tras morir).
+    /// </summary>
+    public void RestaurarAlInicioDeFaseActual()
+    {
+        PlatanosActuales = platanosBaseFase;
+        MonedasActuales = monedasBaseFase;
+        RefrescarHUD();
+    }
+
+    /// <summary>
+    /// Reinicia todo a 0 (al pulsar Empezar desde cero o Salir al menú).
+    /// </summary>
+    public void ReiniciarDesdeCero()
+    {
+        platanosBaseFase = 0;
+        monedasBaseFase = 0;
+        PlatanosActuales = 0;
+        MonedasActuales = 0;
         RefrescarHUD();
     }
 

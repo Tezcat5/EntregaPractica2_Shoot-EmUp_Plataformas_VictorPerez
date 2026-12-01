@@ -27,10 +27,28 @@ public class ControlNaveShootEmUp : MonoBehaviour
     [SerializeField] private Color colorDano = new Color(1f, 0.35f, 0.35f, 1f);
     [SerializeField] private float duracionFlashRojo = 0.14f;
 
+    [Header("Explosión y Game Over")]
+    [SerializeField] private GameObject prefabExplosion;
+    [SerializeField] private Transform puntoExplosion;
+    [SerializeField] private GameObject panelGameOverRespaldo;
+
     private int vidasActuales;
     private float temporizadorInvulnerable;
     private Color colorOriginalJugador;
     private Coroutine rutinaFlashDano;
+    private bool estaMuerta;
+    private bool controlBloqueado;
+    private bool saliendoPorDerecha;
+    private float velocidadSalidaDerecha = 11f;
+
+    public int VidasActuales => vidasActuales;
+    public int VidasMaximas => vidasMaximas;
+    public bool EstaMuerta => estaMuerta;
+    public bool ControlBloqueado
+    {
+        get => controlBloqueado;
+        set => controlBloqueado = value;
+    }
 
     void Start()
     {
@@ -54,6 +72,11 @@ public class ControlNaveShootEmUp : MonoBehaviour
             colorOriginalJugador = spriteRendererJugador.color;
         }
 
+        if (panelGameOverRespaldo != null)
+        {
+            panelGameOverRespaldo.SetActive(false);
+        }
+
         vidasActuales = vidasMaximas;
         if (hudVidas == null)
         {
@@ -68,6 +91,16 @@ public class ControlNaveShootEmUp : MonoBehaviour
 
     void Update()
     {
+        if (estaMuerta) return;
+
+        if (saliendoPorDerecha)
+        {
+            transform.position += Vector3.right * velocidadSalidaDerecha * Time.deltaTime;
+            return;
+        }
+
+        if (controlBloqueado) return;
+
         float dt = Time.deltaTime;
 
         if (temporizadorInvulnerable > 0f)
@@ -100,12 +133,54 @@ public class ControlNaveShootEmUp : MonoBehaviour
         transform.position = nuevaPos;
     }
 
+    public void IniciarSalidaAutomaticaDerecha(float velocidad = 11f)
+    {
+        if (estaMuerta) return;
+        controlBloqueado = true;
+        saliendoPorDerecha = true;
+        velocidadSalidaDerecha = velocidad;
+    }
+
+    public bool HaSalidoPorDerecha(float margenExtra = 1.5f)
+    {
+        if (camaraPrincipal == null) return true;
+        float zDistancia = Mathf.Abs(camaraPrincipal.transform.position.z - transform.position.z);
+        Vector3 esquinaSupDer = camaraPrincipal.ViewportToWorldPoint(new Vector3(1f, 1f, zDistancia));
+        return transform.position.x > esquinaSupDer.x + margenExtra;
+    }
+
+    public bool CurarVida(int cantidad = 1)
+    {
+        if (estaMuerta || cantidad <= 0) return false;
+        if (vidasActuales >= vidasMaximas) return false;
+
+        vidasActuales = Mathf.Min(vidasMaximas, vidasActuales + cantidad);
+
+        if (hudVidas != null)
+        {
+            hudVidas.ActualizarVidas(vidasActuales);
+        }
+
+        return true;
+    }
+
     public void RecibirDano(int cantidad)
     {
-        if (cantidad <= 0 || vidasActuales <= 0 || temporizadorInvulnerable > 0f) return;
+        if (estaMuerta || cantidad <= 0 || vidasActuales <= 0 || temporizadorInvulnerable > 0f) return;
 
         vidasActuales = Mathf.Max(0, vidasActuales - cantidad);
         temporizadorInvulnerable = tiempoInvulnerabilidad;
+
+        if (hudVidas != null)
+        {
+            hudVidas.ActualizarVidas(vidasActuales);
+        }
+
+        if (vidasActuales <= 0)
+        {
+            ExplotarYGameOver();
+            return;
+        }
 
         if (spriteRendererJugador != null)
         {
@@ -115,15 +190,43 @@ public class ControlNaveShootEmUp : MonoBehaviour
             }
             rutinaFlashDano = StartCoroutine(FlashRojoAlRecibirDano());
         }
+    }
 
-        if (hudVidas != null)
+    private void ExplotarYGameOver()
+    {
+        estaMuerta = true;
+
+        if (rutinaFlashDano != null)
         {
-            hudVidas.ActualizarVidas(vidasActuales);
+            StopCoroutine(rutinaFlashDano);
+            rutinaFlashDano = null;
         }
 
-        if (vidasActuales <= 0)
+        Vector3 posExplosion = puntoExplosion != null ? puntoExplosion.position : transform.position;
+        if (prefabExplosion != null)
         {
-            Debug.Log("Jugador sin vidas");
+            Instantiate(prefabExplosion, posExplosion, Quaternion.identity);
+        }
+
+        Renderer[] renderers = GetComponentsInChildren<Renderer>();
+        foreach (Renderer r in renderers)
+        {
+            r.enabled = false;
+        }
+
+        Collider2D[] colliders = GetComponentsInChildren<Collider2D>();
+        foreach (Collider2D c in colliders)
+        {
+            c.enabled = false;
+        }
+
+        if (GestorSecuenciaGameOver.Instancia != null)
+        {
+            GestorSecuenciaGameOver.Instancia.IniciarSecuenciaGameOver();
+        }
+        else if (panelGameOverRespaldo != null)
+        {
+            panelGameOverRespaldo.SetActive(true);
         }
     }
 

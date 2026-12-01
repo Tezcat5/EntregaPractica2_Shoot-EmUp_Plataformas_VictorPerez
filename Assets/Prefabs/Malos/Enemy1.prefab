@@ -254,9 +254,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5de72274285c0534ebee23f4e1455ade, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemigoComun
-  vidaMaxima: 3
+  asignarVidaSegunTipo: 1
+  vidaEnemigo1Recto: 10
+  vidaEnemigo2Lento: 6
+  vidaEnemigo3Rapido: 12
+  vidaEnemigo4Vaiven: 4
+  vidaMaxima: 20
   velocidadIzquierda: 0.8
   danoAlJugador: 1
+  duracionFlashGolpe: 0.08
+  colorFlashGolpe: {r: 1, g: 0.45, b: 0.45, a: 1}
   maxEnemigosActivosEnPantalla: 4
   separacionMinimaX: 2.5
   alinearAlBordeCamaraAlNacer: 1

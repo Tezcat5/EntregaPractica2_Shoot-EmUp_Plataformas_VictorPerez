@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class SpawnerEnemigos : MonoBehaviour
@@ -10,6 +11,10 @@ public class SpawnerEnemigos : MonoBehaviour
 
     [Header("Configuración de fase (Fase 1 = 2 enemigos, Fase 2 = 4)")]
     [SerializeField] private bool incluirEnemigosExtraFase2 = false;
+
+    [Header("Sincronización con la fase y limpieza al terminar (1:30)")]
+    [SerializeField] private TemporizadorFaseShootEmUp temporizadorFase;
+    [SerializeField] private bool limpiarEnemigosAlTerminarFase = true;
 
     [Header("Ritmo de aparición y duración antes del jefe")]
     [SerializeField] private float intervaloAparicion = 2.5f;
@@ -24,6 +29,8 @@ public class SpawnerEnemigos : MonoBehaviour
     private float timer;
     private float tiempoFase;
     private bool detenidoPorJefe;
+    private bool enemigosLimpiadosAlFinal;
+    private readonly List<GameObject> enemigosActivos = new List<GameObject>();
 
     void Start()
     {
@@ -31,13 +38,41 @@ public class SpawnerEnemigos : MonoBehaviour
         {
             camara = Camera.main.transform;
         }
+
+        if (temporizadorFase == null)
+        {
+            temporizadorFase = FindFirstObjectByType<TemporizadorFaseShootEmUp>();
+        }
     }
 
     void Update()
     {
-        if (detenidoPorJefe || camara == null) return;
+        if (camara == null) return;
 
-        tiempoFase += Time.deltaTime;
+        // Si se cumple el 1:30 de la fase: limpia enemigos en pantalla y detiene el spawner
+        if (temporizadorFase != null && temporizadorFase.TiempoCompletado)
+        {
+            if (limpiarEnemigosAlTerminarFase && !enemigosLimpiadosAlFinal)
+            {
+                enemigosLimpiadosAlFinal = true;
+                LimpiarEnemigosRestantes();
+            }
+            return;
+        }
+
+        // Si hay temporizador de fase, usa su tiempo tras el ¡YA!; si no, usa el contador local
+        if (temporizadorFase != null)
+        {
+            if (!temporizadorFase.EstaActivo) return;
+            tiempoFase = temporizadorFase.TiempoTranscurrido;
+        }
+        else
+        {
+            tiempoFase += Time.deltaTime;
+        }
+
+        if (detenidoPorJefe) return;
+
         if (tiempoFase >= duracionAntesDelJefe)
         {
             detenidoPorJefe = true;
@@ -54,6 +89,18 @@ public class SpawnerEnemigos : MonoBehaviour
     public void DetenerPorJefe()
     {
         detenidoPorJefe = true;
+    }
+
+    public void LimpiarEnemigosRestantes()
+    {
+        for (int i = enemigosActivos.Count - 1; i >= 0; i--)
+        {
+            if (enemigosActivos[i] != null)
+            {
+                Destroy(enemigosActivos[i]);
+            }
+        }
+        enemigosActivos.Clear();
     }
 
     private void SpawnearEnemigo()
@@ -78,6 +125,11 @@ public class SpawnerEnemigos : MonoBehaviour
 
         float yAleatoria = Random.Range(yMin, yMax);
         Vector3 pos = new Vector3(camara.position.x + offsetXSpawn, yAleatoria, 0f);
-        Instantiate(elegido, pos, Quaternion.identity);
+        GameObject instancia = Instantiate(elegido, pos, Quaternion.identity);
+
+        if (instancia != null)
+        {
+            enemigosActivos.Add(instancia);
+        }
     }
 }

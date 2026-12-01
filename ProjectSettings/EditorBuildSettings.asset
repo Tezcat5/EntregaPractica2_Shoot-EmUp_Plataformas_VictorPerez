@@ -17,6 +17,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/PrologoHistoria.unity
     guid: aa72fc38b5507eb489d6308c5a6d8665
+  - enabled: 1
+    path: Assets/Scenes/FaseEspacial1.unity
+    guid: de6d9facec8121549afb1fce8024bf07
+  - enabled: 1
+    path: Assets/Scenes/FaseEspacial2.unity
+    guid: 705c236d57996254fa6df254758d30ba
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: a0dd25b6f8ea9504fa1a11a3fb5497e5, type: 3}

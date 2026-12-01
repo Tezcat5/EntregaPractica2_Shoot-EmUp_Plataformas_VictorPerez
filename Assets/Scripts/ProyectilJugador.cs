@@ -235,7 +235,6 @@ public class ProyectilJugador : MonoBehaviour
             }
         }
 
-        // Regreso rápido a la nave al acabar los 5 segundos
         if (transformJugador == null)
         {
             Destroy(gameObject);
@@ -254,11 +253,18 @@ public class ProyectilJugador : MonoBehaviour
         }
     }
 
+    private bool EsObjetivoValido(GameObject obj)
+    {
+        if (obj == null) return false;
+        if (obj.GetComponentInParent<JefeFenix>() != null) return true;
+        return obj.CompareTag("Enemigo");
+    }
+
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (inhabilitado) return;
 
-        if (other.CompareTag("Enemigo"))
+        if (EsObjetivoValido(other.gameObject))
         {
             if (tipo == TipoProyectil.BombaArea)
             {
@@ -284,7 +290,7 @@ public class ProyectilJugador : MonoBehaviour
         if (yaDetono) return;
         yaDetono = true;
 
-        if (objetivoDirecto != null)
+        if (objetivoDirecto != null && EsObjetivoValido(objetivoDirecto))
         {
             GolpearEnemigoConCooldown(objetivoDirecto);
         }
@@ -294,7 +300,7 @@ public class ProyectilJugador : MonoBehaviour
             Collider2D[] alcanzados = Physics2D.OverlapCircleAll(transform.position, radioExplosion, capaEnemigos);
             foreach (Collider2D colEnemigo in alcanzados)
             {
-                if (colEnemigo != null && colEnemigo.gameObject != objetivoDirecto && colEnemigo.CompareTag("Enemigo"))
+                if (colEnemigo != null && colEnemigo.gameObject != objetivoDirecto && EsObjetivoValido(colEnemigo.gameObject))
                 {
                     GolpearEnemigoConCooldown(colEnemigo.gameObject);
                 }
@@ -308,22 +314,38 @@ public class ProyectilJugador : MonoBehaviour
     {
         if (enemigo == null) return;
 
-        if (ultimoGolpeEnemigo.TryGetValue(enemigo, out float tiempoUltimoGolpe))
+        JefeFenix jefeFenix = enemigo.GetComponentInParent<JefeFenix>();
+        GameObject claveObjetivo = jefeFenix != null ? jefeFenix.gameObject : enemigo;
+
+        if (ultimoGolpeEnemigo.TryGetValue(claveObjetivo, out float tiempoUltimoGolpe))
         {
             if (Time.time - tiempoUltimoGolpe < cooldownMismoEnemigo)
             {
                 return;
             }
         }
-        ultimoGolpeEnemigo[enemigo] = Time.time;
+        ultimoGolpeEnemigo[claveObjetivo] = Time.time;
 
         if (disparoOrigen != null && cargaEspecialAlImpactar > 0f)
         {
             disparoOrigen.SumarCargaEspecial(cargaEspecialAlImpactar);
         }
 
-        // De momento destruye al enemigo; luego aquí restaremos su vida
-        Destroy(enemigo);
+        if (jefeFenix != null)
+        {
+            jefeFenix.RecibirDano(dano);
+            return;
+        }
+
+        EnemigoComun enemigoComun = enemigo.GetComponentInParent<EnemigoComun>();
+        if (enemigoComun != null)
+        {
+            enemigoComun.RecibirDano(dano);
+        }
+        else
+        {
+            Destroy(enemigo);
+        }
     }
 
     private void IniciarFinConAnimacion(string nombreTrigger)

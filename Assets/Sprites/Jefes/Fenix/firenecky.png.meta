@@ -1,0 +1,1796 @@
+fileFormatVersion: 2
+guid: 373262459b1901f47ac5a908c52b5c5e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6857093538935168226
+    second: firenecky_0
+  - first:
+      213: -8475491818763194740
+    second: firenecky_1
+  - first:
+      213: 6632128222912540091
+    second: firenecky_2
+  - first:
+      213: -5649093357474422389
+    second: firenecky_3
+  - first:
+      213: 4859623190108635799
+    second: firenecky_4
+  - first:
+      213: -8177992621385643620
+    second: firenecky_5
+  - first:
+      213: -4070339931211095300
+    second: firenecky_6
+  - first:
+      213: -774211948210813058
+    second: firenecky_7
+  - first:
+      213: 1749571059280354674
+    second: firenecky_8
+  - first:
+      213: 8082428405586370092
+    second: firenecky_9
+  - first:
+      213: 16701339324509936
+    second: firenecky_10
+  - first:
+      213: 5675540337843051816
+    second: firenecky_11
+  - first:
+      213: 3164180904855569437
+    second: firenecky_12
+  - first:
+      213: 2090481297895071690
+    second: firenecky_13
+  - first:
+      213: -1305274353943208424
+    second: firenecky_14
+  - first:
+      213: 425657562660544506
+    second: firenecky_15
+  - first:
+      213: -4151080452798779338
+    second: firenecky_16
+  - first:
+      213: -501566238170293539
+    second: firenecky_17
+  - first:
+      213: -2435179615197775536
+    second: firenecky_18
+  - first:
+      213: 2799571563555045714
+    second: firenecky_19
+  - first:
+      213: -2974131646245059097
+    second: firenecky_20
+  - first:
+      213: 6222121263752779988
+    second: firenecky_21
+  - first:
+      213: 2806909418340727423
+    second: firenecky_22
+  - first:
+      213: 6114669361524773337
+    second: firenecky_23
+  - first:
+      213: -6978145652045586653
+    second: firenecky_24
+  - first:
+      213: 1276863972584581749
+    second: firenecky_25
+  - first:
+      213: -4584096078463656258
+    second: firenecky_26
+  - first:
+      213: 1511385466476878638
+    second: firenecky_27
+  - first:
+      213: -4990231042836506195
+    second: firenecky_28
+  - first:
+      213: 8066312799288763097
+    second: firenecky_29
+  - first:
+      213: -8665125449334971071
+    second: firenecky_30
+  - first:
+      213: 8406912700238261075
+    second: firenecky_31
+  - first:
+      213: 4124776620121287349
+    second: firenecky_32
+  - first:
+      213: 6015109084131977261
+    second: firenecky_33
+  - first:
+      213: 5345929079068556911
+    second: firenecky_34
+  - first:
+      213: -893502590995258456
+    second: firenecky_35
+  - first:
+      213: -6418607750412536869
+    second: firenecky_36
+  - first:
+      213: 7628909918271952067
+    second: firenecky_37
+  - first:
+      213: 7784748624731590092
+    second: firenecky_38
+  - first:
+      213: 1501060896995786997
+    second: firenecky_39
+  - first:
+      213: -6867956680710610808
+    second: firenecky_40
+  - first:
+      213: 696731956409551026
+    second: firenecky_41
+  - first:
+      213: 8043607150888684826
+    second: firenecky_42
+  - first:
+      213: 6183542394356378751
+    second: firenecky_43
+  - first:
+      213: 7153843462030177456
+    second: firenecky_44
+  - first:
+      213: -6571602291507540229
+    second: firenecky_45
+  - first:
+      213: -8254171412873291022
+    second: firenecky_46
+  - first:
+      213: -5655015997401788407
+    second: firenecky_47
+  - first:
+      213: 2840301963168896329
+    second: firenecky_48
+  - first:
+      213: 2847691277722365765
+    second: firenecky_49
+  - first:
+      213: 7419091922094419362
+    second: firenecky_50
+  - first:
+      213: 9160666925232923826
+    second: firenecky_51
+  - first:
+      213: 5516500353336693156
+    second: firenecky_52
+  - first:
+      213: -3866703268074781153
+    second: firenecky_53
+  - first:
+      213: 4681015363131017336
+    second: firenecky_54
+  - first:
+      213: 2602660526315325390
+    second: firenecky_55
+  - first:
+      213: 8027607653903713672
+    second: firenecky_56
+  - first:
+      213: -2859716830314778351
+    second: firenecky_57
+  - first:
+      213: -753009704154797182
+    second: firenecky_58
+  - first:
+      213: -2530743700298714734
+    second: firenecky_59
+  - first:
+      213: -2231846009481269964
+    second: firenecky_60
+  - first:
+      213: -7553279024325384709
+    second: firenecky_61
+  - first:
+      213: 465656896119481148
+    second: firenecky_62
+  - first:
+      213: -6306571599245079637
+    second: firenecky_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: firenecky_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 646
+        width: 112
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec5bd34e3a492f50800000000000000
+      internalID: 6857093538935168226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_1
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 644
+        width: 114
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ee3ed8811016a80800000000000000
+      internalID: -8475491818763194740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_2
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 643
+        width: 110
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd6b8fea7d0a0c50800000000000000
+      internalID: 6632128222912540091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_3
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 685
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81e7b485836a91b0800000000000000
+      internalID: -5649093357474422389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_4
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 693
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7920da44b89d07340800000000000000
+      internalID: 4859623190108635799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_5
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 693
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c990b8a2a0fe18e80800000000000000
+      internalID: -8177992621385643620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_6
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 685
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2231de56f3387c0800000000000000
+      internalID: -4070339931211095300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_7
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 640
+        width: 108
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e770806c5527145f0800000000000000
+      internalID: -774211948210813058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_8
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 692
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d95b9db99b74810800000000000000
+      internalID: 1749571059280354674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_9
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 692
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e9085ffcd8a2070800000000000000
+      internalID: 8082428405586370092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_10
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 558
+        width: 106
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fee5b597c55b3000800000000000000
+      internalID: 16701339324509936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_11
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 552
+        width: 104
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d1981fdd193ce40800000000000000
+      internalID: 5675540337843051816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_12
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 551
+        width: 94
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d148df6b4cd69eb20800000000000000
+      internalID: 3164180904855569437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_13
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 553
+        width: 96
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf12a22aa1e20d10800000000000000
+      internalID: 2090481297895071690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_14
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 456
+        width: 112
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e99c604ebb2ede0800000000000000
+      internalID: -1305274353943208424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_15
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 466
+        width: 114
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff175a4c4d38e500800000000000000
+      internalID: 425657562660544506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_16
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 466
+        width: 110
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6307cd052566466c0800000000000000
+      internalID: -4151080452798779338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_17
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 508
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddad78ee9241a09f0800000000000000
+      internalID: -501566238170293539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_18
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 516
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0593dd7ca01843ed0800000000000000
+      internalID: -2435179615197775536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_19
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 516
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251cbf811831ad620800000000000000
+      internalID: 2799571563555045714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_20
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 508
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5c05e7603c9b6d0800000000000000
+      internalID: -2974131646245059097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_21
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 467
+        width: 108
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8936bb25a695650800000000000000
+      internalID: 6222121263752779988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_22
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 519
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ab5ec8e3524f620800000000000000
+      internalID: 2806909418340727423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_23
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 519
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d116ac236babd450800000000000000
+      internalID: 6114669361524773337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_24
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 370
+        width: 106
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fd2e25085a82f90800000000000000
+      internalID: -6978145652045586653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_25
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 366
+        width: 104
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ae568940558b110800000000000000
+      internalID: 1276863972584581749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_26
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 365
+        width: 94
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe99ea77e40260c0800000000000000
+      internalID: -4584096078463656258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_27
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 353
+        width: 96
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2bda08f21589f410800000000000000
+      internalID: 1511385466476878638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_28
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 282
+        width: 112
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da95a905e432fbab0800000000000000
+      internalID: -4990231042836506195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_29
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 290
+        width: 114
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d22bc8f0cc41ff60800000000000000
+      internalID: 8066312799288763097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_30
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 289
+        width: 110
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145213a405a4fb780800000000000000
+      internalID: -8665125449334971071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_31
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 331
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35beb632f8a5ba470800000000000000
+      internalID: 8406912700238261075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_32
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 339
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba6a246b762e3930800000000000000
+      internalID: 4124776620121287349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_33
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 339
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2869e4b7d5f97350800000000000000
+      internalID: 6015109084131977261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_34
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 331
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6eff486c2e803a40800000000000000
+      internalID: 5345929079068556911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_35
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 289
+        width: 108
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a326d1a024a993f0800000000000000
+      internalID: -893502590995258456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_36
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 341
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3771c12468ce6a0800000000000000
+      internalID: -6418607750412536869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_37
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 341
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4dd06a6255fd960800000000000000
+      internalID: 7628909918271952067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_38
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 198
+        width: 107
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd46daf0abf80c60800000000000000
+      internalID: 7784748624731590092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_39
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 110
+        width: 113
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0c9afcee6d4d410800000000000000
+      internalID: 1501060896995786997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_40
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 196
+        width: 105
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880297179cd10b0a0800000000000000
+      internalID: -6867956680710610808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_41
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 119
+        width: 114
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8447dd50a4ba900800000000000000
+      internalID: 696731956409551026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_42
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 194
+        width: 94
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d038d3612a0af60800000000000000
+      internalID: 8043607150888684826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_43
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 160
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c2e2dbb0b50d550800000000000000
+      internalID: 6183542394356378751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_44
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 168
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b43f0dd9be874360800000000000000
+      internalID: 7153843462030177456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_45
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 168
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfecc81a88afcc4a0800000000000000
+      internalID: -6571602291507540229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_46
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 160
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fad08c15da437d80800000000000000
+      internalID: -8254171412873291022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_47
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 175
+        width: 96
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90017b379e85581b0800000000000000
+      internalID: -5655015997401788407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_48
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 168
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945d6814697ca6720800000000000000
+      internalID: 2840301963168896329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_49
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 168
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fae9e1128058720800000000000000
+      internalID: 2847691277722365765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_50
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 152
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad686c8bc8e5f660800000000000000
+      internalID: 7419091922094419362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_51
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 118
+        width: 110
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4ad20880a312f70800000000000000
+      internalID: 9160666925232923826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_52
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 151
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a153fbf7db8e8c40800000000000000
+      internalID: 5516500353336693156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_53
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 155
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f168f864dd5b65ac0800000000000000
+      internalID: -3866703268074781153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_54
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 155
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8780293fbae46f040800000000000000
+      internalID: 4681015363131017336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_55
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 151
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7c4fd85f18e1420800000000000000
+      internalID: 2602660526315325390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_56
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 152
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885432f01aac76f60800000000000000
+      internalID: 8027607653903713672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_57
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 119
+        width: 108
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111b1eab1be3058d0800000000000000
+      internalID: -2859716830314778351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_58
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 161
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b6e67e9a5cc85f0800000000000000
+      internalID: -753009704154797182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_59
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 161
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2913326530ef0ecd0800000000000000
+      internalID: -2530743700298714734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_60
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 28
+        width: 107
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43dee7311e3e601e0800000000000000
+      internalID: -2231846009481269964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_61
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 26
+        width: 105
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf52da11fbc5d2790800000000000000
+      internalID: -7553279024325384709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_62
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 24
+        width: 94
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33a968da78567600800000000000000
+      internalID: 465656896119481148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: firenecky_63
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 29
+        width: 96
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab0e6c4b8e8a78a0800000000000000
+      internalID: -6306571599245079637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      firenecky_0: 6857093538935168226
+      firenecky_1: -8475491818763194740
+      firenecky_10: 16701339324509936
+      firenecky_11: 5675540337843051816
+      firenecky_12: 3164180904855569437
+      firenecky_13: 2090481297895071690
+      firenecky_14: -1305274353943208424
+      firenecky_15: 425657562660544506
+      firenecky_16: -4151080452798779338
+      firenecky_17: -501566238170293539
+      firenecky_18: -2435179615197775536
+      firenecky_19: 2799571563555045714
+      firenecky_2: 6632128222912540091
+      firenecky_20: -2974131646245059097
+      firenecky_21: 6222121263752779988
+      firenecky_22: 2806909418340727423
+      firenecky_23: 6114669361524773337
+      firenecky_24: -6978145652045586653
+      firenecky_25: 1276863972584581749
+      firenecky_26: -4584096078463656258
+      firenecky_27: 1511385466476878638
+      firenecky_28: -4990231042836506195
+      firenecky_29: 8066312799288763097
+      firenecky_3: -5649093357474422389
+      firenecky_30: -8665125449334971071
+      firenecky_31: 8406912700238261075
+      firenecky_32: 4124776620121287349
+      firenecky_33: 6015109084131977261
+      firenecky_34: 5345929079068556911
+      firenecky_35: -893502590995258456
+      firenecky_36: -6418607750412536869
+      firenecky_37: 7628909918271952067
+      firenecky_38: 7784748624731590092
+      firenecky_39: 1501060896995786997
+      firenecky_4: 4859623190108635799
+      firenecky_40: -6867956680710610808
+      firenecky_41: 696731956409551026
+      firenecky_42: 8043607150888684826
+      firenecky_43: 6183542394356378751
+      firenecky_44: 7153843462030177456
+      firenecky_45: -6571602291507540229
+      firenecky_46: -8254171412873291022
+      firenecky_47: -5655015997401788407
+      firenecky_48: 2840301963168896329
+      firenecky_49: 2847691277722365765
+      firenecky_5: -8177992621385643620
+      firenecky_50: 7419091922094419362
+      firenecky_51: 9160666925232923826
+      firenecky_52: 5516500353336693156
+      firenecky_53: -3866703268074781153
+      firenecky_54: 4681015363131017336
+      firenecky_55: 2602660526315325390
+      firenecky_56: 8027607653903713672
+      firenecky_57: -2859716830314778351
+      firenecky_58: -753009704154797182
+      firenecky_59: -2530743700298714734
+      firenecky_6: -4070339931211095300
+      firenecky_60: -2231846009481269964
+      firenecky_61: -7553279024325384709
+      firenecky_62: 465656896119481148
+      firenecky_63: -6306571599245079637
+      firenecky_7: -774211948210813058
+      firenecky_8: 1749571059280354674
+      firenecky_9: 8082428405586370092
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class EnemigoComun : MonoBehaviour
@@ -10,10 +11,19 @@ public class EnemigoComun : MonoBehaviour
         VaivenYFloteCamara      // Enemigo 4: vaivén adelante/atrás + flote arriba/abajo
     }
 
-    [Header("Estadísticas del enemigo")]
+    [Header("Estadísticas y vida por tipo de enemigo")]
+    [SerializeField] private bool asignarVidaSegunTipo = true;
+    [SerializeField] private int vidaEnemigo1Recto = 5;
+    [SerializeField] private int vidaEnemigo2Lento = 3;
+    [SerializeField] private int vidaEnemigo3Rapido = 5;
+    [SerializeField] private int vidaEnemigo4Vaiven = 2;
     [SerializeField] private int vidaMaxima = 3;
     [SerializeField] private float velocidadIzquierda = 0.8f;
     [SerializeField] private int danoAlJugador = 1;
+
+    [Header("Feedback al recibir golpe")]
+    [SerializeField] private float duracionFlashGolpe = 0.08f;
+    [SerializeField] private Color colorFlashGolpe = new Color(1f, 0.45f, 0.45f, 1f);
 
     [Header("Control de cantidad en pantalla")]
     [SerializeField] private int maxEnemigosActivosEnPantalla = 4;
@@ -37,6 +47,9 @@ public class EnemigoComun : MonoBehaviour
     private float posicionYInicial;
     private float desplazamientoX;
     private Transform camara;
+    private SpriteRenderer spriteRenderer;
+    private Color colorOriginal;
+    private Coroutine rutinaFlash;
 
     void Start()
     {
@@ -47,8 +60,20 @@ public class EnemigoComun : MonoBehaviour
             return;
         }
 
-        vidaActual = vidaMaxima;
+        if (asignarVidaSegunTipo)
+        {
+            vidaMaxima = ObtenerVidaPorTipo(tipoMovimiento);
+        }
+
+        vidaActual = Mathf.Max(2, vidaMaxima);
+        vidaMaxima = vidaActual;
         posicionYInicial = transform.position.y;
+
+        spriteRenderer = GetComponent<SpriteRenderer>();
+        if (spriteRenderer != null)
+        {
+            colorOriginal = spriteRenderer.color;
+        }
 
         if (Camera.main != null)
         {
@@ -81,6 +106,20 @@ public class EnemigoComun : MonoBehaviour
         {
             desplazamientoX = transform.position.x;
         }
+    }
+
+    private int ObtenerVidaPorTipo(TipoMovimiento tipo)
+    {
+        int vidaElegida = tipo switch
+        {
+            TipoMovimiento.LineaRectaCamara => vidaEnemigo1Recto,
+            TipoMovimiento.SubirBajarLento => vidaEnemigo2Lento,
+            TipoMovimiento.SubirBajarRapido => vidaEnemigo3Rapido,
+            TipoMovimiento.VaivenYFloteCamara => vidaEnemigo4Vaiven,
+            _ => vidaMaxima
+        };
+
+        return Mathf.Max(2, vidaElegida);
     }
 
     void Update()
@@ -123,11 +162,35 @@ public class EnemigoComun : MonoBehaviour
 
     public void RecibirDano(int cantidad)
     {
+        if (vidaActual <= 0 || cantidad <= 0) return;
+
         vidaActual -= cantidad;
         if (vidaActual <= 0)
         {
+            vidaActual = 0;
             Destroy(gameObject);
+            return;
         }
+
+        if (spriteRenderer != null)
+        {
+            if (rutinaFlash != null)
+            {
+                StopCoroutine(rutinaFlash);
+            }
+            rutinaFlash = StartCoroutine(FlashGolpe());
+        }
+    }
+
+    private IEnumerator FlashGolpe()
+    {
+        spriteRenderer.color = colorFlashGolpe;
+        yield return new WaitForSeconds(duracionFlashGolpe);
+        if (spriteRenderer != null)
+        {
+            spriteRenderer.color = colorOriginal;
+        }
+        rutinaFlash = null;
     }
 
     private void OnTriggerEnter2D(Collider2D other)
