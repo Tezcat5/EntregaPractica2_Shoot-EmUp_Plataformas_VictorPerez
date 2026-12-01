@@ -251,6 +251,87 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 34391205}
   m_CullTransparentMesh: 1
+--- !u!1 &96154920
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 96154922}
+  - component: {fileID: 96154921}
+  m_Layer: 0
+  m_Name: GestorAudio
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &96154921
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 96154920}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8adc0c56c1d6af4184f69868355d746, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GestorAudio
+  fuenteMusica: {fileID: 0}
+  fuenteSFX: {fileID: 0}
+  musicasEscenas:
+  - nombreEscena: MenuPrincipal
+    musica: {fileID: 8300000, guid: dba6eb764cc3eab49ae5e423bbefa63b, type: 3}
+    volumen: 1
+  - nombreEscena: MenuSeleccion
+    musica: {fileID: 8300000, guid: 1835a716f1bdddf4fb62943cd7881488, type: 3}
+    volumen: 1
+  - nombreEscena: PrologoHistoria
+    musica: {fileID: 8300000, guid: c65c91666dac5ff49a2bef2ace6c4f41, type: 3}
+    volumen: 1
+  - nombreEscena: FaseEspacial1
+    musica: {fileID: 8300000, guid: d77ee2c5d7abb394d9e14525bdb5e7cc, type: 3}
+    volumen: 1
+  - nombreEscena: FaseEspacial2
+    musica: {fileID: 8300000, guid: f51f5ccf2dd6ba34ebdd515f829ae90d, type: 3}
+    volumen: 1
+  - nombreEscena: FasePlataformas1
+    musica: {fileID: 8300000, guid: 49f5d70074b8f524190aef0f44b07288, type: 3}
+    volumen: 1
+  - nombreEscena: FaseIntermedia
+    musica: {fileID: 8300000, guid: e5847b284f122304599d1f394555e1a6, type: 3}
+    volumen: 1
+  - nombreEscena: FasePlataformas2
+    musica: {fileID: 8300000, guid: 67b229ebaeee0384787c54d3ad857487, type: 3}
+    volumen: 1
+  catalogoSFX:
+  - nombre: diddy-kong1
+    clip: {fileID: 8300000, guid: bce5ac18ebe12794aa9583e3e98fc473, type: 3}
+    volumen: 0.5
+  - nombre: Bomba_0
+    clip: {fileID: 8300000, guid: 4aadf37aeddacd445bde506a3e09cd11, type: 3}
+    volumen: 0.5
+  - nombre: bolafuego1
+    clip: {fileID: 8300000, guid: df07cb2b099355f47918815e95846ed5, type: 3}
+    volumen: 0.5
+--- !u!4 &96154922
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 96154920}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 786.7306, y: 454.08514, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &106915188
 GameObject:
   m_ObjectHideFlags: 0
@@ -1186,6 +1267,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3100980694990778907, guid: 26541497e8a880b4faa6c20b0539639e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1594205701}
+    - targetCorrespondingSourceObject: {fileID: 3100980694990778907, guid: 26541497e8a880b4faa6c20b0539639e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1594205711}
   m_SourcePrefab: {fileID: 100100000, guid: 26541497e8a880b4faa6c20b0539639e, type: 3}
 --- !u!1 &484857915
 GameObject:
@@ -1549,13 +1633,35 @@ MonoBehaviour:
   flotarSuave: 1
   amplitudFlote: 1.43
   frecuenciaFlote: -0.52
-  spriteRenderer: {fileID: 0}
+  spriteRenderer: {fileID: 570199904}
   invertirFlipX: 0
 --- !u!4 &570199900 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7925864426753191355, guid: d0a5f47220aeb5b41a8c13fda9e8b279, type: 3}
   m_PrefabInstance: {fileID: 810964529}
   m_PrefabAsset: {fileID: 0}
+--- !u!212 &570199904 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 3589469404518065888, guid: d0a5f47220aeb5b41a8c13fda9e8b279, type: 3}
+  m_PrefabInstance: {fileID: 810964529}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &570199905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 570199894}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d1112703c863664bbb630981c66a05d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VidaEnemigoPlataformas
+  vidaMaxima: 1
+  efectoMuerte: {fileID: 0}
+  spriteRenderer: {fileID: 570199904}
+  colorFlashRojo: {r: 1, g: 0.22, b: 0.22, a: 1}
+  duracionFlash: 0.12
 --- !u!1001 &604456308
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1892,13 +1998,35 @@ MonoBehaviour:
   flotarSuave: 1
   amplitudFlote: 1
   frecuenciaFlote: 3
-  spriteRenderer: {fileID: 0}
+  spriteRenderer: {fileID: 738983017}
   invertirFlipX: 0
 --- !u!4 &738983013 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6162593721084128861, guid: de153b108840fcd42b9bf16ca949a677, type: 3}
   m_PrefabInstance: {fileID: 1430288355}
   m_PrefabAsset: {fileID: 0}
+--- !u!212 &738983017 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 2845057236367697812, guid: de153b108840fcd42b9bf16ca949a677, type: 3}
+  m_PrefabInstance: {fileID: 1430288355}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &738983018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 738983007}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d1112703c863664bbb630981c66a05d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VidaEnemigoPlataformas
+  vidaMaxima: 2
+  efectoMuerte: {fileID: 0}
+  spriteRenderer: {fileID: 738983017}
+  colorFlashRojo: {r: 1, g: 0.22, b: 0.22, a: 1}
+  duracionFlash: 0.12
 --- !u!1001 &741452765
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2081,84 +2209,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
---- !u!1 &773059837
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 773059839}
-  - component: {fileID: 773059838}
-  m_Layer: 0
-  m_Name: GestorAudio
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &773059838
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 773059837}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c8adc0c56c1d6af4184f69868355d746, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GestorAudio
-  fuenteMusica: {fileID: 0}
-  fuenteSFX: {fileID: 0}
-  musicasEscenas:
-  - nombreEscena: MenuPrincipal
-    musica: {fileID: 8300000, guid: dba6eb764cc3eab49ae5e423bbefa63b, type: 3}
-    volumen: 1
-  - nombreEscena: MenuSeleccion
-    musica: {fileID: 8300000, guid: 1835a716f1bdddf4fb62943cd7881488, type: 3}
-    volumen: 1
-  - nombreEscena: PrologoHistoria
-    musica: {fileID: 8300000, guid: c65c91666dac5ff49a2bef2ace6c4f41, type: 3}
-    volumen: 1
-  - nombreEscena: FaseEspacial1
-    musica: {fileID: 8300000, guid: d77ee2c5d7abb394d9e14525bdb5e7cc, type: 3}
-    volumen: 1
-  - nombreEscena: FaseEspacial2
-    musica: {fileID: 8300000, guid: f51f5ccf2dd6ba34ebdd515f829ae90d, type: 3}
-    volumen: 1
-  - nombreEscena: FasePlataformas1
-    musica: {fileID: 8300000, guid: 49f5d70074b8f524190aef0f44b07288, type: 3}
-    volumen: 1
-  - nombreEscena: FaseIntermedia
-    musica: {fileID: 8300000, guid: e5847b284f122304599d1f394555e1a6, type: 3}
-    volumen: 1
-  catalogoSFX:
-  - nombre: diddy-kong1
-    clip: {fileID: 8300000, guid: bce5ac18ebe12794aa9583e3e98fc473, type: 3}
-    volumen: 0.5
-  - nombre: Bomba_0
-    clip: {fileID: 8300000, guid: 4aadf37aeddacd445bde506a3e09cd11, type: 3}
-    volumen: 0.5
-  - nombre: bolafuego1
-    clip: {fileID: 8300000, guid: df07cb2b099355f47918815e95846ed5, type: 3}
-    volumen: 0.5
---- !u!4 &773059839
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 773059837}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 786.7306, y: 454.08514, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &781178072
 GameObject:
   m_ObjectHideFlags: 0
@@ -2378,6 +2428,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7301841040193570845, guid: d0a5f47220aeb5b41a8c13fda9e8b279, type: 3}
       insertIndex: -1
       addedObject: {fileID: 570199895}
+    - targetCorrespondingSourceObject: {fileID: 7301841040193570845, guid: d0a5f47220aeb5b41a8c13fda9e8b279, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 570199905}
   m_SourcePrefab: {fileID: 100100000, guid: d0a5f47220aeb5b41a8c13fda9e8b279, type: 3}
 --- !u!1001 &843281075
 PrefabInstance:
@@ -2959,6 +3012,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2999639453615555386, guid: b5e81bdfbce58304cba28160425e5717, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1116657015}
+    - targetCorrespondingSourceObject: {fileID: 2999639453615555386, guid: b5e81bdfbce58304cba28160425e5717, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1116657025}
   m_SourcePrefab: {fileID: 100100000, guid: b5e81bdfbce58304cba28160425e5717, type: 3}
 --- !u!1001 &1031999751
 PrefabInstance:
@@ -3129,13 +3185,35 @@ MonoBehaviour:
   flotarSuave: 1
   amplitudFlote: 0.67
   frecuenciaFlote: 0.45
-  spriteRenderer: {fileID: 0}
+  spriteRenderer: {fileID: 1116657024}
   invertirFlipX: 0
 --- !u!4 &1116657020 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6172005845330266976, guid: b5e81bdfbce58304cba28160425e5717, type: 3}
   m_PrefabInstance: {fileID: 1027333600}
   m_PrefabAsset: {fileID: 0}
+--- !u!212 &1116657024 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 3847628093398174104, guid: b5e81bdfbce58304cba28160425e5717, type: 3}
+  m_PrefabInstance: {fileID: 1027333600}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1116657025
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1116657014}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d1112703c863664bbb630981c66a05d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VidaEnemigoPlataformas
+  vidaMaxima: 3
+  efectoMuerte: {fileID: 0}
+  spriteRenderer: {fileID: 1116657024}
+  colorFlashRojo: {r: 1, g: 0.22, b: 0.22, a: 1}
+  duracionFlash: 0.12
 --- !u!1 &1120405492
 GameObject:
   m_ObjectHideFlags: 0
@@ -3438,7 +3516,7 @@ MonoBehaviour:
     m_Bits: 64
   chequeoSuelo: {fileID: 1958067178}
   radioChequeoSuelo: 0.06
-  radioDeteccionAgarre: 2
+  radioDeteccionAgarre: 1.3
   capaAgarre:
     serializedVersion: 2
     m_Bits: 8
@@ -3459,7 +3537,7 @@ MonoBehaviour:
   tagEnemigo: Enemigo
   danoAEnemigo: 1
   "rebotePisot\xF3n": 11
-  margenAlturaCabeza: 0.05
+  margenAlturaCabeza: 0.45
   destruirSiNoTieneVida: 1
   vidasMaximas: 3
   danoRecibidoPorGolpe: 1
@@ -3477,7 +3555,7 @@ MonoBehaviour:
   panelMenuDecisiones: {fileID: 1120405492}
   ocultarPerdidoAlMostrarDecisiones: 1
   pausarAlMostrarPanel: 1
-  spriteJugador: {fileID: 0}
+  spriteJugador: {fileID: 1238171203}
   colorFlashDanoDK: {r: 1, g: 0.25, b: 0.25, a: 1}
   duracionFlashDanoDK: 0.14
   animadorDK: {fileID: 1238171208}
@@ -4136,6 +4214,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2343532654853886425, guid: de153b108840fcd42b9bf16ca949a677, type: 3}
       insertIndex: -1
       addedObject: {fileID: 738983008}
+    - targetCorrespondingSourceObject: {fileID: 2343532654853886425, guid: de153b108840fcd42b9bf16ca949a677, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 738983018}
   m_SourcePrefab: {fileID: 100100000, guid: de153b108840fcd42b9bf16ca949a677, type: 3}
 --- !u!1 &1440201606
 GameObject:
@@ -4843,13 +4924,35 @@ MonoBehaviour:
   flotarSuave: 1
   amplitudFlote: 1
   frecuenciaFlote: 3
-  spriteRenderer: {fileID: 0}
+  spriteRenderer: {fileID: 1594205710}
   invertirFlipX: 0
 --- !u!4 &1594205706 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7140919250846932291, guid: 26541497e8a880b4faa6c20b0539639e, type: 3}
   m_PrefabInstance: {fileID: 480768385}
   m_PrefabAsset: {fileID: 0}
+--- !u!212 &1594205710 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 1743467765700622213, guid: 26541497e8a880b4faa6c20b0539639e, type: 3}
+  m_PrefabInstance: {fileID: 480768385}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1594205711
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1594205700}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d1112703c863664bbb630981c66a05d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VidaEnemigoPlataformas
+  vidaMaxima: 2
+  efectoMuerte: {fileID: 0}
+  spriteRenderer: {fileID: 1594205710}
+  colorFlashRojo: {r: 1, g: 0.22, b: 0.22, a: 1}
+  duracionFlash: 0.12
 --- !u!1 &1595581604
 GameObject:
   m_ObjectHideFlags: 0
@@ -8449,7 +8552,7 @@ SceneRoots:
   - {fileID: 1238171204}
   - {fileID: 1393206712}
   - {fileID: 894986837}
-  - {fileID: 773059839}
+  - {fileID: 96154922}
   - {fileID: 1145181075}
   - {fileID: 2098637810}
   - {fileID: 1423149254}

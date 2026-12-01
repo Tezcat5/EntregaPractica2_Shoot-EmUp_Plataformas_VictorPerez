@@ -44,6 +44,7 @@ public class ControlNaveShootEmUp : MonoBehaviour
     public int VidasActuales => vidasActuales;
     public int VidasMaximas => vidasMaximas;
     public bool EstaMuerta => estaMuerta;
+    public bool PuedeDisparar => !estaMuerta && !controlBloqueado;
     public bool ControlBloqueado
     {
         get => controlBloqueado;
@@ -195,6 +196,9 @@ public class ControlNaveShootEmUp : MonoBehaviour
     private void ExplotarYGameOver()
     {
         estaMuerta = true;
+        controlBloqueado = true;
+
+        DesactivarComponentesDeDisparo();
 
         if (rutinaFlashDano != null)
         {
@@ -227,6 +231,22 @@ public class ControlNaveShootEmUp : MonoBehaviour
         else if (panelGameOverRespaldo != null)
         {
             panelGameOverRespaldo.SetActive(true);
+        }
+    }
+
+    private void DesactivarComponentesDeDisparo()
+    {
+        MonoBehaviour[] scripts = GetComponentsInChildren<MonoBehaviour>(true);
+        for (int i = 0; i < scripts.Length; i++)
+        {
+            MonoBehaviour s = scripts[i];
+            if (s == null || s == this) continue;
+
+            string nombreTipo = s.GetType().Name.ToLowerInvariant();
+            if (nombreTipo.Contains("disparo") || nombreTipo.Contains("arma") || nombreTipo.Contains("tiro") || nombreTipo.Contains("shoot"))
+            {
+                s.enabled = false;
+            }
         }
     }
 

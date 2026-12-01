@@ -19,7 +19,7 @@ public class JefeKremlingPlataformas : MonoBehaviour
     [SerializeField] private GameObject panelHasGanado;
     [SerializeField] private GameObject efectoMuerte;
 
-    [Header("Espacio Cerrado (Ronda Izquierda / Derecha)")]
+    [Header("Espacio Cerrado (Solo Izquierda <-> Derecha)")]
     [SerializeField] private bool usarLimitesManuales = true;
     [SerializeField] private float limiteIzquierdoX = -6f;
     [SerializeField] private float limiteDerechoX = 18f;
@@ -30,15 +30,16 @@ public class JefeKremlingPlataformas : MonoBehaviour
 
     [Header("Ataque 1: Acelerón Hacia Delante")]
     [SerializeField] private float intervaloEntreAtaques = 3.0f;
-    [SerializeField] private float tiempoPreparacionAceleron = 0.4f;
-    [SerializeField] private float velocidadAceleron = 9.5f;
-    [SerializeField] private float duracionAceleron = 0.9f;
+    [SerializeField] private float tiempoPreparacionAceleron = 0.35f;
+    [SerializeField] private float velocidadAceleron = 9.0f;
+    [SerializeField] private float duracionAceleron = 0.85f;
 
-    [Header("Ataque 2: Se Convierte en Bola y Rebota ~5 Seg")]
+    [Header("Ataque 2: Se Convierte en Bola y Salta Arriba/Abajo ~5 Seg")]
     [SerializeField] private float duracionModoBola = 5.0f;
-    [SerializeField] private float velocidadHorizontalBola = 4.2f;
-    [SerializeField] private float fuerzaReboteVerticalBola = 6.5f;
-    [SerializeField] private float gravedadBola = 1.6f;
+    [SerializeField] private float velocidadHorizontalBola = 4.0f;
+    [SerializeField] private float fuerzaSaltoBolaArriba = 7.5f;
+    [SerializeField] private float gravedadBola = 1.8f;
+    [SerializeField] private float intervaloSaltoForzadoBola = 1.15f;
     [SerializeField] private Sprite spriteBolaOpcional;
     [SerializeField] private Vector3 escalaBola = new Vector3(0.85f, 0.85f, 1f);
     [SerializeField] private bool rotarEnModoBola = false;
@@ -47,8 +48,11 @@ public class JefeKremlingPlataformas : MonoBehaviour
     [Header("Cansancio Quieto Tras el Ataque de Bola")]
     [SerializeField] private float duracionCansadoTrasBola = 1.6f;
 
-    [Header("Daño al Jugador si Toca")]
-    [SerializeField] private float cooldownDanoJugador = 0.8f;
+    [Header("Pisotón y Daño al Jugador")]
+    [SerializeField] private float reboteJugadorAlPisar = 11.5f;
+    [SerializeField] private float margenPisotón = 1.1f;
+    [SerializeField] private float proteccionTrasPisotón = 0.65f;
+    [SerializeField] private float cooldownDanoJugador = 0.9f;
 
     [Header("Visual, Giro y Flash Rojo")]
     [SerializeField] private SpriteRenderer spriteRenderer;
@@ -64,6 +68,7 @@ public class JefeKremlingPlataformas : MonoBehaviour
     [SerializeField] private string clipBola = "bolacroco";
 
     private Rigidbody2D rb;
+    private Collider2D colJefe;
     private float gravedadOriginal;
     private Vector3 escalaOriginal;
     private Sprite spriteOriginal;
@@ -74,8 +79,10 @@ public class JefeKremlingPlataformas : MonoBehaviour
     private float temporizadorAceleron;
     private float temporizadorPreparacion;
     private float temporizadorBola;
+    private float temporizadorSaltoBola;
     private float temporizadorCansancio;
     private float ultimoDanoJugador = -999f;
+    private float ultimoPisotón = -999f;
     private bool alternarAtaqueBola;
     private string animActual = "";
 
@@ -83,10 +90,14 @@ public class JefeKremlingPlataformas : MonoBehaviour
     private Coroutine rutinaFlash;
     private Coroutine rutinaCicloAtaque;
 
+    public float TiempoUltimoPisotón => ultimoPisotón;
+    public float ProteccionTrasPisotón => proteccionTrasPisotón;
+
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         rb.freezeRotation = true;
+        colJefe = GetComponent<Collider2D>();
         gravedadOriginal = rb.gravityScale > 0f ? rb.gravityScale : 2.5f;
         rb.gravityScale = gravedadOriginal;
 
@@ -134,7 +145,7 @@ public class JefeKremlingPlataformas : MonoBehaviour
         }
     }
 
-    void Update()
+    void FixedUpdate()
     {
         if (estadoActual == EstadoJefe.Muerto)
         {
@@ -146,10 +157,10 @@ public class JefeKremlingPlataformas : MonoBehaviour
 
         if (estadoActual == EstadoJefe.Rondando)
         {
-            MoverHorizontal(velocidadRonda);
+            AplicarMovimientoHorizontalFisico(velocidadRonda, true);
             ReproducirAnimacion(clipAndar);
 
-            temporizadorAtaque -= Time.deltaTime;
+            temporizadorAtaque -= Time.fixedDeltaTime;
             if (temporizadorAtaque <= 0f)
             {
                 temporizadorAtaque = intervaloEntreAtaques;
@@ -163,14 +174,14 @@ public class JefeKremlingPlataformas : MonoBehaviour
         {
             if (temporizadorPreparacion > 0f)
             {
-                temporizadorPreparacion -= Time.deltaTime;
+                temporizadorPreparacion -= Time.fixedDeltaTime;
                 rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
                 ReproducirAnimacion(clipLanzarse);
             }
             else
             {
-                temporizadorAceleron -= Time.deltaTime;
-                MoverHorizontal(velocidadAceleron);
+                temporizadorAceleron -= Time.fixedDeltaTime;
+                AplicarMovimientoHorizontalFisico(velocidadAceleron, false);
                 ReproducirAnimacion(clipLanzarse);
 
                 if (temporizadorAceleron <= 0f)
@@ -182,19 +193,26 @@ public class JefeKremlingPlataformas : MonoBehaviour
         }
         else if (estadoActual == EstadoJefe.BolaRebotando)
         {
-            temporizadorBola -= Time.deltaTime;
+            temporizadorBola -= Time.fixedDeltaTime;
             if (temporizadorBola <= 0f)
             {
                 EntrarEnCansancioTrasBola();
                 return;
             }
 
-            MoverHorizontalEnBola();
+            AplicarMovimientoHorizontalFisico(velocidadHorizontalBola, false);
             ReproducirAnimacion(clipBola);
+
+            temporizadorSaltoBola -= Time.fixedDeltaTime;
+            if (temporizadorSaltoBola <= 0f)
+            {
+                temporizadorSaltoBola = Mathf.Max(0.35f, intervaloSaltoForzadoBola);
+                rb.linearVelocity = new Vector2(direccionActual * velocidadHorizontalBola, fuerzaSaltoBolaArriba);
+            }
 
             if (rotarEnModoBola && spriteRenderer != null)
             {
-                float sentidoGiro = -direccionActual * velocidadRotacionBola * Time.deltaTime;
+                float sentidoGiro = -direccionActual * velocidadRotacionBola * Time.fixedDeltaTime;
                 spriteRenderer.transform.Rotate(0f, 0f, sentidoGiro);
             }
         }
@@ -203,7 +221,7 @@ public class JefeKremlingPlataformas : MonoBehaviour
             rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
             ReproducirAnimacion(clipIdle);
 
-            temporizadorCansancio -= Time.deltaTime;
+            temporizadorCansancio -= Time.fixedDeltaTime;
             if (temporizadorCansancio <= 0f)
             {
                 estadoActual = EstadoJefe.Rondando;
@@ -212,44 +230,26 @@ public class JefeKremlingPlataformas : MonoBehaviour
         }
     }
 
-    private void MoverHorizontal(float velocidad)
+    private void AplicarMovimientoHorizontalFisico(float velocidad, bool actualizarFlip)
     {
-        float nuevaX = transform.position.x + direccionActual * velocidad * Time.deltaTime;
+        float x = rb.position.x;
 
-        if (nuevaX >= limiteDerechoX)
+        if (x >= limiteDerechoX)
         {
-            nuevaX = limiteDerechoX;
+            x = limiteDerechoX;
             direccionActual = -1;
-            AplicarFlip();
+            if (actualizarFlip) AplicarFlip();
         }
-        else if (nuevaX <= limiteIzquierdoX)
+        else if (x <= limiteIzquierdoX)
         {
-            nuevaX = limiteIzquierdoX;
+            x = limiteIzquierdoX;
             direccionActual = 1;
-            AplicarFlip();
+            if (actualizarFlip) AplicarFlip();
         }
 
-        transform.position = new Vector3(nuevaX, transform.position.y, transform.position.z);
+        float siguienteX = Mathf.Clamp(x + direccionActual * velocidad * Time.fixedDeltaTime, limiteIzquierdoX, limiteDerechoX);
+        rb.MovePosition(new Vector2(siguienteX, rb.position.y));
         rb.linearVelocity = new Vector2(direccionActual * velocidad, rb.linearVelocity.y);
-    }
-
-    private void MoverHorizontalEnBola()
-    {
-        float nuevaX = transform.position.x + direccionActual * velocidadHorizontalBola * Time.deltaTime;
-
-        if (nuevaX >= limiteDerechoX)
-        {
-            nuevaX = limiteDerechoX;
-            direccionActual = -1;
-        }
-        else if (nuevaX <= limiteIzquierdoX)
-        {
-            nuevaX = limiteIzquierdoX;
-            direccionActual = 1;
-        }
-
-        transform.position = new Vector3(nuevaX, transform.position.y, transform.position.z);
-        rb.linearVelocity = new Vector2(direccionActual * velocidadHorizontalBola, rb.linearVelocity.y);
     }
 
     private IEnumerator EjecutarSiguienteAtaque()
@@ -271,6 +271,7 @@ public class JefeKremlingPlataformas : MonoBehaviour
     {
         estadoActual = EstadoJefe.BolaRebotando;
         temporizadorBola = duracionModoBola;
+        temporizadorSaltoBola = Mathf.Max(0.35f, intervaloSaltoForzadoBola);
 
         if (animador != null && !animador.enabled)
             animador.enabled = true;
@@ -280,7 +281,7 @@ public class JefeKremlingPlataformas : MonoBehaviour
 
         transform.localScale = escalaBola;
         rb.gravityScale = gravedadBola;
-        rb.linearVelocity = new Vector2(direccionActual * velocidadHorizontalBola, fuerzaReboteVerticalBola);
+        rb.linearVelocity = new Vector2(direccionActual * velocidadHorizontalBola, fuerzaSaltoBolaArriba);
 
         animActual = "";
         ReproducirAnimacion(clipBola);
@@ -322,7 +323,11 @@ public class JefeKremlingPlataformas : MonoBehaviour
         ControladorJugadorPlataformas dk = collision.gameObject.GetComponentInParent<ControladorJugadorPlataformas>();
         if (dk != null && !dk.EstaMuerto)
         {
-            if (Time.time - ultimoDanoJugador >= cooldownDanoJugador)
+            if (EsPisotónEnCabeza(dk))
+            {
+                EjecutarPisotónSobreJefe(dk);
+            }
+            else if (Time.time - ultimoPisotón > proteccionTrasPisotón && Time.time - ultimoDanoJugador >= cooldownDanoJugador)
             {
                 ultimoDanoJugador = Time.time;
                 dk.RecibirDanoDeEnemigo(transform);
@@ -333,15 +338,27 @@ public class JefeKremlingPlataformas : MonoBehaviour
         if (estadoActual == EstadoJefe.BolaRebotando && collision.contactCount > 0)
         {
             Vector2 normal = collision.GetContact(0).normal;
-            if (normal.y > 0.45f)
+            if (normal.y > 0.35f)
             {
-                rb.linearVelocity = new Vector2(direccionActual * velocidadHorizontalBola, fuerzaReboteVerticalBola);
+                temporizadorSaltoBola = Mathf.Max(0.35f, intervaloSaltoForzadoBola);
+                rb.linearVelocity = new Vector2(direccionActual * velocidadHorizontalBola, fuerzaSaltoBolaArriba);
             }
-            else if (Mathf.Abs(normal.x) > 0.45f)
+            else if (Mathf.Abs(normal.x) > 0.35f)
             {
                 direccionActual = normal.x > 0f ? 1 : -1;
                 rb.linearVelocity = new Vector2(direccionActual * velocidadHorizontalBola, rb.linearVelocity.y);
             }
+        }
+    }
+
+    private void OnCollisionStay2D(Collision2D collision)
+    {
+        if (estadoActual == EstadoJefe.Muerto || collision == null || collision.gameObject == null) return;
+
+        ControladorJugadorPlataformas dk = collision.gameObject.GetComponentInParent<ControladorJugadorPlataformas>();
+        if (dk != null && !dk.EstaMuerto && EsPisotónEnCabeza(dk))
+        {
+            EjecutarPisotónSobreJefe(dk);
         }
     }
 
@@ -352,12 +369,49 @@ public class JefeKremlingPlataformas : MonoBehaviour
         ControladorJugadorPlataformas dk = other.GetComponentInParent<ControladorJugadorPlataformas>();
         if (dk != null && !dk.EstaMuerto)
         {
-            if (Time.time - ultimoDanoJugador >= cooldownDanoJugador)
+            if (EsPisotónEnCabeza(dk))
+            {
+                EjecutarPisotónSobreJefe(dk);
+            }
+            else if (Time.time - ultimoPisotón > proteccionTrasPisotón && Time.time - ultimoDanoJugador >= cooldownDanoJugador)
             {
                 ultimoDanoJugador = Time.time;
                 dk.RecibirDanoDeEnemigo(transform);
             }
         }
+    }
+
+    public bool EsPisotónEnCabeza(ControladorJugadorPlataformas dk)
+    {
+        if (dk == null) return false;
+
+        Rigidbody2D rbDK = dk.GetComponent<Rigidbody2D>();
+        Collider2D colDK = dk.GetComponent<Collider2D>();
+
+        float velYDK = rbDK != null ? rbDK.linearVelocity.y : 0f;
+        float baseDK = colDK != null ? colDK.bounds.min.y : dk.transform.position.y;
+        float centroDK = colDK != null ? colDK.bounds.center.y : dk.transform.position.y;
+
+        float limiteSuperiorJefe = colJefe != null ? colJefe.bounds.max.y : transform.position.y + 0.5f;
+        float centroJefeY = colJefe != null ? colJefe.bounds.center.y : transform.position.y;
+
+        return velYDK <= 5.0f &&
+            ((baseDK + margenPisotón) >= limiteSuperiorJefe ||
+             baseDK >= (centroJefeY - 0.15f) ||
+             centroDK > centroJefeY);
+    }
+
+    private void EjecutarPisotónSobreJefe(ControladorJugadorPlataformas dk)
+    {
+        if (Time.time - ultimoPisotón < 0.35f) return;
+        ultimoPisotón = Time.time;
+        ultimoDanoJugador = Time.time;
+
+        RecibirDano(1);
+
+        Rigidbody2D rbDK = dk.GetComponent<Rigidbody2D>();
+        if (rbDK != null)
+            rbDK.linearVelocity = new Vector2(rbDK.linearVelocity.x, reboteJugadorAlPisar);
     }
 
     public void RecibirDano(int cantidad)

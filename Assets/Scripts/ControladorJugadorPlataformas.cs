@@ -29,12 +29,12 @@ public class ControladorJugadorPlataformas : MonoBehaviour
     [SerializeField] private float tiempoCargaDosManos = 2f;
     [SerializeField] private float velocidadPropulsionCargada = 20f;
 
-    [Header("Pisotón a Enemigos (Línea Superior Collider)")]
+    [Header("Pisotón a Enemigos (Parte Superior / Cabeza)")]
     [SerializeField] private LayerMask capaEnemigos;
     [SerializeField] private string tagEnemigo = "Enemigo";
     [SerializeField] private int danoAEnemigo = 1;
-    [SerializeField] private float rebotePisotón = 10.5f;
-    [SerializeField] private float margenAlturaCabeza = 0.25f;
+    [SerializeField] private float rebotePisotón = 11f;
+    [SerializeField] private float margenAlturaCabeza = 1.0f;
     [SerializeField] private bool destruirSiNoTieneVida = false;
 
     [Header("Vidas y Daño Recibido de Enemigos (3 Vidas HUD)")]
@@ -444,16 +444,18 @@ public class ControladorJugadorPlataformas : MonoBehaviour
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (estaMuerto) return;
-        EvaluarInteraccionEnemigo(collision.gameObject, collision.collider);
+
+        float? puntoContactoY = collision.contactCount > 0 ? collision.GetContact(0).point.y : (float?)null;
+        EvaluarInteraccionEnemigo(collision.gameObject, collision.collider, puntoContactoY);
     }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (estaMuerto) return;
-        EvaluarInteraccionEnemigo(other.gameObject, other);
+        EvaluarInteraccionEnemigo(other.gameObject, other, null);
     }
 
-    private void EvaluarInteraccionEnemigo(GameObject objetoEnemigo, Collider2D colEnemigo)
+    private void EvaluarInteraccionEnemigo(GameObject objetoEnemigo, Collider2D colEnemigo, float? puntoContactoY)
     {
         if (objetoEnemigo == null) return;
 
@@ -469,18 +471,25 @@ public class ControladorJugadorPlataformas : MonoBehaviour
         if (!esEnemigoPorCapa && !esEnemigoPorTag && jefe == null && vidaScript == null)
             return;
 
-        if (Time.time - ultimoTiempoDanoRecibido < cooldownDanoRecibido * 0.5f)
+        if (Time.time - ultimoTiempoDanoRecibido < cooldownDanoRecibido * 0.35f)
             return;
 
         float lineaSuperiorCollider = ObtenerLimiteSuperiorEnemigo(objetoEnemigo, objetivoRaiz, colEnemigo);
-        float baseJugador = colJugador != null
-            ? colJugador.bounds.min.y
-            : (chequeoSuelo != null ? chequeoSuelo.position.y : transform.position.y);
+        float centroEnemigoY = ObtenerCentroEnemigoY(objetoEnemigo, objetivoRaiz, colEnemigo);
+        float baseJugador = ObtenerBaseJugador();
+        float alturaReferencia = puntoContactoY.HasValue
+            ? Mathf.Max(baseJugador, puntoContactoY.Value)
+            : baseJugador;
 
-        bool pisaLineaSuperior = rb.linearVelocity.y <= 0.6f &&
-            (baseJugador + margenAlturaCabeza) >= lineaSuperiorCollider;
+        bool pisaPorArriba = rb.linearVelocity.y <= 3.5f &&
+            ((alturaReferencia + margenAlturaCabeza) >= lineaSuperiorCollider || baseJugador >= centroEnemigoY);
 
-        if (pisaLineaSuperior)
+        if (jefe != null && jefe.EsPisotónEnCabeza(this))
+        {
+            pisaPorArriba = true;
+        }
+
+        if (pisaPorArriba)
         {
             if (jefe != null)
             {
@@ -505,10 +514,36 @@ public class ControladorJugadorPlataformas : MonoBehaviour
             rb.gravityScale = gravedadOriginal;
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, rebotePisotón);
         }
-        else
+        else if (jefe == null)
         {
             RecibirDanoDeEnemigo(objetoEnemigo.transform);
         }
+    }
+
+    private float ObtenerBaseJugador()
+    {
+        if (colJugador != null && colJugador.enabled)
+            return colJugador.bounds.min.y;
+
+        if (chequeoSuelo != null)
+            return chequeoSuelo.position.y;
+
+        return transform.position.y;
+    }
+
+    private float ObtenerCentroEnemigoY(GameObject objetoEnemigo, GameObject objetivoRaiz, Collider2D colEnemigo)
+    {
+        if (colEnemigo != null && colEnemigo.enabled)
+            return colEnemigo.bounds.center.y;
+
+        Collider2D[] cols = objetivoRaiz.GetComponentsInChildren<Collider2D>();
+        for (int i = 0; i < cols.Length; i++)
+        {
+            if (cols[i] != null && cols[i].enabled && !cols[i].isTrigger)
+                return cols[i].bounds.center.y;
+        }
+
+        return objetoEnemigo.transform.position.y;
     }
 
     private float ObtenerLimiteSuperiorEnemigo(GameObject objetoEnemigo, GameObject objetivoRaiz, Collider2D colEnemigo)
@@ -538,6 +573,18 @@ public class ControladorJugadorPlataformas : MonoBehaviour
     public void RecibirDanoDeEnemigo(Transform origenEnemigo)
     {
         if (estaMuerto) return;
+
+        if (origenEnemigo != null)
+        {
+            JefeKremlingPlataformas jefeOrigen = origenEnemigo.GetComponentInParent<JefeKremlingPlataformas>();
+            if (jefeOrigen != null &&
+                (Time.time - jefeOrigen.TiempoUltimoPisotón <= jefeOrigen.ProteccionTrasPisotón ||
+                 jefeOrigen.EsPisotónEnCabeza(this)))
+            {
+                return;
+            }
+        }
+
         if (Time.time - ultimoTiempoDanoRecibido < cooldownDanoRecibido)
             return;
 

@@ -50,6 +50,7 @@ public class ProyectilJugador : MonoBehaviour
     private bool volviendoALaNave;
     private bool yaDetono;
     private bool inhabilitado;
+    private bool diddyRegistrado;
 
     private readonly Dictionary<GameObject, float> ultimoGolpeEnemigo = new Dictionary<GameObject, float>();
 
@@ -72,6 +73,8 @@ public class ProyectilJugador : MonoBehaviour
         float velocidadReboteDiddy = 22f,
         bool volverNave = true)
     {
+        LiberarRegistroDiddySiCorresponde();
+
         tipo = nuevoTipo;
         velocidad = nuevaVelocidad;
         dano = nuevoDano;
@@ -91,6 +94,8 @@ public class ProyectilJugador : MonoBehaviour
         velocidadRebote = velocidadReboteDiddy;
         volverALaNaveAlTerminar = volverNave;
 
+        RegistrarDiddySiCorresponde();
+
         float anguloAleatorio = Random.Range(-35f, 35f) * Mathf.Deg2Rad;
         direccionRebote = new Vector2(Mathf.Cos(anguloAleatorio), Mathf.Sin(anguloAleatorio)).normalized;
         if (Mathf.Abs(direccionRebote.y) < 0.35f)
@@ -99,6 +104,29 @@ public class ProyectilJugador : MonoBehaviour
         }
 
         AplicarFisicasIniciales();
+    }
+
+    private void RegistrarDiddySiCorresponde()
+    {
+        if (tipo == TipoProyectil.DiddyRebotePantalla && disparoOrigen != null && !diddyRegistrado)
+        {
+            disparoOrigen.RegistrarDiddyEnPantalla();
+            diddyRegistrado = true;
+        }
+    }
+
+    private void LiberarRegistroDiddySiCorresponde()
+    {
+        if (diddyRegistrado && disparoOrigen != null)
+        {
+            disparoOrigen.LiberarDiddyDePantalla();
+            diddyRegistrado = false;
+        }
+    }
+
+    void OnDestroy()
+    {
+        LiberarRegistroDiddySiCorresponde();
     }
 
     void Awake()
@@ -115,6 +143,8 @@ public class ProyectilJugador : MonoBehaviour
         if (col == null) col = GetComponent<Collider2D>();
         if (anim == null) anim = GetComponent<Animator>();
         if (camaraRef == null) camaraRef = Camera.main;
+
+        RegistrarDiddySiCorresponde();
 
         if (tipo == TipoProyectil.Recto)
         {
@@ -186,6 +216,7 @@ public class ProyectilJugador : MonoBehaviour
                 }
                 else
                 {
+                    LiberarRegistroDiddySiCorresponde();
                     Destroy(gameObject);
                     return;
                 }
@@ -237,6 +268,7 @@ public class ProyectilJugador : MonoBehaviour
 
         if (transformJugador == null)
         {
+            LiberarRegistroDiddySiCorresponde();
             Destroy(gameObject);
             return;
         }
@@ -249,6 +281,7 @@ public class ProyectilJugador : MonoBehaviour
 
         if (Vector3.Distance(transform.position, transformJugador.position) <= 0.8f)
         {
+            LiberarRegistroDiddySiCorresponde();
             Destroy(gameObject);
         }
     }

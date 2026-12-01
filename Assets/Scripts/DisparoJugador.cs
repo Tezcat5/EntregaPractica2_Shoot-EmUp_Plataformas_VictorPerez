@@ -7,6 +7,7 @@ public class DisparoJugador : MonoBehaviour
     [Header("Referencias")]
     [SerializeField] private Transform puntoDisparo;
     [SerializeField] private Camera camaraPrincipal;
+    [SerializeField] private ControlNaveShootEmUp controlNave;
 
     [Header("Disparo 1: Bolita de fuego (Recto - Espacio)")]
     [SerializeField] private GameObject prefabDisparoLigero;
@@ -45,7 +46,8 @@ public class DisparoJugador : MonoBehaviour
     public float CargaActual { get; private set; }
     public float CargaMaxima => cargaMaxima;
     public float PorcentajeCargaEspecial => cargaMaxima > 0 ? CargaActual / cargaMaxima : 0f;
-    public bool EspecialListo => CargaActual >= cargaMaxima;
+    public bool DiddyActivoEnPantalla => diddyActivosEnPantalla > 0;
+    public bool EspecialListo => CargaActual >= cargaMaxima && !DiddyActivoEnPantalla;
 
     public float TiempoRestanteBomba => Mathf.Max(0f, siguienteDisparoPesado - Time.time);
     public float CadenciaBomba => cadenciaPesado;
@@ -56,6 +58,19 @@ public class DisparoJugador : MonoBehaviour
 
     private float siguienteDisparoLigero;
     private float siguienteDisparoPesado;
+    private int diddyActivosEnPantalla;
+
+    void Awake()
+    {
+        if (controlNave == null)
+        {
+            controlNave = GetComponentInParent<ControlNaveShootEmUp>();
+        }
+        if (controlNave == null)
+        {
+            controlNave = GetComponent<ControlNaveShootEmUp>();
+        }
+    }
 
     void Start()
     {
@@ -63,10 +78,46 @@ public class DisparoJugador : MonoBehaviour
         {
             camaraPrincipal = Camera.main;
         }
+
+        if (controlNave == null)
+        {
+            controlNave = FindFirstObjectByType<ControlNaveShootEmUp>();
+        }
+    }
+
+    public void RegistrarDiddyEnPantalla()
+    {
+        diddyActivosEnPantalla++;
+    }
+
+    public void LiberarDiddyDePantalla()
+    {
+        diddyActivosEnPantalla = Mathf.Max(0, diddyActivosEnPantalla - 1);
+    }
+
+    private bool NaveBloqueadaOMuerta()
+    {
+        if (controlNave == null)
+        {
+            controlNave = GetComponentInParent<ControlNaveShootEmUp>();
+            if (controlNave == null)
+            {
+                controlNave = FindFirstObjectByType<ControlNaveShootEmUp>();
+            }
+        }
+
+        if (controlNave != null && (controlNave.EstaMuerta || controlNave.ControlBloqueado || !controlNave.enabled))
+        {
+            return true;
+        }
+
+        return false;
     }
 
     void Update()
     {
+        if (NaveBloqueadaOMuerta()) return;
+
         // 1. Bolita de fuego (Espacio o Clic Izquierdo)
         if (PulsandoDisparoLigero() && Time.time >= siguienteDisparoLigero)
         {
@@ -99,7 +150,7 @@ public class DisparoJugador : MonoBehaviour
             OnBombaEjecutada?.Invoke();
         }
 
-        // 3. Diddy Kong Especial (Tecla E) - Solo si está cargado al 100%
+        // 3. Diddy Kong Especial (Tecla E) - Solo si está cargado y NO hay ningún Diddy en pantalla
         if (PulsandoAtaqueEspecial() && EspecialListo)
         {
             CargaActual = 0f;
@@ -118,6 +169,7 @@ public class DisparoJugador : MonoBehaviour
 
     public void SumarCargaEspecial(float cantidad)
     {
+        if (NaveBloqueadaOMuerta()) return;
         CargaActual = Mathf.Clamp(CargaActual + cantidad, 0f, cargaMaxima);
     }
 
@@ -130,7 +182,8 @@ public class DisparoJugador : MonoBehaviour
         float cargaAlImpactar,
         string nombreSFX)
     {
-        if (prefab == null) return;
+        if (NaveBloqueadaOMuerta() || prefab == null) return;
+        if (tipo == ProyectilJugador.TipoProyectil.DiddyRebotePantalla && DiddyActivoEnPantalla) return;
 
         if (!string.IsNullOrWhiteSpace(nombreSFX) && GestorAudio.Instancia != null)
         {
