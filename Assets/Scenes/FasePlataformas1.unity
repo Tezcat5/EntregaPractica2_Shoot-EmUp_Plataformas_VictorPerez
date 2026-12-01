@@ -1285,11 +1285,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 156868635713563158, guid: e5ef37ba371cf2d479534c1fe5560822, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.8667399
+      value: 6.24
       objectReference: {fileID: 0}
     - target: {fileID: 156868635713563158, guid: e5ef37ba371cf2d479534c1fe5560822, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 16.8749
+      value: 14.25
       objectReference: {fileID: 0}
     - target: {fileID: 156868635713563158, guid: e5ef37ba371cf2d479534c1fe5560822, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1547,8 +1547,8 @@ MonoBehaviour:
   direccionInicial: 1
   pausaEnExtremos: 0.25
   flotarSuave: 1
-  amplitudFlote: 0.25
-  frecuenciaFlote: 3
+  amplitudFlote: 1.43
+  frecuenciaFlote: -0.52
   spriteRenderer: {fileID: 0}
   invertirFlipX: 0
 --- !u!4 &570199900 stripped
@@ -1890,7 +1890,7 @@ MonoBehaviour:
   direccionInicial: 1
   pausaEnExtremos: 0.25
   flotarSuave: 1
-  amplitudFlote: 0.25
+  amplitudFlote: 1
   frecuenciaFlote: 3
   spriteRenderer: {fileID: 0}
   invertirFlipX: 0
@@ -3127,8 +3127,8 @@ MonoBehaviour:
   direccionInicial: 1
   pausaEnExtremos: 0.25
   flotarSuave: 1
-  amplitudFlote: 0.25
-  frecuenciaFlote: 3
+  amplitudFlote: 0.67
+  frecuenciaFlote: 0.45
   spriteRenderer: {fileID: 0}
   invertirFlipX: 0
 --- !u!4 &1116657020 stripped
@@ -3432,7 +3432,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControladorJugadorPlataformas
   velocidadMovimiento: 5
-  fuerzaSalto: 9
+  fuerzaSalto: 10
   capaSuelo:
     serializedVersion: 2
     m_Bits: 64
@@ -3458,7 +3458,7 @@ MonoBehaviour:
     m_Bits: 0
   tagEnemigo: Enemigo
   danoAEnemigo: 1
-  "rebotePisot\xF3n": 9.5
+  "rebotePisot\xF3n": 11
   margenAlturaCabeza: 0.05
   destruirSiNoTieneVida: 1
   vidasMaximas: 3
@@ -4841,7 +4841,7 @@ MonoBehaviour:
   direccionInicial: 1
   pausaEnExtremos: 0.25
   flotarSuave: 1
-  amplitudFlote: 0.25
+  amplitudFlote: 1
   frecuenciaFlote: 3
   spriteRenderer: {fileID: 0}
   invertirFlipX: 0

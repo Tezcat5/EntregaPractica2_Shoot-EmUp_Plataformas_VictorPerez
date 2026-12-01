@@ -103,6 +103,8 @@ public class ControladorJugadorPlataformas : MonoBehaviour
 
     void Awake()
     {
+        Time.timeScale = 1f;
+
         rb = GetComponent<Rigidbody2D>();
         colJugador = GetComponent<Collider2D>();
         gravedadOriginal = rb.gravityScale > 0f ? rb.gravityScale : 2.5f;
@@ -111,7 +113,7 @@ public class ControladorJugadorPlataformas : MonoBehaviour
         VidasActuales = Mathf.Max(1, vidasMaximas);
 
         if (animadorDK == null)
-            animadorDK = GetComponent<Animator>();
+            animadorDK = GetComponentInChildren<Animator>();
 
         if (spriteJugador == null)
             spriteJugador = GetComponentInChildren<SpriteRenderer>();
@@ -126,7 +128,7 @@ public class ControladorJugadorPlataformas : MonoBehaviour
             panelHasPerdido = BuscarObjetoCanvasPorNombre("hasperdido");
 
         if (panelMenuDecisiones == null)
-            panelMenuDecisiones = BuscarObjetoCanvasPorNombre("menudecisiones");
+            panelMenuDecisiones = BuscarObjetoCanvasPorNombre("menudecision");
     }
 
     void Start()
@@ -145,7 +147,7 @@ public class ControladorJugadorPlataformas : MonoBehaviour
             if (go == null || !go.scene.IsValid()) continue;
 
             string nombre = go.name.ToLowerInvariant();
-            if (nombre.Contains(buscado) && go.GetComponentInParent<Canvas>() != null)
+            if (nombre.Contains(buscado) && go.GetComponentInParent<Canvas>(true) != null)
                 return go;
         }
         return null;
@@ -455,32 +457,36 @@ public class ControladorJugadorPlataformas : MonoBehaviour
     {
         if (objetoEnemigo == null) return;
 
-        bool esEnemigoPorCapa = capaEnemigos.value != 0 && EstaEnCapa(objetoEnemigo, capaEnemigos);
-        bool esEnemigoPorTag = !string.IsNullOrEmpty(tagEnemigo) &&
-            (objetoEnemigo.CompareTag(tagEnemigo) || (objetoEnemigo.transform.root != null && objetoEnemigo.transform.root.CompareTag(tagEnemigo)));
+        GameObject objetivoRaiz = objetoEnemigo.transform.root != null ? objetoEnemigo.transform.root.gameObject : objetoEnemigo;
+        JefeKremlingPlataformas jefe = objetivoRaiz.GetComponentInChildren<JefeKremlingPlataformas>();
+        VidaEnemigoPlataformas vidaScript = objetivoRaiz.GetComponentInChildren<VidaEnemigoPlataformas>();
 
-        if (!esEnemigoPorCapa && !esEnemigoPorTag) return;
+        bool esEnemigoPorCapa = capaEnemigos.value != 0 &&
+            (EstaEnCapa(objetoEnemigo, capaEnemigos) || EstaEnCapa(objetivoRaiz, capaEnemigos));
+        bool esEnemigoPorTag = !string.IsNullOrEmpty(tagEnemigo) &&
+            (objetoEnemigo.CompareTag(tagEnemigo) || objetivoRaiz.CompareTag(tagEnemigo));
+
+        if (!esEnemigoPorCapa && !esEnemigoPorTag && jefe == null && vidaScript == null)
+            return;
 
         if (Time.time - ultimoTiempoDanoRecibido < cooldownDanoRecibido * 0.5f)
             return;
 
-        float lineaSuperiorCollider = colEnemigo != null
-            ? colEnemigo.bounds.max.y
-            : objetoEnemigo.transform.position.y;
-
+        float lineaSuperiorCollider = ObtenerLimiteSuperiorEnemigo(objetoEnemigo, objetivoRaiz, colEnemigo);
         float baseJugador = colJugador != null
             ? colJugador.bounds.min.y
             : (chequeoSuelo != null ? chequeoSuelo.position.y : transform.position.y);
 
-        bool pisaLineaSuperior = rb.linearVelocity.y <= 3.5f &&
+        bool pisaLineaSuperior = rb.linearVelocity.y <= 0.6f &&
             (baseJugador + margenAlturaCabeza) >= lineaSuperiorCollider;
 
         if (pisaLineaSuperior)
         {
-            GameObject objetivoRaiz = objetoEnemigo.transform.root != null ? objetoEnemigo.transform.root.gameObject : objetoEnemigo;
-            VidaEnemigoPlataformas vidaScript = objetivoRaiz.GetComponentInChildren<VidaEnemigoPlataformas>();
-
-            if (vidaScript != null)
+            if (jefe != null)
+            {
+                jefe.RecibirDano(danoAEnemigo);
+            }
+            else if (vidaScript != null)
             {
                 vidaScript.RecibirDano(danoAEnemigo);
             }
@@ -503,6 +509,30 @@ public class ControladorJugadorPlataformas : MonoBehaviour
         {
             RecibirDanoDeEnemigo(objetoEnemigo.transform);
         }
+    }
+
+    private float ObtenerLimiteSuperiorEnemigo(GameObject objetoEnemigo, GameObject objetivoRaiz, Collider2D colEnemigo)
+    {
+        float maxY = float.NegativeInfinity;
+        bool encontrado = false;
+
+        if (colEnemigo != null && colEnemigo.enabled)
+        {
+            maxY = colEnemigo.bounds.max.y;
+            encontrado = true;
+        }
+
+        Collider2D[] cols = objetivoRaiz.GetComponentsInChildren<Collider2D>();
+        for (int i = 0; i < cols.Length; i++)
+        {
+            if (cols[i] != null && cols[i].enabled && !cols[i].isTrigger)
+            {
+                maxY = encontrado ? Mathf.Max(maxY, cols[i].bounds.max.y) : cols[i].bounds.max.y;
+                encontrado = true;
+            }
+        }
+
+        return encontrado ? maxY : objetoEnemigo.transform.position.y;
     }
 
     public void RecibirDanoDeEnemigo(Transform origenEnemigo)
@@ -640,7 +670,7 @@ public class ControladorJugadorPlataformas : MonoBehaviour
             yield return new WaitForSecondsRealtime(esperaEntrePerdidoYDecisiones);
 
         if (panelMenuDecisiones == null)
-            panelMenuDecisiones = BuscarObjetoCanvasPorNombre("menudecisiones");
+            panelMenuDecisiones = BuscarObjetoCanvasPorNombre("menudecision");
 
         if (ocultarPerdidoAlMostrarDecisiones && panelHasPerdido != null)
             panelHasPerdido.SetActive(false);

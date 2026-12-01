@@ -28,6 +28,9 @@ EditorBuildSettings:
     guid: 514850f3169126f478b75420acc70dab
   - enabled: 1
     path: Assets/Scenes/FasePlataformas1.unity
+    guid: 33717b645295f6440b48164f61c6a11f
+  - enabled: 1
+    path: Assets/Scenes/FasePlataformas2.unity
     guid: 870470a0aef1f0541836fd7e40f94705
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}

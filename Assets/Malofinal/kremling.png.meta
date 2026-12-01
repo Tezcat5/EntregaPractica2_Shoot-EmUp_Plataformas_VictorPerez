@@ -1,0 +1,1562 @@
+fileFormatVersion: 2
+guid: 872d1029baa9cdd4a9ddff24e7b27e9a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8765386578206962973
+    second: kremling_0
+  - first:
+      213: -7406443122816598479
+    second: kremling_1
+  - first:
+      213: 3253381182255837746
+    second: kremling_2
+  - first:
+      213: -4360991334621874979
+    second: kremling_3
+  - first:
+      213: 2244198732054492438
+    second: kremling_4
+  - first:
+      213: 5357736413131735267
+    second: kremling_5
+  - first:
+      213: 3824038377651517130
+    second: kremling_6
+  - first:
+      213: -2069792594357690774
+    second: kremling_7
+  - first:
+      213: 3084606757369550262
+    second: kremling_8
+  - first:
+      213: -1593363449576635117
+    second: kremling_9
+  - first:
+      213: -5840826618501500615
+    second: kremling_10
+  - first:
+      213: -1719548695265040923
+    second: kremling_11
+  - first:
+      213: 4149080258933706191
+    second: kremling_12
+  - first:
+      213: 2293397344100131031
+    second: kremling_13
+  - first:
+      213: 8460149663335580863
+    second: kremling_14
+  - first:
+      213: 5789298421935696732
+    second: kremling_15
+  - first:
+      213: -3534455733085033026
+    second: kremling_16
+  - first:
+      213: 2327030473977300030
+    second: kremling_17
+  - first:
+      213: -4001197278377504414
+    second: kremling_18
+  - first:
+      213: -5678651789002589381
+    second: kremling_19
+  - first:
+      213: 8673494363578752856
+    second: kremling_20
+  - first:
+      213: 4115390879215604548
+    second: kremling_21
+  - first:
+      213: -8587241994193824924
+    second: kremling_22
+  - first:
+      213: -3470861406673843511
+    second: kremling_23
+  - first:
+      213: -3018311106875685555
+    second: kremling_24
+  - first:
+      213: -6988977910873822143
+    second: kremling_25
+  - first:
+      213: -7986042942116037396
+    second: kremling_26
+  - first:
+      213: -5570880962437097592
+    second: kremling_27
+  - first:
+      213: -3211097058007184505
+    second: kremling_28
+  - first:
+      213: 731241795299370958
+    second: kremling_29
+  - first:
+      213: 4640284779408713006
+    second: kremling_30
+  - first:
+      213: 4076268575520692651
+    second: kremling_31
+  - first:
+      213: -1452238846629847262
+    second: kremling_32
+  - first:
+      213: 6202193345250050908
+    second: kremling_33
+  - first:
+      213: 7896072407692616600
+    second: kremling_34
+  - first:
+      213: -6156388348709749959
+    second: kremling_35
+  - first:
+      213: -5264963314809939392
+    second: kremling_36
+  - first:
+      213: -8121750416878920169
+    second: kremling_37
+  - first:
+      213: -1280391985784470656
+    second: kremling_38
+  - first:
+      213: 783903846969317351
+    second: kremling_39
+  - first:
+      213: -189098001931206908
+    second: kremling_40
+  - first:
+      213: 8051411043794966717
+    second: kremling_41
+  - first:
+      213: -7495749236084805454
+    second: kremling_42
+  - first:
+      213: -2580314251344277635
+    second: kremling_43
+  - first:
+      213: -4621666686252852771
+    second: kremling_44
+  - first:
+      213: 4452030902866495353
+    second: kremling_45
+  - first:
+      213: 3889442147012621536
+    second: kremling_46
+  - first:
+      213: -1103843173645112552
+    second: kremling_47
+  - first:
+      213: -3998107409180298827
+    second: kremling_48
+  - first:
+      213: 1520513270559708860
+    second: kremling_49
+  - first:
+      213: -8788499420020474980
+    second: kremling_50
+  - first:
+      213: 439759549421955744
+    second: kremling_51
+  - first:
+      213: -5745371000146265739
+    second: kremling_52
+  - first:
+      213: -5194774469032359867
+    second: kremling_53
+  - first:
+      213: 7171750333116137927
+    second: kremling_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 10
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kremling_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 208
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea4ffe19571b5680800000000000000
+      internalID: -8765386578206962973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_1
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 208
+        width: 43
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13eb1678837073990800000000000000
+      internalID: -7406443122816598479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_2
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 208
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232bc47b2f4562d20800000000000000
+      internalID: 3253381182255837746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_3
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 208
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd47e479c75aa73c0800000000000000
+      internalID: -4360991334621874979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_4
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 208
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6157d754bdef42f10800000000000000
+      internalID: 2244198732054492438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_5
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 208
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e084e891e08a5a40800000000000000
+      internalID: 5357736413131735267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_6
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 208
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac63163d4a6b11530800000000000000
+      internalID: 3824038377651517130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_7
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 208
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e53960a9e9643e0800000000000000
+      internalID: -2069792594357690774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_8
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 208
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b518ccb089beca20800000000000000
+      internalID: 3084606757369550262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_9
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 208
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315c4e5726c33e9e0800000000000000
+      internalID: -1593363449576635117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_10
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 208
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9317291f22731fea0800000000000000
+      internalID: -5840826618501500615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_11
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 208
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5adbc729fe228e0800000000000000
+      internalID: -1719548695265040923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_12
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 208
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd4452438e749930800000000000000
+      internalID: 4149080258933706191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_13
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 174
+        width: 38
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0a9e7cbb8c3df10800000000000000
+      internalID: 2293397344100131031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_14
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 172
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb402c58b4d786570800000000000000
+      internalID: 8460149663335580863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_15
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 171
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5be432ed38b75050800000000000000
+      internalID: 5789298421935696732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_16
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 174
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebdaf13bc3713fec0800000000000000
+      internalID: -3534455733085033026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_17
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 173
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e340dee03e54b4020800000000000000
+      internalID: 2327030473977300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_18
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 170
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2619c0a4644e878c0800000000000000
+      internalID: -4001197278377504414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_19
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 173
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b3d51e8406131b0800000000000000
+      internalID: -5678651789002589381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_20
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 171
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85fd6766b217e5870800000000000000
+      internalID: 8673494363578752856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_21
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 171
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443578b433ecc1930800000000000000
+      internalID: 4115390879215604548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_22
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 171
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46392c747ecf3d880800000000000000
+      internalID: -8587241994193824924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_23
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 173
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cac796a0f505dfc0800000000000000
+      internalID: -3470861406673843511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_24
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 171
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d450f0d3a0ecc16d0800000000000000
+      internalID: -3018311106875685555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_25
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 172
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c60578e99220f90800000000000000
+      internalID: -6988977910873822143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_26
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 131
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec782a8140eb2190800000000000000
+      internalID: -7986042942116037396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_27
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 131
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88753fbc74140b2b0800000000000000
+      internalID: -5570880962437097592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_28
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 134
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b0e262d34ef63d0800000000000000
+      internalID: -3211097058007184505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_29
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 133
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7ecbdd984e52a00800000000000000
+      internalID: 731241795299370958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_30
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 137
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25ee4deb6a956040800000000000000
+      internalID: 4640284779408713006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_31
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 137
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba99ff42ca0d19830800000000000000
+      internalID: 4076268575520692651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_32
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 135
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22fda99967c98dbe0800000000000000
+      internalID: -1452238846629847262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_33
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 130
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53cbe3acfd921650800000000000000
+      internalID: 6202193345250050908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_34
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 130
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8932845050c749d60800000000000000
+      internalID: 7896072407692616600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_35
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 133
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b3dcf2a6d109aa0800000000000000
+      internalID: -6156388348709749959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_36
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 132
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a5a4992c71fe6b0800000000000000
+      internalID: -5264963314809939392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_37
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 136
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e1d87d60fb94f80800000000000000
+      internalID: -8121750416878920169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_38
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 136
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0834f02d5422b3ee0800000000000000
+      internalID: -1280391985784470656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_39
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 134
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e71ba0456cf0ea00800000000000000
+      internalID: 783903846969317351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_40
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 79
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f772f7e50306df0800000000000000
+      internalID: -189098001931206908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_41
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 79
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db85e06afab5cbf60800000000000000
+      internalID: 8051411043794966717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_42
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 83
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b072c1b8cfb9f790800000000000000
+      internalID: -7495749236084805454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_43
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 83
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f0fb70cd1e03cd0800000000000000
+      internalID: -2580314251344277635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_44
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 83
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd954afa2aa8cdfb0800000000000000
+      internalID: -4621666686252852771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_45
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 84
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9774b6ea48ac8cd30800000000000000
+      internalID: 4452030902866495353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_46
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 84
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4be1b86031af530800000000000000
+      internalID: 3889442147012621536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_47
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 83
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ba4236b7c5ea0f0800000000000000
+      internalID: -1103843173645112552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_48
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 81
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b173f58e7ed388c0800000000000000
+      internalID: -3998107409180298827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_49
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 82
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb69af773c2f91510800000000000000
+      internalID: 1520513270559708860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_50
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 83
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9bf3f8475af80680800000000000000
+      internalID: -8788499420020474980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_51
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 34
+        width: 36
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aaa1e1faf65a1600800000000000000
+      internalID: 439759549421955744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_52
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 37
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579737104875440b0800000000000000
+      internalID: -5745371000146265739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_53
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 37
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548ce0db42478e7b0800000000000000
+      internalID: -5194774469032359867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kremling_54
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 35
+        width: 51
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c14d2f2eec278360800000000000000
+      internalID: 7171750333116137927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kremling_0: -8765386578206962973
+      kremling_1: -7406443122816598479
+      kremling_10: -5840826618501500615
+      kremling_11: -1719548695265040923
+      kremling_12: 4149080258933706191
+      kremling_13: 2293397344100131031
+      kremling_14: 8460149663335580863
+      kremling_15: 5789298421935696732
+      kremling_16: -3534455733085033026
+      kremling_17: 2327030473977300030
+      kremling_18: -4001197278377504414
+      kremling_19: -5678651789002589381
+      kremling_2: 3253381182255837746
+      kremling_20: 8673494363578752856
+      kremling_21: 4115390879215604548
+      kremling_22: -8587241994193824924
+      kremling_23: -3470861406673843511
+      kremling_24: -3018311106875685555
+      kremling_25: -6988977910873822143
+      kremling_26: -7986042942116037396
+      kremling_27: -5570880962437097592
+      kremling_28: -3211097058007184505
+      kremling_29: 731241795299370958
+      kremling_3: -4360991334621874979
+      kremling_30: 4640284779408713006
+      kremling_31: 4076268575520692651
+      kremling_32: -1452238846629847262
+      kremling_33: 6202193345250050908
+      kremling_34: 7896072407692616600
+      kremling_35: -6156388348709749959
+      kremling_36: -5264963314809939392
+      kremling_37: -8121750416878920169
+      kremling_38: -1280391985784470656
+      kremling_39: 783903846969317351
+      kremling_4: 2244198732054492438
+      kremling_40: -189098001931206908
+      kremling_41: 8051411043794966717
+      kremling_42: -7495749236084805454
+      kremling_43: -2580314251344277635
+      kremling_44: -4621666686252852771
+      kremling_45: 4452030902866495353
+      kremling_46: 3889442147012621536
+      kremling_47: -1103843173645112552
+      kremling_48: -3998107409180298827
+      kremling_49: 1520513270559708860
+      kremling_5: 5357736413131735267
+      kremling_50: -8788499420020474980
+      kremling_51: 439759549421955744
+      kremling_52: -5745371000146265739
+      kremling_53: -5194774469032359867
+      kremling_54: 7171750333116137927
+      kremling_6: 3824038377651517130
+      kremling_7: -2069792594357690774
+      kremling_8: 3084606757369550262
+      kremling_9: -1593363449576635117
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
