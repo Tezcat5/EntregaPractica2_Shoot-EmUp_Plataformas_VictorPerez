@@ -417,6 +417,7 @@ MonoBehaviour:
   objetoFenix: {fileID: 486340330}
   jefeFenix: {fileID: 486340335}
   animatorFenix: {fileID: 486340331}
+  parametroBoolEnfadado: Enfadado
   triggerAnimacionGrito: Gritar
   offsetXEntradaDerecha: 11
   offsetXPeleaRelativoCamara: 5.5
@@ -1206,7 +1207,7 @@ MonoBehaviour:
   frecuenciaSacudida: 42
   velocidadEmbestidaNormal: 14.5
   velocidadEmbestidaEnfadado: 21.5
-  distanciaEmbestidaIzquierda: 25
+  distanciaEmbestidaIzquierda: 50
   velocidadRegresoRecto: 13
   danoContacto: 1
   animator: {fileID: 486340331}
@@ -1218,13 +1219,9 @@ MonoBehaviour:
   colorFlashDano: {r: 1, g: 0.4, b: 0.4, a: 1}
   duracionFlashDano: 0.1
   prefabExplosionDerrota: {fileID: 2124804065935218855, guid: d133492818fe8bc41be74b5951e1c212, type: 3}
-  retrasoTrasDerrota: 1.5
-  naveJugador: {fileID: 1238171208}
+  segundosTrasMorirParaCargar: 3
   camaraScroll: {fileID: 519420033}
-  velocidadSalidaJugadorDerecha: 11
-  margenExtraSalidaDerecha: 1.5
-  esperaTrasSalirDerecha: 2
-  nombreSiguienteEscena: FasePlataformas_Nivel1
+  nombreSiguienteEscena: FaseIntermedia
 --- !u!1 &509016261
 GameObject:
   m_ObjectHideFlags: 0
@@ -2388,7 +2385,7 @@ MonoBehaviour:
   margenExtraFueraCamara: 2
   esperaTrasSalirDeCamara: 1
   cambiarEscenaAlTerminar: 0
-  nombreSiguienteEscena: FaseEspacial2
+  nombreSiguienteEscena: FaseIntermedia
   camaraPrincipal: {fileID: 519420031}
   camaraScroll: {fileID: 519420033}
   naveJugador: {fileID: 1238171208}
@@ -2794,6 +2791,7 @@ MonoBehaviour:
   cadenciaLigero: 0.2
   danoLigero: 1
   cargaPorImpactoLigero: 10
+  sfxDisparoLigero: bolafuego1
   prefabDisparoPesado: {fileID: 7459522907796987702, guid: d440aca70c5245d4598e1108d9fca584, type: 3}
   velocidadPesado: 26
   cadenciaPesado: 0.65
@@ -2805,6 +2803,7 @@ MonoBehaviour:
   capaEnemigos:
     serializedVersion: 2
     m_Bits: 0
+  sfxBomba: Bomba_0
   prefabAtaqueEspecial: {fileID: 5493185714587526921, guid: 692163e3703ab524abb99a93f3ca0dc7, type: 3}
   duracionReboteDiddy: 5
   velocidadReboteDiddy: 26
@@ -2812,6 +2811,7 @@ MonoBehaviour:
   danoEspecial: 8
   especialAtraviesaEnemigos: 1
   cargaMaxima: 100
+  sfxEspecialDiddy: diddy-kong1
 --- !u!95 &1238171210
 Animator:
   serializedVersion: 7

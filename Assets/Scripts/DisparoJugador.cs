@@ -14,6 +14,7 @@ public class DisparoJugador : MonoBehaviour
     [SerializeField] private float cadenciaLigero = 0.25f;
     [SerializeField] private int danoLigero = 1;
     [SerializeField] private float cargaPorImpactoLigero = 10f;
+    [SerializeField] private string sfxDisparoLigero = "bolafuego1";
 
     [Header("Disparo 2: Bomba (Tecla Q - Mecha + Gravedad + Área)")]
     [SerializeField] private GameObject prefabDisparoPesado;
@@ -25,6 +26,7 @@ public class DisparoJugador : MonoBehaviour
     [SerializeField] private float gravedadBomba = 0.7f;
     [SerializeField] private float radioAreaBomba = 2.2f;
     [SerializeField] private LayerMask capaEnemigos;
+    [SerializeField] private string sfxBomba = "Bomba_0";
 
     [Header("Ataque Especial: Diddy Kong (Tecla E - Rebote 5s)")]
     [SerializeField] private GameObject prefabAtaqueEspecial;
@@ -34,6 +36,7 @@ public class DisparoJugador : MonoBehaviour
     [SerializeField] private int danoEspecial = 8;
     [SerializeField] private bool especialAtraviesaEnemigos = true;
     [SerializeField] private float cargaMaxima = 100f;
+    [SerializeField] private string sfxEspecialDiddy = "diddy-kong1";
 
     public event Action OnDisparoLigeroEjecutado;
     public event Action OnBombaEjecutada;
@@ -74,7 +77,8 @@ public class DisparoJugador : MonoBehaviour
                 velocidadLigero,
                 danoLigero,
                 false,
-                cargaPorImpactoLigero
+                cargaPorImpactoLigero,
+                sfxDisparoLigero
             );
             OnDisparoLigeroEjecutado?.Invoke();
         }
@@ -89,7 +93,8 @@ public class DisparoJugador : MonoBehaviour
                 velocidadPesado,
                 danoPesado,
                 false,
-                cargaPorImpactoBomba
+                cargaPorImpactoBomba,
+                sfxBomba
             );
             OnBombaEjecutada?.Invoke();
         }
@@ -104,7 +109,8 @@ public class DisparoJugador : MonoBehaviour
                 velocidadReboteDiddy,
                 danoEspecial,
                 especialAtraviesaEnemigos,
-                0f
+                0f,
+                sfxEspecialDiddy
             );
             OnEspecialEjecutado?.Invoke();
         }
@@ -121,9 +127,15 @@ public class DisparoJugador : MonoBehaviour
         float vel,
         int dano,
         bool perfora,
-        float cargaAlImpactar)
+        float cargaAlImpactar,
+        string nombreSFX)
     {
         if (prefab == null) return;
+
+        if (!string.IsNullOrWhiteSpace(nombreSFX) && GestorAudio.Instancia != null)
+        {
+            GestorAudio.Instancia.ReproducirSFX(nombreSFX);
+        }
 
         Vector3 origen = puntoDisparo != null ? puntoDisparo.position : transform.position;
         GameObject obj = Instantiate(prefab, origen, Quaternion.identity);

@@ -54,13 +54,9 @@ public class JefeFenix : MonoBehaviour
 
     [Header("Derrota del Fénix y transición de escena")]
     [SerializeField] private GameObject prefabExplosionDerrota;
-    [SerializeField] private float retrasoTrasDerrota = 1.5f;
-    [SerializeField] private ControlNaveShootEmUp naveJugador;
+    [SerializeField] private float segundosTrasMorirParaCargar = 3.0f;
     [SerializeField] private MovimientoCamaraInfinito camaraScroll;
-    [SerializeField] private float velocidadSalidaJugadorDerecha = 11f;
-    [SerializeField] private float margenExtraSalidaDerecha = 1.5f;
-    [SerializeField] private float esperaTrasSalirDerecha = 2.0f;
-    [SerializeField] private string nombreSiguienteEscena = "";
+    [SerializeField] private string nombreSiguienteEscena = "FaseIntermedia";
 
     public int VidaActual { get; private set; }
     public bool EstaEnfadado { get; private set; }
@@ -90,9 +86,6 @@ public class JefeFenix : MonoBehaviour
 
         if (camaraScroll == null)
             camaraScroll = FindFirstObjectByType<MovimientoCamaraInfinito>();
-
-        if (naveJugador == null)
-            naveJugador = FindFirstObjectByType<ControlNaveShootEmUp>();
 
         if (animator == null)
             animator = GetComponentInChildren<Animator>();
@@ -134,7 +127,6 @@ public class JefeFenix : MonoBehaviour
     {
         if (EstaMuerto || !PeleaActiva) return;
 
-        // Compensar el avance de la cámara para que el Fénix no sea arrastrado a la izquierda
         float deltaCamX = 0f;
         if (camaraPrincipal != null)
         {
@@ -221,10 +213,8 @@ public class JefeFenix : MonoBehaviour
 
     private IEnumerator RutinaAvisoYEmbestidaRecta()
     {
-        // Punto exacto de partida en la zona de combate a la derecha
         Vector3 puntoOrigenEmbestida = new Vector3(posicionBaseCombate.x, transform.position.y, transform.position.z);
 
-        // 1. Sacudida estruendosa de aviso en el sitio antes de embestir
         float elapsed = 0f;
         float multSacudida = EstaEnfadado ? 1.35f : 1.0f;
 
@@ -249,7 +239,6 @@ public class JefeFenix : MonoBehaviour
 
         transform.position = puntoOrigenEmbestida;
 
-        // 2. Embestida en línea recta horizontal hacia la izquierda (sumando avance de cámara para que no se desvíe)
         float velocidadCharge = EstaEnfadado ? velocidadEmbestidaEnfadado : velocidadEmbestidaNormal;
         float distanciaRecorrida = 0f;
 
@@ -270,7 +259,6 @@ public class JefeFenix : MonoBehaviour
 
         if (EstaMuerto) yield break;
 
-        // 3. Regresar en línea recta por el mismo camino hasta su punto a la derecha
         while (!EstaMuerto)
         {
             float deltaCam = camaraPrincipal != null ? (camaraPrincipal.transform.position.x - ultimaCamaraX) : 0f;
@@ -395,52 +383,38 @@ public class JefeFenix : MonoBehaviour
         if (prefabExplosionDerrota != null)
             Instantiate(prefabExplosionDerrota, transform.position, Quaternion.identity);
 
-        StartCoroutine(SecuenciaDerrota());
+        OcultarCuerpoFenixSinDetenerCorrutina();
+
+        if (camaraScroll != null)
+            camaraScroll.enabled = false;
+
+        StartCoroutine(EsperarYCambiarEscena());
     }
 
-    private IEnumerator SecuenciaDerrota()
+    private void OcultarCuerpoFenixSinDetenerCorrutina()
     {
-        // 1. Esperar unos segundos tras derrotar al Fénix
-        if (retrasoTrasDerrota > 0f)
+        SpriteRenderer[] renderers = GetComponentsInChildren<SpriteRenderer>(true);
+        for (int i = 0; i < renderers.Length; i++)
         {
-            yield return new WaitForSeconds(retrasoTrasDerrota);
+            if (renderers[i] != null)
+                renderers[i].enabled = false;
         }
 
-        gameObject.SetActive(false);
-
-        // 2. Frenar cámara y hacer que el jugador salga por la derecha fuera de pantalla
-        if (camaraScroll != null)
+        Collider2D[] colliders = GetComponentsInChildren<Collider2D>(true);
+        for (int i = 0; i < colliders.Length; i++)
         {
-            camaraScroll.enabled = false;
+            if (colliders[i] != null)
+                colliders[i].enabled = false;
         }
+    }
 
-        if (naveJugador == null)
-        {
-            naveJugador = FindFirstObjectByType<ControlNaveShootEmUp>();
-        }
+    private IEnumerator EsperarYCambiarEscena()
+    {
+        if (segundosTrasMorirParaCargar > 0f)
+            yield return new WaitForSeconds(segundosTrasMorirParaCargar);
 
-        if (naveJugador != null && !naveJugador.EstaMuerta)
-        {
-            naveJugador.IniciarSalidaAutomaticaDerecha(velocidadSalidaJugadorDerecha);
-
-            float tiempoLimite = 10f;
-            float transcurrido = 0f;
-            while (!naveJugador.HaSalidoPorDerecha(margenExtraSalidaDerecha) && transcurrido < tiempoLimite)
-            {
-                transcurrido += Time.deltaTime;
-                yield return null;
-            }
-        }
-
-        // 3. Esperar 2 segundos tras salir por la derecha y cargar la siguiente escena
-        if (esperaTrasSalirDerecha > 0f)
-        {
-            yield return new WaitForSeconds(esperaTrasSalirDerecha);
-        }
-
-        if (!string.IsNullOrEmpty(nombreSiguienteEscena))
-        {
-            SceneManager.LoadScene(nombreSiguienteEscena);
-        }
+        string destino = string.IsNullOrEmpty(nombreSiguienteEscena) ? "FaseIntermedia" : nombreSiguienteEscena;
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(destino);
     }
 }

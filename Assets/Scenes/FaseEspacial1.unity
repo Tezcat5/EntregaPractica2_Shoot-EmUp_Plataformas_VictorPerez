@@ -3621,8 +3621,11 @@ MonoBehaviour:
   prefabPlatano5: {fileID: 1871839454711572548, guid: 7bffce24688a1634cb19df123967eb5c, type: 3}
   prefabMoneda: {fileID: 467226337220196381, guid: e5ef37ba371cf2d479534c1fe5560822, type: 3}
   probabilidadPlatano5: 0.15
-  maxPlatanosEnFase: 25
-  maxMonedasEnFase: 2
+  platanosObjetivoEnFase: 25
+  monedasObjetivoEnFase: 2
+  segundosAparicionMonedas:
+  - 35
+  - 65
   temporizadorFase: {fileID: 1067469499}
   segundoLimiteAparicionColeccionables: 80
   limpiarNoRecogidosAlTerminarFase: 1
@@ -3630,7 +3633,6 @@ MonoBehaviour:
   detenerAlAparecerJefe: 1
   tiempoEntreApariciones: 1.75
   esperarQueDesaparezcaElAnterior: 0
-  acelerarSiQuedanPendientesAlFinal: 1
   camara: {fileID: 519420032}
   offsetXSpawn: 11
   yMin: -3.5
@@ -3920,6 +3922,7 @@ GameObject:
   - component: {fileID: 1670594827}
   - component: {fileID: 1670594829}
   - component: {fileID: 1670594828}
+  - component: {fileID: 1670594830}
   m_Layer: 5
   m_Name: PanelHasPerdido
   m_TagString: Untagged
@@ -3985,6 +3988,21 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1670594826}
   m_CullTransparentMesh: 1
+--- !u!114 &1670594830
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1670594826}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f60511e9f0c614d468f1391647bb9697, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MusicaAlActivar
+  musicaAlActivar: {fileID: 8300000, guid: a1314dc3b79486f48889846e780f5594, type: 3}
+  volumen: 1
+  restaurarMusicaEscenaAlOcultar: 0
 --- !u!1 &1776944093
 GameObject:
   m_ObjectHideFlags: 0

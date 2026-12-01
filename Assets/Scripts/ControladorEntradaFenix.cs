@@ -20,12 +20,13 @@ public class ControladorEntradaFenix : MonoBehaviour
 
     [Header("Tiempos de la presentación")]
     [SerializeField] private float esperaAntesDeEntrarFenix = 1.0f;
-    [SerializeField] private float duracionGritoPresentacion = 2.2f;
+    [SerializeField] private float duracionGritoPresentacion = 1.2f;
 
     [Header("Fénix y secuencia de entrada")]
     [SerializeField] private GameObject objetoFenix;
     [SerializeField] private JefeFenix jefeFenix;
     [SerializeField] private Animator animatorFenix;
+    [SerializeField] private string parametroBoolEnfadado = "Enfadado";
     [SerializeField] private string triggerAnimacionGrito = "Gritar";
     [SerializeField] private float offsetXEntradaDerecha = 11f;
     [SerializeField] private float offsetXPeleaRelativoCamara = 5.5f;
@@ -209,10 +210,18 @@ public class ControladorEntradaFenix : MonoBehaviour
             }
         }
 
-        // 6. Animación de grito / enfado durante unos segundos
-        if (animatorFenix != null && !string.IsNullOrEmpty(triggerAnimacionGrito))
+        // 6. Animación de grito / cabreo momentáneo sin activar todavía la fase enfadada
+        if (animatorFenix != null)
         {
-            animatorFenix.SetTrigger(triggerAnimacionGrito);
+            if (!string.IsNullOrEmpty(parametroBoolEnfadado))
+            {
+                animatorFenix.SetBool(parametroBoolEnfadado, false);
+            }
+
+            if (!string.IsNullOrEmpty(triggerAnimacionGrito))
+            {
+                animatorFenix.SetTrigger(triggerAnimacionGrito);
+            }
         }
 
         if (duracionGritoPresentacion > 0f)

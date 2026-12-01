@@ -189,7 +189,7 @@ MonoBehaviour:
   fraseInicialMakelele: Como te iba contando, necesito tu ayuda para recuperarlo antes que los monos de la aldea lo averiguen y me echen la culpa. Podrias ayudarme?
   fraseInsistenciaMakelele: Porfi, porfi... no me dejes tirado ahora. Me ayudaras?
   fraseAlAceptar: Sabia que podia contar contigo! Vamos a por ellos! Te dejare mi nave de cosechar para llegar a la isla de esos maleantes.
-  nombreEscenaSiguiente: FasePlataformas
+  nombreEscenaSiguiente: FaseEspacial1
   esperaTrasAceptar: 1.5
 --- !u!1 &80549037
 GameObject:
