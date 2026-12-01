@@ -45,13 +45,16 @@ public class ControladorJugadorPlataformas : MonoBehaviour
     [SerializeField] private float empujeReboteVertical = 6.5f;
     [SerializeField] private HUDVidasPlataformas hudVidasPlataformas;
 
-    [Header("Muerte Tipo Sonic y Canvas Has Perdido")]
-    [SerializeField] private string clipMuerte = "MuerteDK";
+    [Header("Muerte Tipo Sonic y Canvas")]
+    [SerializeField] private string clipMuerte = "MUERTEDK";
     [SerializeField] private float impulsoSaltoMuerteY = 8.5f;
     [SerializeField] private float gravedadCaidaMuerte = 3.5f;
     [SerializeField] private float duracionSubidaAntesDeCaer = 0.28f;
     [SerializeField] private float esperaAntesDePanelPerdido = 1.1f;
     [SerializeField] private GameObject panelHasPerdido;
+    [SerializeField] private float esperaEntrePerdidoYDecisiones = 1.5f;
+    [SerializeField] private GameObject panelMenuDecisiones;
+    [SerializeField] private bool ocultarPerdidoAlMostrarDecisiones = false;
     [SerializeField] private bool pausarAlMostrarPanel = false;
 
     [Header("Feedback Visual de Daño en DK")]
@@ -120,7 +123,10 @@ public class ControladorJugadorPlataformas : MonoBehaviour
             hudVidasPlataformas = FindFirstObjectByType<HUDVidasPlataformas>();
 
         if (panelHasPerdido == null)
-            panelHasPerdido = BuscarPanelPerdidoAutomatico();
+            panelHasPerdido = BuscarObjetoCanvasPorNombre("hasperdido");
+
+        if (panelMenuDecisiones == null)
+            panelMenuDecisiones = BuscarObjetoCanvasPorNombre("menudecisiones");
     }
 
     void Start()
@@ -128,20 +134,19 @@ public class ControladorJugadorPlataformas : MonoBehaviour
         RefrescarHUDVidas();
     }
 
-    private GameObject BuscarPanelPerdidoAutomatico()
+    private GameObject BuscarObjetoCanvasPorNombre(string fragmentoNombre)
     {
         GameObject[] todos = Resources.FindObjectsOfTypeAll<GameObject>();
+        string buscado = fragmentoNombre.ToLowerInvariant();
+
         for (int i = 0; i < todos.Length; i++)
         {
             GameObject go = todos[i];
-            if (go == null || go.scene.name == null) continue;
+            if (go == null || !go.scene.IsValid()) continue;
 
             string nombre = go.name.ToLowerInvariant();
-            if (nombre.Contains("perdid") || nombre.Contains("gameover") || nombre.Contains("derrota"))
-            {
-                if (go.GetComponentInParent<Canvas>() != null)
-                    return go;
-            }
+            if (nombre.Contains(buscado) && go.GetComponentInParent<Canvas>() != null)
+                return go;
         }
         return null;
     }
@@ -544,6 +549,15 @@ public class ControladorJugadorPlataformas : MonoBehaviour
         rb.linearVelocity = new Vector2(dirX * empujeReboteHorizontal, empujeReboteVertical);
     }
 
+    public void QuitarTodasLasVidasYMuerteSonic()
+    {
+        if (estaMuerto) return;
+
+        VidasActuales = 0;
+        RefrescarHUDVidas();
+        IniciarMuerteTipoSonic();
+    }
+
     public void IniciarMuerteTipoSonic()
     {
         if (estaMuerto) return;
@@ -589,7 +603,6 @@ public class ControladorJugadorPlataformas : MonoBehaviour
     {
         float xFijaMuerte = transform.position.x;
 
-        // 1. Pequeño salto hacia arriba sin movimiento horizontal
         rb.gravityScale = 0f;
         rb.linearVelocity = new Vector2(0f, impulsoSaltoMuerteY);
 
@@ -602,7 +615,6 @@ public class ControladorJugadorPlataformas : MonoBehaviour
             yield return null;
         }
 
-        // 2. Caída recta hacia abajo tipo Sonic
         rb.gravityScale = gravedadCaidaMuerte;
         rb.linearVelocity = new Vector2(0f, Mathf.Min(rb.linearVelocity.y, 0f));
 
@@ -618,12 +630,23 @@ public class ControladorJugadorPlataformas : MonoBehaviour
         rb.linearVelocity = Vector2.zero;
         rb.gravityScale = 0f;
 
-        // 3. Mostrar el panel de Has Perdido del Canvas
         if (panelHasPerdido == null)
-            panelHasPerdido = BuscarPanelPerdidoAutomatico();
+            panelHasPerdido = BuscarObjetoCanvasPorNombre("hasperdido");
 
         if (panelHasPerdido != null)
             panelHasPerdido.SetActive(true);
+
+        if (esperaEntrePerdidoYDecisiones > 0f)
+            yield return new WaitForSecondsRealtime(esperaEntrePerdidoYDecisiones);
+
+        if (panelMenuDecisiones == null)
+            panelMenuDecisiones = BuscarObjetoCanvasPorNombre("menudecisiones");
+
+        if (ocultarPerdidoAlMostrarDecisiones && panelHasPerdido != null)
+            panelHasPerdido.SetActive(false);
+
+        if (panelMenuDecisiones != null)
+            panelMenuDecisiones.SetActive(true);
 
         if (pausarAlMostrarPanel)
             Time.timeScale = 0f;
